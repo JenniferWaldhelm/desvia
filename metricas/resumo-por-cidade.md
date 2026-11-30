@@ -21,13 +21,13 @@ Páginas de resíduo mais visitadas: coleta de lixo (3); pneus (1); residuos per
 Mais buscados: ram (1); memoria (1); cacambas a amarelinha (1).
 Procurados sem resultado: memoria (1).
 
-## Rolândia
-
-Páginas de resíduo mais visitadas: servicos/coleta de residuos para empresas (1); coleta de lixo (1).
-
 ## Apucarana
 
 Páginas de resíduo mais visitadas: coleta de lixo (2).
+
+## Rolândia
+
+Páginas de resíduo mais visitadas: servicos/coleta de residuos para empresas (1); coleta de lixo (1).
 
 ## Mandaguari
 
