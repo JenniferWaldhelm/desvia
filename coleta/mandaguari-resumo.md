@@ -1,11 +1,11 @@
-# Mandaguari: coleta automática em 18/11/2026
+# Mandaguari: coleta automática em 02/12/2026
 
 - Licenças do IAT no município: 1294
 - Empresas de resíduos no IAT: 16
 - Empresas de resíduos no CTF/IBAMA: 18
 - Total (sem repetição): 31
-- Já na base: 1
-- Novas: 30
+- Já na base: 4
+- Novas: 27
 - CNPJ não ativo na Receita: 8
 
 - IAT: consulta direta, 1294 registros
