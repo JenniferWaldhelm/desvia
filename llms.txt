@@ -2,7 +2,7 @@
 
 > Onde descartar cada resíduo no Paraná: pontos de entrega, cooperativas e empresas de coleta, transporte e destinação, com a situação da licença ambiental de cada uma. Reúne dados públicos do IAT, do Cadastro Técnico Federal do IBAMA e das prefeituras municipais.
 
-Dados atualizados em 30/11/2026. A situação da licença reflete as bases públicas na data da consulta; "licença não localizada" significa que nada foi encontrado nas bases consultadas, não que a empresa seja irregular.
+Dados atualizados em 03/12/2026. A situação da licença reflete as bases públicas na data da consulta; "licença não localizada" significa que nada foi encontrado nas bases consultadas, não que a empresa seja irregular.
 
 ## Busca
 - [Busca por resíduo e cidade](https://desvia.eco.br/): mapa e lista com filtros. Aceita ?q=<resíduo>&cidade=<cidade>&r=<tipo>.
@@ -46,7 +46,7 @@ Dados atualizados em 30/11/2026. A situação da licença reflete as bases públ
   - [Onde descartar esgoto de fossa e efluentes em Londrina](https://desvia.eco.br/residuos/londrina/limpa-fossa/)
   - [Onde descartar resíduos perigosos (Classe I) em Londrina](https://desvia.eco.br/residuos/londrina/residuos-perigosos/)
   - [Onde descartar resíduos industriais não perigosos (Classe II) em Londrina](https://desvia.eco.br/residuos/londrina/residuos-classe-ii/)
-- [Ibiporã](https://desvia.eco.br/residuos/ibipora/): 60 pontos e empresas, 15 tipos de resíduo, obrigações das empresas
+- [Ibiporã](https://desvia.eco.br/residuos/ibipora/): 59 pontos e empresas, 15 tipos de resíduo, obrigações das empresas
   - [Onde descartar eletrônicos em Ibiporã](https://desvia.eco.br/residuos/ibipora/eletronicos/)
   - [Onde descartar lâmpadas em Ibiporã](https://desvia.eco.br/residuos/ibipora/lampadas/)
   - [Onde descartar pilhas e baterias em Ibiporã](https://desvia.eco.br/residuos/ibipora/pilhas-e-baterias/)
