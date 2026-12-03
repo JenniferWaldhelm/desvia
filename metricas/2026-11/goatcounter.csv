@@ -1,14 +1,91 @@
 caminho,titulo,evento,contagem
-/desvia,"Desvia: onde descartar resíduos, com a licença de cada empresa",False,5
+/,Onde descartar entulho e resíduos em Londrina e região | Desvia,False,41
+/residuos/londrina/coleta-de-lixo,Que dia passa o lixo na sua rua em Londrina? Coleta comum e reciclável | Desvia,False,31
+/residuos/maringa/coleta-de-lixo,Que dia passa o lixo na sua rua em Maringá? Coleta comum e reciclável | Desvia,False,30
+/residuos/londrina/moveis-e-volumosos,"Descarte de móveis, sofá e colchão em Londrina: onde levar | Desvia",False,8
+/residuos/londrina/reciclaveis,Coleta seletiva e recicláveis em Londrina: onde levar | Desvia,False,6
+/residuos/apucarana/coleta-de-lixo,Que dia passa o lixo na sua rua em Apucarana? Coleta comum e reciclável | Desvia,False,6
+/residuos/londrina,Coleta e descarte de lixo em Londrina: onde levar cada coisa | Desvia,False,6
+/desvia,"Desvia: onde descartar resíduos, com a licença de cada empresa",False,6
+/residuos/arapongas/coleta-de-lixo,Que dia passa o lixo na sua rua em Arapongas? Coleta comum e reciclável | Desvia,False,5
+/residuos/mandaguari,Coleta e descarte de lixo em Mandaguari: onde levar cada coisa | Desvia,False,5
+/residuos/ibipora,Coleta e descarte de lixo em Ibiporã: onde levar cada coisa | Desvia,False,5
+/residuos/londrina/entulho,Descarte de entulho e caçamba em Londrina: onde levar | Desvia,False,4
+/residuos/cambe,Coleta e descarte de lixo em Cambé: onde levar cada coisa | Desvia,False,4
+/residuos/apucarana,Coleta e descarte de lixo em Apucarana: onde levar cada coisa | Desvia,False,4
+perto-de-mim/todas,perto-de-mim/todas,True,4
+/residuos/maringa/texteis,Doação e descarte de roupas em Maringá: onde levar | Desvia,False,3
+/residuos/maringa/madeira,Onde descartar madeira em Maringá-PR | Desvia,False,3
+/residuos/rolandia/coleta-de-lixo,Que dia passa o lixo na sua rua em Rolândia? Coleta comum e reciclável | Desvia,False,3
+/residuos/arapongas/pneus,Descarte de pneus em Arapongas: onde levar | Desvia,False,3
+perto-de-mim/londrina,perto-de-mim/londrina,True,3
+/residuos/maringa,Coleta e descarte de lixo em Maringá: onde levar cada coisa | Desvia,False,3
+/desvia/residuos/londrina/coleta-de-lixo,Que dia passa o lixo na sua rua em Londrina? Coleta comum e reciclável | Desvia,False,3
+/residuos/maringa/reciclaveis,Coleta seletiva e recicláveis em Maringá: onde levar | Desvia,False,2
+/residuos/londrina/pilhas-e-baterias,Descarte de pilhas e baterias em Londrina: onde levar | Desvia,False,2
+/guias/tintas-e-solventes,"Como descartar tintas e solventes: em casa, na empresa e onde levar | Desvia",False,2
+/residuos/arapongas/entulho,Descarte de entulho e caçamba em Arapongas: onde levar | Desvia,False,2
+/residuos/arapongas,Coleta e descarte de lixo em Arapongas: onde levar cada coisa | Desvia,False,2
+/residuos/mandaguari/entulho,Descarte de entulho e caçamba em Mandaguari: onde levar | Desvia,False,2
+/residuos/cambe/pneus,Descarte de pneus em Cambé: onde levar | Desvia,False,2
+/residuos/rolandia,Coleta e descarte de lixo em Rolândia: onde levar cada coisa | Desvia,False,2
+/empresas,Sua empresa está em dia com os resíduos? Checklist gratuito | Desvia,False,2
+/desvia/residuos/maringa/coleta-de-lixo,Coleta de lixo em Maringá: dias e horários por bairro | Desvia,False,2
 /desvia/residuos,Onde descartar resíduos: cidades | Desvia,False,2
-/desvia/residuos/londrina/coleta-de-lixo,Que dia passa o lixo na sua rua em Londrina? Coleta comum e reciclável | Desvia,False,1
+/residuos/cambira,Coleta e descarte de lixo em Cambira: onde levar cada coisa | Desvia,False,1
+/residuos/cambe/coleta-de-lixo,Que dia passa o lixo na sua rua em Cambé? Coleta comum e reciclável | Desvia,False,1
+busca-sem-resultado/rolandia/tanquinho,busca-sem-resultado/rolandia/tanquinho,True,1
+busca-sem-resultado/todas/tanquinho,busca-sem-resultado/todas/tanquinho,True,1
+busca/todas/lava-r,busca/todas/lava-r,True,1
+busca/todas/maquina,busca/todas/maquina,True,1
+/residuos/arapongas/servicos/coleta-de-residuos-para-empresas,Coleta de resíduos para empresas em Arapongas: empresas e licença ambiental | Desvia,False,1
+/privacidade,Política de cookies e privacidade | Desvia,False,1
+/residuos/mandaguari/pneus,Descarte de pneus em Mandaguari: onde levar | Desvia,False,1
+/residuos/mandaguari/oleo-de-cozinha,Descarte de óleo de cozinha em Mandaguari: onde levar | Desvia,False,1
+/residuos/mandaguari/residuos-de-saude,Onde descartar resíduos de serviços de saúde em Mandaguari-PR | Desvia,False,1
+/residuos/sarandi/residuos-classe-ii,Onde descartar resíduos industriais não perigosos (Classe II) em Sarandi-PR | Desvia,False,1
+/residuos/apucarana/pilhas-e-baterias,Descarte de pilhas e baterias em Apucarana: onde levar | Desvia,False,1
+/residuos,Onde descartar resíduos: cidades | Desvia,False,1
+/guias/sucata-metalica,"Como descartar sucata metálica: em casa, na empresa e onde levar | Desvia",False,1
+/residuos/mandaguari/coleta-de-lixo,Que dia passa o lixo na sua rua em Mandaguari? Coleta comum e reciclável | Desvia,False,1
+/residuos/apucarana/eletronicos,Lixo eletrônico em Apucarana: onde levar | Desvia,False,1
+/residuos/cambe/pilhas-e-baterias,Descarte de pilhas e baterias em Cambé: onde levar | Desvia,False,1
+/residuos/cambe/oleo-lubrificante,Descarte de óleo lubrificante em Cambé: onde levar | Desvia,False,1
+/residuos/cambe/lampadas,Descarte de lâmpadas em Cambé: onde levar | Desvia,False,1
+/residuos/rolandia/entulho,Descarte de entulho e caçamba em Rolândia: onde levar | Desvia,False,1
+busca/maringa/vidro,busca/maringa/vidro,True,1
+busca-sem-resultado/maringa/espelho,busca-sem-resultado/maringa/espelho,True,1
+/residuos/maringa/poda-e-galhos,Descarte de galhos e poda em Maringá: onde levar | Desvia,False,1
+/residuos/cambe/medicamentos,Descarte de remédios vencidos em Cambé: onde levar | Desvia,False,1
+/residuos/cambe/entulho,Descarte de entulho e caçamba em Cambé: onde levar | Desvia,False,1
+/residuos/rolandia/servicos/coleta-de-residuos-para-empresas,Coleta de resíduos para empresas em Rolândia: empresas e licença ambiental | Desvia,False,1
+/residuos/londrina/texteis,Doação e descarte de roupas em Londrina: onde levar | Desvia,False,1
+/residuos/arapongas/sucata-metalica,Venda e descarte de sucata em Arapongas: onde levar | Desvia,False,1
+/residuos/arapongas/madeira,Onde descartar madeira em Arapongas-PR | Desvia,False,1
+/residuos/mandaguari/residuos-classe-ii,Onde descartar resíduos industriais não perigosos (Classe II) em Mandaguari-PR | Desvia,False,1
+/residuos/maringa/pneus,Descarte de pneus em Maringá: onde levar | Desvia,False,1
+/guias/medicamentos,"Como descartar medicamentos vencidos: em casa, na empresa e onde levar | Desvia",False,1
+assistente/pilhas-e-baterias,assistente/pilhas-e-baterias,True,1
+busca/todas/ram,busca/todas/ram,True,1
+busca-sem-resultado/todas/memoria,busca-sem-resultado/todas/memoria,True,1
+busca-sem-resultado/londrina/memoria-ram,busca-sem-resultado/londrina/memoria-ram,True,1
+busca/todas/cacambas-a-amarelinha,busca/todas/cacambas-a-amarelinha,True,1
+/residuos/sarandi/servicos/coleta-de-residuos-para-empresas,Coleta de resíduos para empresas em Sarandi: empresas e licença ambiental | Desvia,False,1
+/residuos/sarandi,Coleta e descarte de lixo em Sarandi: onde levar cada coisa | Desvia,False,1
+/residuos/maringa/residuos-perigosos,Onde descartar resíduos perigosos (Classe I) em Maringá-PR | Desvia,False,1
+/residuos/maringa/lampadas,Descarte de lâmpadas em Maringá: onde levar | Desvia,False,1
+/residuos/ibipora/eletronicos,Lixo eletrônico em Ibiporã: onde levar | Desvia,False,1
+/residuos/cambe/eletronicos,Lixo eletrônico em Cambé: onde levar | Desvia,False,1
+/guias,Guias de descarte de resíduos | Desvia,False,1
+busca/todas/roupa,busca/todas/roupa,True,1
+busca/todas/far,busca/todas/far,True,1
+/desvia/residuos/rolandia/coleta-de-lixo,Que dia passa o lixo na sua rua em Rolândia? Coleta comum e reciclável | Desvia,False,1
 busca/todas/ong,busca/todas/ong,True,1
 busca-sem-resultado/todas/blister,busca-sem-resultado/todas/blister,True,1
 busca-sem-resultado/todas/bullet,busca-sem-resultado/todas/bullet,True,1
 busca/todas/remedio,busca/todas/remedio,True,1
 /desvia/guias/pneus,"Como descartar pneus: em casa, na empresa e onde levar | Desvia",False,1
 /desvia/guias,Guias de descarte de resíduos | Desvia,False,1
-/desvia/residuos/maringa/coleta-de-lixo,Coleta de lixo em Maringá: dias e horários por bairro | Desvia,False,1
 busca/todas/armario,busca/todas/armario,True,1
 busca/todas/brec,busca/todas/brec,True,1
 /desvia/residuos/mandaguari,Coleta e descarte de lixo em Mandaguari: onde levar cada coisa | Desvia,False,1
