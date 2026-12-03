@@ -890,6 +890,13 @@ def gerar():
             n_val = sum(1 for p in pts if p["_status"] in ("valida", "vencendo"))
             descricao = (f"{len(pts)} {'opção' if len(pts) == 1 else 'opções'} para descartar {frase} em {cidade}: "
                          f"pontos de entrega e empresas, com a situação da licença ambiental de cada uma.")
+            if cat == "entulho":  # buscas: "descarte de entulho <cidade>", "onde jogar entulho", "caçamba <cidade>"
+                n_pub = sum(1 for p in pts if p["Tipo de ponto"] == "PEV público")
+                n_emp = sum(1 for p in pts if p["Tipo de ponto"] in EMPRESA)
+                titulo = f"Onde jogar entulho em {cidade}: prefeitura e caçambas | Desvia"
+                descricao = ((f"Pequena reforma: {n_pub} {'ponto' if n_pub == 1 else 'pontos'} da prefeitura, com o limite permitido. "
+                              if n_pub else "Pequena reforma: veja a regra da prefeitura. ")
+                             + f"Obra maior: {n_emp} {'empresa' if n_emp == 1 else 'empresas'} de caçamba e transporte, com a situação da licença ambiental.")
             regra = REGRAS_LOCAIS.get((cid_slug, cat)) or REGRAS_LOCAIS.get((cid_slug, "*"), "")
             faq = faq_categoria(cat, frase, cidade, pts)
             outras = "".join(f'<li><a href="../{s}/">{esc(nomes[s][1])}</a></li>' for s in cats_ordem if s != cat)
@@ -977,8 +984,14 @@ def gerar():
                 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
                     {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]},
             ]
-            serv_pag = (sv_slug, f"{sv_nome} em {cidade}: empresas e licença ambiental | Desvia",
-                        f"{len(pts)} {'opção' if len(pts) == 1 else 'opções'} de {sv_nome.lower()} em {cidade}, com a situação da licença ambiental de cada empresa.",
+            if sv_slug == "cacamba-de-entulho":  # buscas: "caçamba <cidade>", "caçambas em <cidade>"
+                t_sv = f"Caçamba de entulho em {cidade}: {len(pts)} {'empresa' if len(pts) == 1 else 'empresas'} e licença | Desvia"
+                d_sv = (f"Telefone e situação da licença ambiental de {len(pts)} {'empresa' if len(pts) == 1 else 'empresas'} de caçamba em {cidade}"
+                        f"{f', {n_val} com licença válida' if n_val else ''}. Veja antes de contratar e peça o comprovante de descarte.")
+            else:
+                t_sv = f"{sv_nome} em {cidade}: empresas e licença ambiental | Desvia"
+                d_sv = f"{len(pts)} {'opção' if len(pts) == 1 else 'opções'} de {sv_nome.lower()} em {cidade}, com a situação da licença ambiental de cada empresa."
+            serv_pag = (sv_slug, t_sv, d_sv,
                         url, corpo, jsonld)
             _pags.append(serv_pag)
         for sv_slug, titulo, descricao, url, corpo, jsonld in _pags:
@@ -1105,8 +1118,11 @@ def gerar():
         ]
         destino = SAIDA / cid_slug / "coleta-de-lixo" / "index.html"
         destino.parent.mkdir(parents=True, exist_ok=True)
-        destino.write_text(artigo(pagina(f"Que dia passa o lixo na sua rua em {cidade}? Coleta comum e reciclável | Desvia",
-                                  f"Descubra o dia e o horário da coleta de lixo e da coleta seletiva na sua rua em {cidade}, quem atende o serviço e o que fazer se o caminhão não passar.",
+        # buscas: "coleta de lixo <cidade>", "<cidade> hoje", "que dia passa o lixeiro na minha rua"
+        desc_cl = (f"Digite seu endereço e veja o dia e o turno da coleta comum e da seletiva em {cidade}. Também: telefone e onde levar o que o caminhão não recolhe."
+                   if cid_slug in DIA_COLETA else
+                   f"Dia e horário da coleta comum e da seletiva na sua rua em {cidade}, telefone do serviço e onde levar o que o caminhão não recolhe.")
+        destino.write_text(artigo(pagina(f"Coleta de lixo em {cidade}: dia e horário na sua rua | Desvia", desc_cl,
                                   url, "../../../", corpo, jsonld), "../../../", ("pilhas-e-baterias", "eletronicos", "oleo-de-cozinha")), encoding="utf-8")
         urls.append((url, "0.8"))
 
