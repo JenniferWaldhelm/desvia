@@ -79,7 +79,7 @@ GOATCOUNTER = "projetodesvia"
 GA4 = "G-2SCQNPX98Z"
 
 # Páginas fixas do site que continuam no sitemap.
-PAGINAS_FIXAS = [("", "1.0")]
+PAGINAS_FIXAS = [("", "1.0"), ("placa-de-coleta-seletiva/", "0.8")]
 
 # slug, nome na frase ("Onde descartar ..."), nome curto, palavras-chave
 CATEGORIAS = [
