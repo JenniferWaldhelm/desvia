@@ -1039,7 +1039,8 @@ def gerar():
         em_link = {"o ": "no ", "as ": "nas "}[tipo_link.split(" ")[0] + " "] + tipo_link.split(" ", 1)[1]
         cats_cid = [s_ for s_ in ("eletronicos", "pilhas-e-baterias", "lampadas", "medicamentos", "oleo-de-cozinha", "entulho", "moveis-e-volumosos", "poda-e-galhos", "pneus")
                     if (SAIDA / cid_slug / s_).exists()]
-        nao_vai = "".join(f'<li><a href="../{s_}/">{esc(nomes[s_][1])}</a></li>' for s_ in cats_cid)
+        # data-goatcounter-click: mede a "ponte" da página de coleta para as páginas de resíduo (análise mensal)
+        nao_vai = "".join(f'<li><a href="../{s_}/" data-goatcounter-click="ponte-coleta/{cid_slug}/{s_}">{esc(nomes[s_][1])}</a></li>' for s_ in cats_cid)
         faq = [
             (f"Qual o dia da coleta de lixo no meu bairro em {cidade}?",
              f"Os dias e horários da coleta comum e da coleta seletiva em {cidade} são definidos pelo responsável pelo serviço: {titular}. Consulte {tipo_link}. Eles podem mudar quando há novo contrato (licitação), então confira sempre a fonte oficial."),

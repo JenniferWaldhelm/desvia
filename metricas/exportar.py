@@ -68,6 +68,9 @@ pag = [h for h in hits if not h.get("event")]
 sem = [h for h in hits if str(h.get("path", "")).startswith("busca-sem-resultado/")]
 com = [h for h in hits if str(h.get("path", "")).startswith("busca/")]
 ass = [h for h in hits if str(h.get("path", "")).startswith("assistente/")]
+ponte = [h for h in hits if str(h.get("path", "")).startswith("ponte-coleta/")]
+emp = [h for h in hits if str(h.get("path", "")).startswith(("mawe-", "email-empresas-", "placa-gerar"))]
+vis_coleta = sum(h["count"] for h in pag if "/coleta-de-lixo" in str(h.get("path", "")))
 top = lambda lst, n=15: [f"- {h['path']}: {h['count']}" for h in sorted(lst, key=lambda h: -h["count"])[:n]]
 linhas = [f"# Métricas do Desvia: {inicio:%m/%Y}", "",
           f"- Visitas (páginas vistas): {sum(h['count'] for h in pag)}",
@@ -76,6 +79,12 @@ linhas = [f"# Métricas do Desvia: {inicio:%m/%Y}", "",
           "## Páginas mais vistas", *top(pag), "",
           "## Buscas sem resultado (o que falta na base)", *top(sem, 30), "",
           "## Buscas mais feitas", *top(com), "",
-          "## Escolhas no assistente", *top(ass)]
+          "## Escolhas no assistente", *top(ass), "",
+          "## Ponte: da página de coleta para as páginas de resíduo",
+          f"- Visitas às páginas de coleta: {vis_coleta}",
+          f"- Cliques da coleta para um resíduo: {sum(h['count'] for h in ponte)}"
+          + (f" ({sum(h['count'] for h in ponte) / vis_coleta:.0%} das visitas)" if vis_coleta else ""),
+          *top(ponte), "",
+          "## Empresas: WhatsApp, e-mail e placas", *top(emp)]
 (pasta / "resumo.md").write_text("\n".join(linhas) + "\n", encoding="utf-8")
 print("\n".join(linhas))
