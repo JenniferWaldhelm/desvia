@@ -214,7 +214,7 @@ def guia(slug, nomes, contagens, cidades, validas=None):
 <h2 id="onde">Onde levar</h2>
 {f'<ul class="grade">{onde}</ul>' if onde else '<p>Ainda não temos pontos cadastrados para este resíduo nas cidades atendidas.</p>'}
 {(f'<h3>Empresas com licença válida, por cidade</h3><ul class="grade">{_validas_html(slug, cidades, validas)}</ul>') if x and validas and _validas_html(slug, cidades, validas) else ""}
-<div class="cta-inline"><p><b>Precisa de ajuda com o PGRS ou com a destinação da sua empresa?</b> O Projeto Desvia orienta gratuitamente.</p><a href="{WHATSAPP}" target="_blank" rel="noopener">Falar no WhatsApp</a></div>
+<div class="cta-inline"><p><b>Precisa de ajuda com o PGRS ou com a destinação da sua empresa?</b> Fale com uma engenheira ambiental.</p><a href="{WHATSAPP}" target="_blank" rel="noopener" data-goatcounter-click="mawe-guia-{slug}">Falar no WhatsApp</a></div>
 {form_email("guias/" + slug) if x else ""}
 <h2 id="duvidas">Perguntas frequentes</h2>
 <section class="faq">{faq_html}</section>
