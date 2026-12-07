@@ -226,6 +226,15 @@
   .capture-dismiss:hover{ text-decoration:underline; }
   .capture-priv{ margin:8px 0 0; font-size:11px; color:var(--muted); line-height:1.4; }
   .capture-priv a{ color:var(--verde); }
+  .presets{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 12px}
+  .presets>span{grid-column:1/-1;font-size:12px;font-weight:600;color:var(--ink)}
+  .presets button{display:flex;flex-direction:column;gap:2px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:8px;padding:9px 10px;font-size:12.5px;font-weight:700;color:var(--ink);cursor:pointer}
+  .presets button small{font-weight:400;font-size:11px;color:var(--muted)}
+  .presets button.on,.presets button:hover{border-color:var(--teal)}
+  .dicas ul{margin:8px 0 0;padding-left:18px}
+  .dicas li{margin:0 0 4px}
+  .cta-pgrs{font-size:12px;line-height:1.5;color:var(--ink);margin:12px 0 0}
+  .cta-pgrs a{color:var(--verde);font-weight:600}
   .capture-thanks{ margin:0; font-size:12.5px; color:var(--ink); font-weight:600; }
 
   .generate-btn{
@@ -446,7 +455,7 @@
   <div class="brand">
     <div>
       <h1>Placa de Coleta Seletiva para Imprimir</h1>
-      <p class="subline">Gerador grátis de placas de descarte de resíduos — personalize e baixe em PDF</p>
+      <p class="subline">Gerador de placas de descarte de resíduos: grátis e sem cadastro. Personalize e baixe em PDF.</p>
     </div>
   </div>
   <a class="ref-link" href="https://docs.google.com/forms/d/e/1FAIpQLSdV7aBhtu6Lx6uHXM5MxB13WXaX9or0uAkJa9rJz395m_Rj4Q/viewform" target="_blank" rel="noopener">Sua empresa recebe resíduos? Cadastre no Desvia →</a>
@@ -468,6 +477,11 @@
         <span id="fPontoLabel">Identificação do ponto de coleta</span>
         <input type="text" id="fPonto" placeholder="Ex: Central de Resíduos — Setor 01">
       </label>
+      <div class="presets" role="group" aria-label="Para que é a placa?">
+        <span>Para que é a placa?</span>
+        <button type="button" data-f="20x30">Etiqueta da lixeira<small>Vai na própria lixeira, com poucos itens</small></button>
+        <button type="button" data-f="portrait">Cartaz de parede<small>Fica na parede, acima das lixeiras</small></button>
+      </div>
       <label class="field">
         <span>Formato</span>
         <select id="fFormato">
@@ -532,6 +546,16 @@
       <p style="margin:8px 0 0">O navegador só gera PDF em RGB. Envie o PDF à gráfica informando o tamanho da placa em cm: ela converte para CMYK na impressão, e os tons podem variar um pouco (verdes e azuis vivos ficam mais opacos). Para prova de cor exata, peça uma prova impressa antes da tiragem. Se precisar de sangria, informe o valor à gráfica.</p>
     </details>
 
+    <details class="helptext dicas" style="margin:0 0 14px">
+      <summary style="cursor:pointer;font-weight:600">Onde colocar e como cuidar da placa</summary>
+      <ul>
+        <li>Na altura dos olhos, logo acima ou na frente da lixeira: no lugar em que a pessoa decide onde jogar.</li>
+        <li>Uma placa por lixeira. Se as lixeiras ficam juntas, use cartazes iguais no tamanho e na altura.</li>
+        <li>Mais imagem que texto: quem passa olha a placa por poucos segundos.</li>
+        <li>Plastifique ou use material resistente à água, e troque a placa quando desbotar ou rasgar.</li>
+      </ul>
+    </details>
+
     <div class="capture-card" id="emailCapture">
       <p class="capture-title">Baixou? Receba novidades do Desvia sobre onde descartar e reciclar.</p>
       <form id="captureForm">
@@ -541,6 +565,7 @@
       <a href="#" id="captureDismiss" class="capture-dismiss">Agora não</a>
       <p class="capture-priv">Ao enviar, você concorda com a <a href="/privacidade/">política de privacidade</a>. Você pode sair da lista quando quiser.</p>
     </div>
+    <p class="cta-pgrs" id="ctaPgrs" hidden>Organizando os resíduos da empresa? O Plano de Gerenciamento de Resíduos (PGRS) mostra o que separar e para onde mandar cada coisa. <a href="https://wa.me/5543920024725?text=Ol%C3%A1%2C%20vim%20pela%20placa%20do%20Desvia%20e%20preciso%20de%20ajuda%20com%20os%20res%C3%ADduos%20da%20empresa" target="_blank" rel="noopener" data-goatcounter-click="mawe-placa">Fale com uma engenheira ambiental</a> ou veja <a href="/empresas/pgrs/">quem precisa de PGRS</a>.</p>
   </aside>
 
   <section class="stage">
@@ -1192,9 +1217,16 @@ fitItems();
 /* ---------- print + soft email capture ---------- */
 const emailCapture = document.getElementById('emailCapture');
 document.getElementById('generateBtn').addEventListener('click', ()=>{
+  try{ window.goatcounter && window.goatcounter.count && window.goatcounter.count({path:'placa-gerar', title:'Placa gerada', event:true}); }catch(e){}
   window.print();
-  setTimeout(()=>{ emailCapture.classList.add('show'); }, 500);
+  setTimeout(()=>{ emailCapture.classList.add('show'); document.getElementById('ctaPgrs').hidden = false; }, 500);
 });
+document.querySelectorAll('.presets button').forEach(b => b.addEventListener('click', ()=>{
+  fFormato.value = b.dataset.f;
+  fFormato.dispatchEvent(new Event('change'));
+  document.querySelectorAll('.presets button').forEach(x => x.classList.toggle('on', x === b));
+}));
+fFormato.addEventListener('change', ()=>document.querySelectorAll('.presets button').forEach(x => x.classList.toggle('on', x.dataset.f === fFormato.value)));
 document.getElementById('captureDismiss').addEventListener('click', (e)=>{
   e.preventDefault();
   emailCapture.classList.remove('show');
@@ -1223,5 +1255,6 @@ document.getElementById('captureForm').addEventListener('submit', async (e)=>{
   }
 });
 </script>
+<script data-goatcounter="https://projetodesvia.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
