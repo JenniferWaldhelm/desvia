@@ -111,6 +111,37 @@ EXTRA = {
 
 # Páginas próprias em /empresas/<slug>/
 PAGINAS = {
+    "pgrs-cambe": {
+        "titulo": "PGRS em Cambé: quem precisa, taxa e como entregar na SAMA | Desvia",
+        "descricao": "Em Cambé, quem gera mais de 200 litros de resíduo por dia ou 1.000 por semana entrega o PGRS à SAMA pelo PGRS Digital, com taxa de análise e responsável técnico. Veja o que é preciso.",
+        "h1": "PGRS em Cambé: quem precisa e como entregar",
+        "intro": "Em Cambé, a empresa que passa do limite do pequeno gerador entrega o Plano de Gerenciamento de Resíduos Sólidos (PGRS) à Secretaria de Agricultura e Meio Ambiente (SAMA), pelo PGRS Digital, criado pelo Decreto Municipal nº 545/2026.",
+        "secoes": [
+            ("quem", "Quem precisa entregar", """
+<ul>
+<li><b>Grande gerador:</b> quem gera mais de <b>200 litros de resíduo por dia ou 1.000 litros por semana</b>. Abaixo disso, a coleta da prefeitura atende.</li>
+<li><b>Quem gera resíduo perigoso</b> (Classe I), em qualquer volume, continua responsável pelo destino dele e precisa de PGRS pela lei federal (Lei 12.305/2010, art. 20).</li>
+<li><b>Obra</b> com mais de 1 metro cúbico de entulho: contrata caçamba ou empresa licenciada e precisa do Plano de Gerenciamento de Resíduos da Construção Civil (PGRCC).</li>
+<li><b>Clínica, consultório e farmácia particular:</b> a prefeitura só recolhe o resíduo de saúde das unidades públicas, então o serviço particular precisa de PGRSS e de empresa licenciada.</li>
+</ul>"""),
+            ("exigencias", "O que a SAMA exige", """
+<ul>
+<li><b>Entrega:</b> pelo PGRS Digital, no site da Prefeitura de Cambé.</li>
+<li><b>Taxa de análise:</b> R$ 319 (valor de dezembro de 2026; confirme na SAMA antes de pagar).</li>
+<li><b>Responsável técnico:</b> profissional habilitado, com responsabilidade técnica anotada, para <b>elaborar e implantar</b> o plano.</li>
+<li><b>MTR:</b> cada envio de resíduo sai com o Manifesto de Transporte de Resíduos, emitido no SINIR.</li>
+</ul>
+<p>Implantar quer dizer que o plano precisa funcionar na prática: separação, armazenamento, empresas licenciadas para transporte e destino, MTR de cada carga e o Certificado de Destinação Final (CDF) guardado. Veja <a href="../mtr-e-cdf/">como funcionam o MTR e o CDF</a>.</p>"""),
+            ("empresas", "Onde achar transportadores e destinadores em Cambé", """
+<p>O Desvia lista as empresas de coleta e destino que atendem Cambé, com a situação da licença ambiental conferida no Instituto Água e Terra (IAT): <a href="../../residuos/cambe/servicos/coleta-de-residuos-para-empresas/">coleta de resíduos para empresas em Cambé</a>. No PGRS, use só empresas com licença válida para o tipo de resíduo.</p>
+<p>Dúvidas sobre a entrega: Secretaria de Agricultura e Meio Ambiente de Cambé, (43) 3174-2895.</p>"""),
+        ],
+        "faq": [
+            ("Pequena empresa de Cambé precisa entregar PGRS?", "Se gerar até 200 litros por dia e até 1.000 litros por semana, e nenhum resíduo perigoso, a coleta da prefeitura atende e o PGRS Digital não é exigido. Acima disso, sim."),
+            ("Posso fazer o PGRS sozinho?", "Não. A SAMA exige responsável técnico habilitado para elaborar e implantar o plano."),
+            ("A taxa de R$ 319 é por ano?", "O valor informado é o da análise do plano em dezembro de 2026. Confirme na SAMA a periodicidade e o valor atual antes de pagar."),
+        ],
+    },
     "pgrs": {
         "titulo": "PGRS em Londrina, Maringá e região: quem precisa e como fazer | Desvia",
         "descricao": "Quem precisa de Plano de Gerenciamento de Resíduos Sólidos, o que ele tem, o limite de grande gerador de cada cidade e onde achar transportadores e destinadores licenciados.",
@@ -136,6 +167,7 @@ PAGINAS = {
 <li>Ações em caso de acidente ou vazamento, e treinamento da equipe.</li>
 <li>Responsável técnico habilitado (com Anotação ou Registro de Responsabilidade Técnica) e prazo de revisão.</li>
 </ul>
+<p>Em Cambé, o PGRS do grande gerador é entregue à prefeitura pelo PGRS Digital: veja <a href="../pgrs-cambe/">PGRS em Cambé</a>.</p>
 <p>O PGRS não é um documento de gaveta: o MTR de cada envio e o CDF de cada destinação são a prova de que o plano está sendo cumprido. Veja <a href="../mtr-e-cdf/">MTR e CDF</a>.</p>"""),
         ],
         "cidades": True,

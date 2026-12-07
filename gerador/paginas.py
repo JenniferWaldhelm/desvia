@@ -370,6 +370,7 @@ def empresas():
 
 <section class="leia"><h2>Guias para empresas</h2><ul>
 <li><a href="pgrs/"><b>PGRS: quem precisa e como fazer</b><span>Quem é obrigado, o que o plano tem e o limite de grande gerador de cada cidade.</span></a></li>
+<li><a href="pgrs-cambe/"><b>PGRS em Cambé</b><span>Quem entrega na SAMA, a taxa de análise e o que é exigido.</span></a></li>
 <li><a href="mtr-e-cdf/"><b>MTR e CDF: como funcionam</b><span>Quem emite o manifesto e o certificado, como conferir e quanto tempo guardar.</span></a></li>
 <li><a href="../guias/residuos-perigosos/"><b>Resíduos perigosos (Classe I)</b><span>Exemplos, transporte licenciado e empresas com licença por cidade.</span></a></li>
 <li><a href="../guias/residuos-de-saude/"><b>Resíduos de serviços de saúde</b><span>Os grupos A a E, PGRSS e coleta licenciada.</span></a></li>

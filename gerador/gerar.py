@@ -1078,7 +1078,7 @@ def gerar():
 <li>emitir o <b>MTR</b> (Manifesto de Transporte de Resíduos) e guardar o <b>CDF</b> (Certificado de Destinação Final) de cada envio;</li>
 <li>ter o <b>PGRS</b> (Plano de Gerenciamento de Resíduos Sólidos), que é obrigatório para o grande gerador.</li>
 </ul>
-{(f'<p>{esc(LIMITE_GERADOR[cid_slug][1])}</p>' if LIMITE_GERADOR.get(cid_slug, ("", ""))[1] else "")}{(f'<p class="nota">Fonte: <a href="{LIMITE_GERADOR[cid_slug][3]}" target="_blank" rel="noopener">{esc(LIMITE_GERADOR[cid_slug][2])}</a>.</p>' if LIMITE_GERADOR.get(cid_slug, ("", "", "", ""))[3] else "")}
+{(f'<p>{esc(LIMITE_GERADOR[cid_slug][1])}</p>' if LIMITE_GERADOR.get(cid_slug, ("", ""))[1] else "")}{('<p><a href="../../../empresas/pgrs-cambe/">Veja como entregar o PGRS em Cambé</a>.</p>' if cid_slug == "cambe" else "")}{(f'<p class="nota">Fonte: <a href="{LIMITE_GERADOR[cid_slug][3]}" target="_blank" rel="noopener">{esc(LIMITE_GERADOR[cid_slug][2])}</a>.</p>' if LIMITE_GERADOR.get(cid_slug, ("", "", "", ""))[3] else "")}
 <p class="caixa-acoes">{f'<a class="pq-btn" href="../servicos/coleta-de-residuos-para-empresas/">Ver empresas de coleta em {esc(cidade)}</a>' if (SAIDA / cid_slug / "servicos" / "coleta-de-residuos-para-empresas").exists() else ""}<a href="../../../empresas/">Checklist para empresas</a><a href="https://wa.me/5543920024725?text=Ol%C3%A1%2C%20vim%20pelo%20Desvia%20e%20preciso%20de%20ajuda%20com%20res%C3%ADduos%20da%20minha%20empresa" target="_blank" rel="noopener" data-goatcounter-click="mawe-coleta-{cid_slug}">Fale com uma especialista</a></p>
 </section>
 
