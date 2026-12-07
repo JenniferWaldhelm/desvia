@@ -134,7 +134,7 @@ SERVICOS = [
 LIMITE_GERADOR = {
     "londrina": ("600 litros por semana", "", "", ""),
     "cambe": ("200 litros por dia ou 1.000 litros por semana",
-              "Mesmo abaixo desse volume, quem gera resíduo perigoso (Classe I) continua responsável pelo destino dele.",
+              "O grande gerador entrega o PGRS à Secretaria de Agricultura e Meio Ambiente (SAMA), pelo PGRS Digital, com taxa de análise de R$ 319 (valor de dez/2026). O plano é elaborado e implantado por responsável técnico habilitado, e cada envio de resíduo sai com MTR. Mesmo abaixo desse volume, quem gera resíduo perigoso (Classe I) continua responsável pelo destino dele.",
               "Decreto Municipal nº 545/2026 (PGRS Digital)", "https://www.cambe.pr.gov.br/index.php/pgrs-digital/"),
     "ibipora": ("600 litros por semana", "",
                 "Lei Municipal nº 2.449/2011, com redação da Lei nº 2.726/2014",
