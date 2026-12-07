@@ -188,7 +188,13 @@ PAGINAS = {
 <li><b>Quem emite:</b> o gerador, no sistema MTR do SINIR (mtr.sinir.gov.br), antes de o resíduo sair. É obrigatório em todo o país desde 2021 (Portaria MMA 280/2020).</li>
 <li><b>O que informa:</b> o resíduo, a quantidade, o transportador e o destinador. Os três precisam estar cadastrados no sistema.</li>
 <li><b>No caminho:</b> o MTR vai com a carga. Ao receber, o destinador confirma o recebimento no sistema, com a quantidade que chegou.</li>
-<li><b>No Paraná:</b> quem precisa de Autorização Ambiental do IAT para destinar resíduos também registra a saída no sistema do IAT (SGA), além do MTR do SINIR.</li>
+<li><b>Quando:</b> antes de o resíduo sair da empresa. Vale também para resíduo reciclável e para quem contrata outra empresa para transportar: o gerador continua responsável.</li>
+</ul>"""),
+            ("parana", "No Paraná: o que o IAT pede", """
+<ul>
+<li><b>Sistema do IAT (SGA-MR):</b> o uso obrigatório está suspenso por tempo indeterminado (Portaria IAT 37/2023, art. 1º). O MTR é feito no SINIR.</li>
+<li><b>Na renovação da licença:</b> entregue os MTRs do SINIR do período da licença anterior, junto com o Relatório de Recebimento de Resíduos (Portaria IAT 37/2023, art. 3º, § 2º).</li>
+<li><b>Nova autorização para destinar um resíduo já autorizado antes:</b> anexe os MTRs anteriores (art. 4º).</li>
 </ul>"""),
             ("cdf", "CDF: a prova da destinação", """
 <ul>
@@ -204,9 +210,14 @@ PAGINAS = {
 <li>Contratar transportador sem licença para a classe do resíduo (Classe I e Classe II são licenças diferentes).</li>
 <li>Não cobrar o CDF: o MTR sozinho não prova a destinação.</li>
 </ul>"""),
+            ("multas", "O que acontece se não fizer", """
+<p>A falta de MTR pode levar a multa, embargo da atividade e perda da licença. O Decreto Federal 6.514/2008 não cita o MTR pelo nome, mas pune quem deixa de dar destinação adequada ao resíduo quando a lei ou uma norma exige (art. 62, VI), com multa de R$ 5 mil a R$ 50 milhões (art. 61). Descumprir uma condição da licença sobre o MTR também é infração (art. 66, parágrafo único, II).</p>
+<p>Explicação completa, com o passo a passo no sistema: <a href="https://projetomawe.com.br/blog/mtr-ambiental-o-que-e/" data-goatcounter-click="mawe-guia-mtr-post">MTR ambiental: o que é e quem precisa emitir</a> (Projeto Mawé).</p>"""),
         ],
         "faq": [
-            ("Preciso de MTR para resíduo que vai para reciclagem?", "Em regra, sim: resíduo que sai da empresa, mesmo vendido para reciclagem, é movimentação de resíduo. Confira o seu caso no SINIR."),
+            ("Preciso de MTR para resíduo que vai para reciclagem?", "Sim. Resíduo que sai da empresa, mesmo vendido para reciclagem, precisa de MTR."),
+            ("Microempresa precisa de MTR?", "Sim, quando o tipo de resíduo é controlado pelo órgão ambiental, mesmo em pequena quantidade."),
+            ("O MTR substitui o PGRS?", "Não. O MTR registra cada carga. O PGRS é o plano de como a empresa gerencia todos os seus resíduos."),
             ("Quem paga pelo MTR?", "O sistema do SINIR é gratuito. O custo é o do transporte e da destinação."),
             ("O que é a DMR?", "A Declaração de Movimentação de Resíduos é feita no SINIR e resume os MTRs do período. Fica pendente se a empresa não declarar."),
         ],
