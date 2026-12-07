@@ -123,3 +123,8 @@ Registro das decisões que valem para o projeto inteiro e das decisões sobre po
 - Para juntar duplicados: fica a linha mais completa, recebe o que só a outra tem (CNPJ, contatos, resíduos, fontes), e a outra vira "duplicado" na Situação com o motivo na Obs.
 - Empresa de lista oficial sem CNPJ: antes de incluir, rodar a ação "Buscar empresa pelo nome (IAT e Receita)".
 - Busca por significado no site (modelo no celular): adiada. Pesaria 25 a 50 MB por visitante e só houve 2 buscas sem resultado na semana de 16 a 22/11. Rever quando a lista de buscas sem resultado crescer.
+
+## 07/12/2026 — Páginas para empresas
+- Guias de resíduos perigosos, de saúde e Classe II aprofundados (exemplos, transporte licenciado, responsabilidade do gerador, grupos A a E, empresas com licença válida por cidade), com título e descrição voltados às buscas de empresa que já aparecem no Search Console.
+- Novas páginas /empresas/pgrs/ (quem precisa, conteúdo, limite de grande gerador por cidade com a lei, empresas de coleta por cidade) e /empresas/mtr-e-cdf/. Conteúdo em gerador/guias_empresa.py.
+- Regra da Jen: toda página nova para empresas leva o formulário de e-mail (função form_email em gerador/paginas.py). Ele só aparece quando MAILCHIMP_EMPRESAS tiver o endereço do formulário do Mailchimp.
