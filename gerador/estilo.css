@@ -570,3 +570,11 @@ p.conferido.conf-ok { color: #155E45; font-weight: 600; }
 .tel-bt svg { width: 18px; height: 18px; fill: currentColor; }
 .tel-bt:hover, .tel-bt:focus-visible { background: #E2F1E7; }
 .tel-bt.copiado { background: #E2F1E7; color: #155E45; }
+
+/* ══ Formulário de e-mail para empresas (07/12/2026) ══ */
+.news { margin: 20px 0 8px; border: 1px solid var(--cinza-claro); border-radius: 12px; padding: 16px 18px; background: #fff; position: relative; }
+.news-campos { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 6px; }
+.news input[type=email] { flex: 1 1 240px; padding: 10px 12px; border: 1px solid var(--cinza-claro); border-radius: 10px; font: inherit; }
+.news button { background: var(--verde); color: #fff; border: 0; border-radius: 10px; padding: 10px 16px; font-weight: 700; cursor: pointer; }
+.news-lgpd { font-size: .85rem; color: var(--cinza); }
+.visivel-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

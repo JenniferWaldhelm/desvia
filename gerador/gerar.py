@@ -462,6 +462,7 @@ REGRAS_LOCAIS = {
     ("londrina", "poda-e-galhos"): "Em Londrina, os pontos de entrega da prefeitura (PEVs) das zonas Norte e Sul recebem de graça até 1 metro cúbico (m³) de poda por pessoa por mês. O PEV Zona Leste não recebe poda. Leve documento com foto.",
 }
 
+SERV_CONT = {}  # cidade -> serviço -> nº de empresas (para a página do PGRS)
 ORDEM_STATUS = {"valida": 0, "vencendo": 1, "publico": 2, "entrega": 2, "vencida": 3, "nao_localizada": 4}
 EMPRESA_TOKENS = ["ltda", " me", "eireli", "s/a", " sa", "epp", "coop", "associa", "ong ", "programa", "pev ",
                   "cmtu", "prefeitura", "projeto", "central", "ambiental", "comerc", "industr", "recicla",
@@ -956,6 +957,7 @@ def gerar():
                 continue
             pts.sort(key=lambda p: (ORDEM_STATUS[p["_status"]], norm(p["Nome"])))
             serv_links.append((sv_slug, sv_nome, len(pts)))
+            SERV_CONT.setdefault(cid_slug, {})[sv_slug] = len(pts)
             url = f"{BASE_URL}/residuos/{cid_slug}/servicos/{sv_slug}/"
             n_val = sum(1 for p in pts if p["_status"] in ("valida", "vencendo"))
             faq = [(f"Como escolher {sv_nome.lower()} em {cidade}?",
@@ -1152,7 +1154,12 @@ def gerar():
     for slug, _ in cats_geral:
         if slug not in site_desvia.G.GUIAS:
             continue
-        titulo, descricao, corpo, jsonld = site_desvia.guia(slug, nomes, contagens, CIDADES)
+        validas = {}
+        for p in pontos:
+            if slug in p["_cats"] and p["_status"] in ("valida", "vencendo") and p["Tipo de ponto"] in EMPRESA:
+                for c in p["_cidades"] & set(CIDADES):
+                    validas[c] = validas.get(c, 0) + 1
+        titulo, descricao, corpo, jsonld = site_desvia.guia(slug, nomes, contagens, CIDADES, validas)
         destino = pasta_guias / slug / "index.html"
         destino.parent.mkdir(parents=True)
         destino.write_text(artigo(pagina(titulo, descricao, f"{BASE_URL}/guias/{slug}/", "../../", corpo, jsonld), "../../",
@@ -1181,6 +1188,15 @@ def gerar():
                "Checklist de 6 perguntas sobre licença ambiental, PGRS, MTR, CDF e declarações, com o calendário de obrigações de resíduos para empresas.",
                f"{BASE_URL}/empresas/", "../", site_desvia.empresas(), []), encoding="utf-8")
     urls.insert(len(PAGINAS_FIXAS), (f"{BASE_URL}/empresas/", "0.8"))
+    # páginas para empresas: PGRS, MTR e CDF (07/12/2026)
+    for slug in site_desvia.GE.PAGINAS:
+        titulo, descricao, corpo, jsonld = site_desvia.pagina_empresa(
+            slug, CIDADES, LIMITE_GERADOR, {c: v.get("coleta-de-residuos-para-empresas", 0) for c, v in SERV_CONT.items()})
+        destino = pasta_emp / slug / "index.html"
+        destino.parent.mkdir(exist_ok=True)
+        destino.write_text(artigo(pagina(titulo, descricao, f"{BASE_URL}/empresas/{slug}/", "../../", corpo, jsonld), "../../",
+                                  ("residuos-perigosos", "residuos-de-saude", "residuos-classe-ii")), encoding="utf-8")
+        urls.append((f"{BASE_URL}/empresas/{slug}/", "0.8"))
 
     # página inicial (busca única)
     ctx = {"norm": norm, "selo": selo_licenca, "aviso_cnpj": aviso_cnpj, "obs_publica": obs_publica,

@@ -4,6 +4,7 @@ from sinonimos import SINONIMOS
 from html import escape as _esc
 
 import guias as G
+import guias_empresa as GE
 import hub
 
 WHATSAPP = hub.WHATSAPP
@@ -163,27 +164,58 @@ var DESVIA_CIDADES = {json.dumps(cidades, ensure_ascii=False)};
     return corpo, jsonld
 
 
-def guia(slug, nomes, contagens, cidades):
+# Formulário de e-mail para empresas (Mailchimp). Endereço do "action" do formulário incorporado
+# do público "Desvia empresas". Vazio = o bloco não aparece.
+MAILCHIMP_EMPRESAS = ""
+
+
+def form_email(origem):
+    """Captura de e-mail para empresas: boletim mensal. Sempre nas páginas para empresas (pedido da Jen, 07/12/2026)."""
+    if not MAILCHIMP_EMPRESAS:
+        return ""
+    from urllib.parse import urlparse, parse_qs
+    q = parse_qs(urlparse(MAILCHIMP_EMPRESAS).query)
+    isca = f"b_{q.get('u', [''])[0]}_{q.get('id', [''])[0]}"
+    return f"""<form class="news" action="{esc(MAILCHIMP_EMPRESAS)}" method="post" target="_blank" data-goatcounter-click="email-empresas-{esc(origem)}">
+<p><b>Receba por e-mail o que muda para empresas</b> em resíduos e licenciamento no Paraná: prazos, normas novas e licenças vencendo. Um e-mail por mês.</p>
+<div class="news-campos"><label for="news-email" class="visivel-leitor">Seu e-mail</label><input type="email" name="EMAIL" id="news-email" required placeholder="seu e-mail profissional" autocomplete="email">
+<input type="hidden" name="ORIGEM" value="{esc(origem)}"><div aria-hidden="true" style="position:absolute;left:-5000px"><input type="text" name="{esc(isca)}" tabindex="-1" value=""></div>
+<button type="submit">Quero receber</button></div>
+<p class="news-lgpd">Ao se inscrever, você concorda em receber e-mails do Projeto Desvia. Dá para sair a qualquer momento pelo link no fim de cada e-mail. <a href="{'../' * origem.count('/')}../privacidade/">Privacidade</a>.</p>
+</form>"""
+
+
+def _validas_html(slug, cidades, validas):
+    itens = "".join(f'<li><a href="../../residuos/{c}/{slug}/"><span>{esc(nome)}</span><small>{validas[c]} com licença válida</small></a></li>'
+                    for c, nome in cidades.items() if validas.get(c))
+    return itens
+
+
+def guia(slug, nomes, contagens, cidades, validas=None):
     g = G.GUIAS[slug]
+    x = GE.EXTRA.get(slug, {})
     frase, curto = nomes[slug]
     casa = "".join(f"<li>{esc(x)}</li>" for x in g["casa"])
     lei = "".join(f"<li>{esc(x)}</li>" for x in g["lei"])
     onde = "".join(
         f'<li><a href="../../residuos/{c}/{slug}/"><span>{esc(nome)}</span><small>{contagens[c][slug]} {"opção" if contagens[c][slug] == 1 else "opções"}</small></a></li>'
         for c, nome in cidades.items() if slug in contagens[c])
-    faq = g["faq"]
+    faq = g["faq"] + x.get("faq_extra", [])
     faq_html = "".join(f'<details><summary>{esc(q)}</summary><p>{esc(r)}</p></details>' for q, r in faq)
     corpo = f"""<nav class="trilha" aria-label="Você está em"><a href="../../">Início</a> › <a href="../">Guias</a> › {esc(curto)}</nav>
 <article class="guia">
 <h1>Como descartar {esc(frase)}</h1>
 <p class="resposta">{esc(g['intro'])}</p>
-<nav class="sumario" aria-label="Neste guia"><a href="#casa">Em casa</a><a href="#empresa">Na empresa</a><a href="#lei">O que diz a lei</a><a href="#onde">Onde levar</a><a href="#duvidas">Dúvidas</a></nav>
+<nav class="sumario" aria-label="Neste guia"><a href="#casa">Em casa</a><a href="#empresa">Na empresa</a>{"".join(f'<a href="#{i}">{esc(t)}</a>' for i, t, _ in x.get("secoes", [])[:2])}<a href="#lei">O que diz a lei</a><a href="#onde">Onde levar</a><a href="#duvidas">Dúvidas</a></nav>
 <h2 id="casa">Em casa</h2><ul>{casa}</ul>
 <h2 id="empresa">Na empresa</h2><p>{esc(g['empresa'])}</p>
+{"".join(f'<h2 id="{i}">{esc(t)}</h2>{h}' for i, t, h in x.get("secoes", []))}
 <h2 id="lei">O que diz a lei</h2><ul>{lei}</ul>
 <h2 id="onde">Onde levar</h2>
 {f'<ul class="grade">{onde}</ul>' if onde else '<p>Ainda não temos pontos cadastrados para este resíduo nas cidades atendidas.</p>'}
+{(f'<h3>Empresas com licença válida, por cidade</h3><ul class="grade">{_validas_html(slug, cidades, validas)}</ul>') if x and validas and _validas_html(slug, cidades, validas) else ""}
 <div class="cta-inline"><p><b>Precisa de ajuda com o PGRS ou com a destinação da sua empresa?</b> O Projeto Desvia orienta gratuitamente.</p><a href="{WHATSAPP}" target="_blank" rel="noopener">Falar no WhatsApp</a></div>
+{form_email("guias/" + slug) if x else ""}
 <h2 id="duvidas">Perguntas frequentes</h2>
 <section class="faq">{faq_html}</section>
 </article>"""
@@ -193,9 +225,51 @@ def guia(slug, nomes, contagens, cidades):
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]},
     ]
-    titulo = f"Como descartar {frase}: em casa, na empresa e onde levar | Desvia"
-    descricao = f"Guia completo para descartar {frase}: passo a passo em casa, obrigações da empresa, o que diz a lei e pontos de entrega por cidade."
+    titulo = x.get("titulo") or f"Como descartar {frase}: em casa, na empresa e onde levar | Desvia"
+    descricao = x.get("descricao") or f"Guia completo para descartar {frase}: passo a passo em casa, obrigações da empresa, o que diz a lei e pontos de entrega por cidade."
     return titulo, descricao, corpo, jsonld
+
+
+def pagina_empresa(slug, cidades, limites, contagens_emp):
+    """Páginas em /empresas/<slug>/ (PGRS, MTR e CDF)."""
+    pg = GE.PAGINAS[slug]
+    secoes = "".join(f'<h2 id="{i}">{esc(t)}</h2>{h}' for i, t, h in pg["secoes"])
+    tab = ""
+    if pg.get("cidades"):
+        linhas = []
+        for c, nome in cidades.items():
+            if c not in limites:
+                continue
+            lim, obs, fonte, link = limites[c]
+            fonte_html = (f'<a href="{esc(link)}" target="_blank" rel="noopener">{esc(fonte)}</a>' if link else esc(fonte)) if fonte else "Prefeitura"
+            n = contagens_emp.get(c, 0)
+            emp = f'<a href="../../residuos/{c}/servicos/coleta-de-residuos-para-empresas/">{n} {"empresa" if n == 1 else "empresas"}</a>' if n else "–"
+            linhas.append(f"<tr><td>{esc(nome)}</td><td>Acima de {esc(lim)}{('. ' + esc(obs)) if obs else ''}</td><td>{fonte_html}</td><td>{emp}</td></tr>")
+        tab = (f'<h2 id="cidades">Limite de grande gerador e empresas de coleta por cidade</h2>'
+               f'<p>Quem gera mais que o limite do pequeno gerador não pode usar a coleta da prefeitura: contrata a própria coleta e, em geral, precisa de PGRS. '
+               f'Quem gera resíduo perigoso precisa de PGRS em qualquer volume.</p>'
+               f'<div class="tabela-rolar"><table class="tabela"><thead><tr><th>Cidade</th><th>É grande gerador quem gera</th><th>Fonte</th><th>Coleta para empresas</th></tr></thead>'
+               f'<tbody>{"".join(linhas)}</tbody></table></div>')
+    faq_html = "".join(f'<details><summary>{esc(q)}</summary><p>{esc(r)}</p></details>' for q, r in pg["faq"])
+    corpo = f"""<nav class="trilha" aria-label="Você está em"><a href="../../">Início</a> › <a href="../">Empresas</a> › {esc(pg['h1'].split(':')[0])}</nav>
+<article class="guia">
+<h1>{esc(pg['h1'])}</h1>
+<p class="resposta">{esc(pg['intro'])}</p>
+<nav class="sumario" aria-label="Nesta página">{"".join(f'<a href="#{i}">{esc(t)}</a>' for i, t, _ in pg["secoes"])}{'<a href="#cidades">Por cidade</a>' if tab else ''}<a href="#duvidas">Dúvidas</a></nav>
+{secoes}
+{tab}
+<div class="cta-inline"><p><b>Precisa fazer ou atualizar o PGRS, ou organizar MTR e CDF?</b> Fale com uma engenheira ambiental.</p><a href="{WHATSAPP}" target="_blank" rel="noopener" data-goatcounter-click="mawe-empresas-{slug}">Falar no WhatsApp</a></div>
+{form_email("empresas/" + slug)}
+<p>Veja também: <a href="../">checklist para empresas</a>, <a href="../../guias/residuos-perigosos/">resíduos perigosos</a>, <a href="../../guias/residuos-de-saude/">resíduos de saúde</a> e <a href="../../guias/residuos-classe-ii/">resíduos Classe II</a>.</p>
+<h2 id="duvidas">Perguntas frequentes</h2>
+<section class="faq">{faq_html}</section>
+</article>"""
+    jsonld = [
+        {"@context": "https://schema.org", "@type": "Article", "headline": pg["h1"], "author": {"@type": "Organization", "name": "Projeto Desvia"}},
+        {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in pg["faq"]]},
+    ]
+    return pg["titulo"], pg["descricao"], corpo, jsonld
 
 
 def indice_guias(nomes, cats_ordem):
@@ -293,6 +367,15 @@ def empresas():
 <ul class="cal">{cal}</ul>
 <p class="sub">Encontre transportadores e destinadores licenciados na sua cidade: <a href="../residuos/">ver cidades</a>.</p>
 </section>
+
+<section class="leia"><h2>Guias para empresas</h2><ul>
+<li><a href="pgrs/"><b>PGRS: quem precisa e como fazer</b><span>Quem é obrigado, o que o plano tem e o limite de grande gerador de cada cidade.</span></a></li>
+<li><a href="mtr-e-cdf/"><b>MTR e CDF: como funcionam</b><span>Quem emite o manifesto e o certificado, como conferir e quanto tempo guardar.</span></a></li>
+<li><a href="../guias/residuos-perigosos/"><b>Resíduos perigosos (Classe I)</b><span>Exemplos, transporte licenciado e empresas com licença por cidade.</span></a></li>
+<li><a href="../guias/residuos-de-saude/"><b>Resíduos de serviços de saúde</b><span>Os grupos A a E, PGRSS e coleta licenciada.</span></a></li>
+<li><a href="../guias/residuos-classe-ii/"><b>Resíduos não perigosos (Classe II)</b><span>Quando a prefeitura não leva e como contratar.</span></a></li>
+</ul></section>
+{form_email("empresas")}
 
 <section class="servicos" id="servicos">
 <div class="serv-box">
