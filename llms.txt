@@ -2,7 +2,7 @@
 
 > Onde descartar cada resíduo no Paraná: pontos de entrega, cooperativas e empresas de coleta, transporte e destinação, com a situação da licença ambiental de cada uma. Reúne dados públicos do IAT, do Cadastro Técnico Federal do IBAMA e das prefeituras municipais.
 
-Dados atualizados em 07/12/2026. A situação da licença reflete as bases públicas na data da consulta; "licença não localizada" significa que nada foi encontrado nas bases consultadas, não que a empresa seja irregular.
+Dados atualizados em 08/12/2026. A situação da licença reflete as bases públicas na data da consulta; "licença não localizada" significa que nada foi encontrado nas bases consultadas, não que a empresa seja irregular.
 
 ## Busca
 - [Busca por resíduo e cidade](https://desvia.eco.br/): mapa e lista com filtros. Aceita ?q=<resíduo>&cidade=<cidade>&r=<tipo>.
@@ -83,7 +83,7 @@ Dados atualizados em 07/12/2026. A situação da licença reflete as bases públ
   - [Onde descartar escovas de dente e esponjas em Maringá](https://desvia.eco.br/residuos/maringa/escovas-e-esponjas/)
   - [Onde descartar resíduos perigosos (Classe I) em Maringá](https://desvia.eco.br/residuos/maringa/residuos-perigosos/)
   - [Onde descartar resíduos industriais não perigosos (Classe II) em Maringá](https://desvia.eco.br/residuos/maringa/residuos-classe-ii/)
-- [Rolândia](https://desvia.eco.br/residuos/rolandia/): 69 pontos e empresas, 13 tipos de resíduo, obrigações das empresas
+- [Rolândia](https://desvia.eco.br/residuos/rolandia/): 70 pontos e empresas, 13 tipos de resíduo, obrigações das empresas
   - [Onde descartar pneus em Rolândia](https://desvia.eco.br/residuos/rolandia/pneus/)
   - [Onde descartar eletrônicos em Rolândia](https://desvia.eco.br/residuos/rolandia/eletronicos/)
   - [Onde descartar pilhas e baterias em Rolândia](https://desvia.eco.br/residuos/rolandia/pilhas-e-baterias/)
