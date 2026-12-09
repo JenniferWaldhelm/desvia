@@ -980,3 +980,9 @@ details > summary { cursor: pointer; }
 .limpar, .limpar-form { min-height: 44px; }
 .card-acao a, .obr a, .obr-cta a { display: inline-flex; align-items: center; min-height: 44px; }
 .checklist input[type=radio], .filtro-lic input[type=checkbox] { width: 20px; height: 20px; }
+.grade-guias { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+.grade-guias a { align-items: flex-start; gap: 6px; padding: 18px; border: 2.5px solid var(--tinta); border-radius: 18px; box-shadow: 4px 4px 0 var(--tinta); }
+.grade-guias a:hover { background: var(--limao); }
+.grade-guias .gi { width: 72px; height: 72px; margin-bottom: 6px; }
+.grade-guias span { font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.15rem; font-weight: 800; letter-spacing: -.01em; }
+.grade-guias small { font-size: .9rem; line-height: 1.4; }

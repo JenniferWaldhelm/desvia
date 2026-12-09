@@ -35,6 +35,20 @@ def fontes_usadas(pontos):
 
 
 GUIA_ICONES = {
+ "embalagens-de-agrotoxico": ('#7CB518','<path d="M16 14h16l2 6v20H14V20zM20 8h8v6h-8zM18 28h12M18 34h12"/>'),
+ "limpa-fossa": ('#8A5A33','<rect x="6" y="24" width="30" height="14" rx="3"/><path d="M36 28h6M36 34h6M12 24v-6h10v6M10 38v3M32 38v3"/>'),
+ "madeira": ('#B07A3C','<ellipse cx="24" cy="14" rx="14" ry="6"/><path d="M10 14v20c0 3 6 6 14 6s14-3 14-6V14M18 14c0 2 3 3 6 3"/>'),
+ "oleo-lubrificante": ('#222','<path d="M12 36h24l-3-16H15zM20 20v-6h8v6M30 12l8-4M24 28c3 3 3 5 0 6-3-1-3-3 0-6z"/>'),
+ "organicos": ('#2E9A5B','<path d="M10 38c0-16 10-26 28-28 0 18-10 28-28 28zM10 38l16-16"/>'),
+ "poda-e-galhos": ('#2E9A5B','<path d="M24 42V22M24 30l-9-8M24 26l9-9M24 22V8M15 22l-5-5M33 17l5-5"/><circle cx="24" cy="8" r="3"/>'),
+ "residuos-classe-ii": ('#8E98A3','<path d="M14 14h20l-2 26H16zM10 14h28M20 8h8v6M20 22v12M28 22v12"/>'),
+ "residuos-de-saude": ('#E94B4B','<rect x="8" y="14" width="32" height="26" rx="4"/><path d="M24 20v14M17 27h14M18 14v-4h12v4"/>'),
+ "residuos-perigosos": ('#F2C230','<path d="M24 6l19 34H5zM24 18v10M24 32v3"/>'),
+ "tintas-e-solventes": ('#F28C30','<path d="M10 20h28l-3 20H13zM14 20v-4a10 10 0 0 1 20 0v4M10 28h28"/>'),
+ "como-separar-o-lixo": ('#2F6FDE','<path d="M12 12h10v10H12zM26 12h10v10H26zM12 26h10v10H12zM26 26h10v10H26z"/>'),
+ "reciclaveis": ('#2F6FDE','<path d="M16 10l8-4 8 8M32 14l-4 8h10M34 36l-8 4-6-8M20 32l8-2-2 10M12 34l-4-8 12-2"/>'),
+ "sucata-metalica": ('#8E98A3','<path d="M8 30l8-10h20l4 10zM8 30v8h32v-8M16 30v8M24 30v8M32 30v8"/>'),
+ "texteis": ('#E94B8B','<path d="M16 8l-10 8 6 6 4-3v21h16V19l4 3 6-6-10-8c-1 4-4 6-8 6s-7-2-8-6z"/>'),
  "pilhas-e-baterias": ('#E94B4B','<rect x="14" y="16" width="20" height="26" rx="3"/><path d="M20 12h8v4h-8zM19 26l6-5v5h4l-6 6v-5z"/>'),
  "eletronicos": ('#2F6FDE','<rect x="8" y="12" width="32" height="20" rx="3"/><path d="M18 40h12M24 32v8"/>'),
  "oleo-de-cozinha": ('#8A5A33','<path d="M24 8c6 8 11 14 11 21a11 11 0 0 1-22 0c0-7 5-13 11-21z"/><path d="M19 30a5 5 0 0 0 5 5"/>'),
@@ -357,13 +371,13 @@ def pagina_empresa(slug, cidades, limites, contagens_emp):
 
 def indice_guias(nomes, cats_ordem):
     itens = "".join(
-        f'<li><a href="{s}/"><span>{esc(nomes[s][1])}</span><small>{esc(G.GUIAS[s]["intro"][:90].rsplit(" ", 1)[0])}…</small></a></li>'
+        f'<li><a href="{s}/">{guia_icone(s)}<span>{esc(nomes[s][1])}</span><small>{esc(G.GUIAS[s]["intro"][:90].rsplit(" ", 1)[0])}…</small></a></li>'
         for s, _ in cats_ordem if s in G.GUIAS)
     return f"""<nav class="trilha" aria-label="Você está em"><a href="../">Início</a> › Guias</nav>
 <h1>Guias de descarte</h1>
 <p class="resposta">Como descartar cada tipo de resíduo em casa e na empresa, o que diz a lei e onde levar em cada cidade.</p>
 <p class="cta-inline"><span><b>Como fazer as pessoas separarem o lixo:</b> o que funciona em casa, no condomínio, na escola e na empresa.</span><a href="como-separar-o-lixo/">Ler o guia</a></p>
-<ul class="grade">{itens}</ul>"""
+<ul class="grade grade-guias">{itens}</ul>"""
 
 
 # ── Página para empresas: checklist + calendário + serviços técnicos ──
