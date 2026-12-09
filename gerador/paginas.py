@@ -34,6 +34,21 @@ def fontes_usadas(pontos):
     return sorted(achadas)
 
 
+GUIA_ICONES = {
+ "pilhas-e-baterias": ('#E94B4B','<rect x="14" y="16" width="20" height="26" rx="3"/><path d="M20 12h8v4h-8zM19 26l6-5v5h4l-6 6v-5z"/>'),
+ "eletronicos": ('#2F6FDE','<rect x="8" y="12" width="32" height="20" rx="3"/><path d="M18 40h12M24 32v8"/>'),
+ "oleo-de-cozinha": ('#8A5A33','<path d="M24 8c6 8 11 14 11 21a11 11 0 0 1-22 0c0-7 5-13 11-21z"/><path d="M19 30a5 5 0 0 0 5 5"/>'),
+ "entulho": ('#8E98A3','<path d="M6 38h36M10 38V28h12v10M22 38V24h14v14M16 28v-4h8"/>'),
+ "lampadas": ('#F2C230','<path d="M24 7a11 11 0 0 0-6 20v5h12v-5a11 11 0 0 0-6-20zM19 37h10M21 41h6"/>'),
+ "pneus": ('#222','<circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="6"/><path d="M24 8v10M24 30v10M8 24h10M30 24h10"/>'),
+ "medicamentos": ('#E94B8B','<rect x="8" y="17" width="32" height="14" rx="7" transform="rotate(-35 24 24)"/><path d="M19 12l10 24" transform="rotate(-35 24 24) translate(0 0)"/>'),
+ "moveis-e-volumosos": ('#2E9A5B','<path d="M10 22v-6a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v6M6 24a4 4 0 0 1 8 0v4h20v-4a4 4 0 0 1 8 0v10H6zM12 38v4M36 38v4"/>'),
+}
+def guia_icone(s):
+    cor, d = GUIA_ICONES.get(s, ("#145C43", '<circle cx="24" cy="24" r="14"/><path d="M18 24l5 5 8-10"/>'))
+    return (f'<svg class="gi" viewBox="0 0 48 48" width="56" height="56" aria-hidden="true" fill="none" stroke="#0D2A21" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">'
+            f'<circle cx="24" cy="24" r="23" fill="{cor}" fill-opacity=".22" stroke="none"/>{d}</svg>')
+
 def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
     total = len(pontos)
     fontes = fontes_usadas(pontos)
@@ -46,7 +61,7 @@ def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
     atalhos_html = "".join(f'<button type="button" data-atalho="{s}">{esc(nomes[s][1])}</button>'
                            for s in atalhos if s in dict(cats_ordem))
     guias_html = "".join(
-        f'<li><a href="guias/{s}/"><span>{esc(nomes[s][1])}</span><small>{esc(G.GUIAS[s]["intro"][:80].rsplit(" ", 1)[0])}…</small></a></li>'
+        f'<li><a href="guias/{s}/">{guia_icone(s)}<span>{esc(nomes[s][1])}</span><small>{esc(G.GUIAS[s]["intro"][:80].rsplit(" ", 1)[0])}…</small></a></li>'
         for s in atalhos if s in G.GUIAS and s in dict(cats_ordem))
     cidades_html = "".join(
         f'<li><a href="residuos/{s}/"><span>{esc(c)}</span><small>{len(contagens[s])} tipos de resíduo</small></a></li>'
@@ -54,11 +69,12 @@ def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
     n_pts = {cs: sum(1 for p in pontos if cs in p["_cidades"]) for cs in cidades}
     REGIOES = [("Região de Londrina", ["londrina", "cambe", "ibipora", "rolandia", "arapongas", "apucarana", "cambira", "jandaia-do-sul"]),
                ("Região de Maringá", ["maringa", "sarandi", "marialva", "mandaguari"])]
+    pin = '<svg class="pin" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="#0D2A21" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z" fill="#CFF36B"/><circle cx="12" cy="9" r="2.5"/></svg>'
     regioes_html = "".join(
-        f'<div class="regiao"><h3>{esc(nome)}</h3><ul>'
-        + "".join(f'<li><a href="residuos/{s}/"><span>{esc(cidades[s])}</span><small>{n_pts[s]} pontos</small></a></li>'
+        f'<h3 class="regiao-t">{esc(nome)}</h3><ul class="fontes-grade cid-cards">'
+        + "".join(f'<li><a href="residuos/{s}/">{pin}<b>{esc(cidades[s])}</b><span>{n_pts[s]} pontos</span></a></li>'
                   for s in lista if s in cidades)
-        + "</ul></div>" for nome, lista in REGIOES)
+        + "</ul>" for nome, lista in REGIOES)
     FONTES_TXT = [
         ("IAT", "Instituto Água e Terra: licença ambiental das empresas no Paraná."),
         ("Ibama (CTF)", "Cadastro Técnico Federal: quem declara atividade com resíduos."),
@@ -80,14 +96,14 @@ def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
     total_fmt = f"{total:,}".replace(",", ".")
     corpo = f"""<section class="hero-busca hero-c">
  <div class="hero-txt">
-  <p class="selo-hero">{total_fmt} pontos · {len(cidades)} cidades</p>
   <h1>Pra onde vai <em>isso?</em></h1>
   <p class="lead">Onde descartar, doar ou reciclar no norte do Paraná: pontos de entrega, brechós, cooperativas e empresas de coleta em {len(cidades)} cidades, com a situação da licença ambiental de cada empresa.</p>
   <form class="busca" id="busca" role="search" toolname="buscar_onde_descartar_formulario" tooldescription="Busca onde descartar um resíduo em uma cidade, com a licença ambiental de cada empresa.">
     <label class="campo"><span>O que você tem?</span><input id="q" name="q" type="search" toolparamdescription="Resíduo a descartar, por exemplo pilha, óleo, entulho" placeholder="sofá, roupa, pilha, remédio, entulho…" autocomplete="off"></label>
-    <label class="campo campo-cidade"><span>Cidade</span><select id="cidade" name="cidade" toolparamdescription="Cidade"><option value="">Todas as cidades</option>{opcoes_cidade}</select></label>
+    <label class="campo campo-cidade"><span>Cidade</span><select id="cidade" name="cidade" toolparamdescription="Cidade"><option value="">Todas</option>{opcoes_cidade}</select></label>
     <button type="submit">Buscar</button>
     <button type="button" class="btn-perto" data-perto>📍 Perto de mim</button>
+    <button type="button" class="btn-ajuda" data-ajuda>🧭 Me ajude a decidir</button>
     <details class="mais-filtros mf-home" id="maisFiltros"><summary>Filtros <span class="n-filtros" id="nFiltros"></span></summary><div class="busca-filtros">
       <label class="filtro"><span>O que você quer fazer</span><select id="fQuem" name="quem">
         <option value="todos">Tudo</option><option value="doar">Doar</option><option value="vender">Vender ou trocar</option>
@@ -98,10 +114,8 @@ def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
     </div></details>
   <button type="button" class="limpar limpar-form" data-limpar>✕ Limpar filtros</button>
   </form>
-  <button type="button" class="btn-ajuda" data-ajuda>🧭 Não sabe se doa, vende ou descarta? Me ajude a decidir</button>
-  <ul class="selos"><li>{total} pontos e empresas</li><li>{len(cidades)} cidades</li><li title="{esc(", ".join(fontes))}">{len(fontes)} fontes consultadas</li><li>Licença ambiental conferida</li></ul>
- </div>
- <figure class="hero-foto"><div class="moldura"><picture><source type="image/webp" srcset="imagens/hero-mascara-640.webp 640w, imagens/hero-mascara.webp 1024w" sizes="(max-width: 860px) 100vw, 560px"><img src="imagens/hero-mascara.webp" alt="Moça de máscara deixando um copo descartável em uma lixeira de coleta em um parque" width="1024" height="681" fetchpriority="high" decoding="async"></picture></div><figcaption class="etq">Cada coisa, um destino</figcaption></figure>
+   </div>
+ <figure class="hero-foto"><div class="moldura"><picture><source type="image/webp" srcset="imagens/hero-mascara-640.webp 640w, imagens/hero-mascara.webp 1024w" sizes="(max-width: 860px) 100vw, 560px"><img src="imagens/hero-mascara.webp" alt="Moça de máscara deixando um copo descartável em uma lixeira de coleta em um parque" width="1024" height="681" fetchpriority="high" decoding="async"></picture></div><figcaption class="etq">Cada coisa, um destino</figcaption><ul class="selos"><li>{total} pontos e empresas</li><li>{len(cidades)} cidades</li><li title="{esc(", ".join(fontes))}">{len(fontes)} fontes consultadas</li><li>Licença ambiental conferida</li></ul></figure>
 </section>
 <div class="tira-cores" aria-hidden="true"><i style="background:var(--c-perigoso)"></i><i style="background:var(--c-papel)"></i><i style="background:var(--c-plastico)"></i><i style="background:var(--c-vidro)"></i><i style="background:var(--c-metal)"></i><i style="background:#1B1B1B"></i><i style="background:var(--c-organico)"></i><i style="background:var(--c-outros)"></i></div>
 

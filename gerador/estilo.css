@@ -734,3 +734,59 @@ footer a { color: #F3EEDF; }
   .menu { gap: 6px; }
   .menu .cid-sel { max-width: 96px; }
 }
+/* Ajustes pós-prévia (dez/2026) */
+.hero-c { grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); align-items: stretch; gap: 40px; }
+.hero-c .hero-txt { display: flex; flex-direction: column; justify-content: center; }
+.hero-c h1 { font-size: clamp(3rem, 7vw, 5.4rem); margin-bottom: 14px; }
+.hero-c .lead { font-size: 1.05rem; margin-bottom: 18px; }
+.hero-c .busca { flex-direction: row; flex-wrap: wrap; }
+.hero-c .busca .campo { padding: 10px 16px; }
+.hero-c .busca .campo:not(.campo-cidade) { flex: 1 1 55%; }
+.hero-c .busca .campo + .campo { border-top: 0; border-left: 3px solid var(--tinta); }
+.hero-c .busca .campo-cidade { flex: 1 1 36%; }
+.hero-c .busca > button[type=submit] { flex: 1 0 100%; }
+.hero-c .busca .btn-perto, .hero-c .busca .btn-ajuda { flex: 1 1 auto; border: 0; border-top: 3px solid var(--tinta); border-radius: 0; background: var(--papel, #F3EEDF); color: var(--tinta); font-size: .92rem; padding: 0 12px; min-height: 48px; }
+.hero-c .busca .btn-ajuda { border-left: 3px solid var(--tinta); }
+.hero-c .busca .btn-perto:hover, .hero-c .busca .btn-ajuda:hover { background: var(--limao); }
+.hero-c .busca .mais-filtros { flex: 1 0 100%; border-top: 3px solid var(--tinta); }
+.hero-foto { display: flex; flex-direction: column; gap: 14px; }
+.hero-foto .moldura { aspect-ratio: auto; flex: 1 1 auto; min-height: 380px; }
+.hero-foto .selos { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 10px; margin: 0; padding: 0; font: 500 .78rem 'DM Mono', monospace; color: var(--cinza); }
+.hero-foto .selos li { background: #fff; border: 1.5px solid var(--tinta); border-radius: 999px; padding: 3px 10px; }
+.hero-foto .etq { bottom: auto; top: auto; }
+.cid-cards { grid-template-columns: repeat(4, 1fr); margin-bottom: 22px; }
+.cid-cards li { padding: 0; }
+.cid-cards a { display: grid; grid-template-columns: auto 1fr; column-gap: 10px; align-items: center; padding: 16px; text-decoration: none; color: var(--tinta); min-height: 64px; }
+.cid-cards a:hover { background: var(--limao); }
+.cid-cards .pin { grid-row: span 2; }
+.cid-cards b { margin: 0; } .cid-cards span { font-size: .85rem; color: var(--cinza); }
+.regiao-t { font: 500 .8rem 'DM Mono', monospace; text-transform: uppercase; letter-spacing: .08em; margin: 18px 0 10px; }
+@media (max-width: 800px) { .cid-cards { grid-template-columns: repeat(2, 1fr); } }
+.grade .gi { margin-bottom: 8px; }
+.compartilhar-bt a.rede, .compartilhar-bt .copiar { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; padding: 0; border: 2.5px solid var(--tinta); border-radius: 50%; color: var(--tinta); background: #fff; }
+.compartilhar-bt a.rede:hover, .compartilhar-bt .copiar:hover { background: var(--limao); }
+.compartilhar-bt .copiar.ok { background: var(--limao); }
+.rod-cidades { font-size: .88rem; line-height: 1.9; margin: 14px 0 0; }
+.rod-cidades a { color: inherit; padding: 6px 2px; }
+@media (max-width: 860px) {
+  .hero-c .busca .campo:not(.campo-cidade), .hero-c .busca .campo-cidade { flex: 1 1 100%; }
+  .hero-c .busca .campo + .campo { border-left: 0; border-top: 3px solid var(--tinta); }
+  .hero-foto .moldura { min-height: 0; aspect-ratio: 4 / 3; flex: none; }
+}
+.cidades-sec .regioes { display: block; }
+.cid-cards { min-width: 0; }
+.cid-cards li, .cid-cards a { min-width: 0; }
+.hero-c .busca .btn-perto, .hero-c .busca .btn-ajuda { flex: 1 1 45%; width: auto; text-align: center; }
+.hero-c .busca .btn-perto { order: 3; } .hero-c .busca .btn-ajuda { order: 4; }
+.hero-c .busca .mais-filtros { order: 5; }
+.hero-c .busca .limpar-form { order: 6; }
+@media (max-width: 860px) {
+  .hero-c { grid-template-columns: 1fr; gap: 22px; padding-top: 20px; }
+  .hero-c h1 { font-size: clamp(2.6rem, 13vw, 4rem); }
+  .hero-foto { order: -1; }
+  .hero-foto .selos { display: none; }
+}
+footer > p.rod-cidades, footer > p.rod-mawe { max-width: 1160px; margin-left: auto; margin-right: auto; }
+footer > p.rod-cidades { margin-top: 18px; }
+.rod-cidades b { color: var(--limao); }
+.rod-cidades a { text-decoration: none; color: #F3EEDF; } .rod-cidades a:hover { text-decoration: underline; }
