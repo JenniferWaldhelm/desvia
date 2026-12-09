@@ -977,3 +977,6 @@ details > summary { cursor: pointer; }
 .chip, .acoes a, .acoes button, .pq-acoes a { min-height: 44px; display: inline-flex; align-items: center; }
 .tel a:not(.tel-bt), .tel-linha a:not(.tel-bt) { display: inline-flex; align-items: center; min-height: 44px; }
 .hero-c .btn-perto { min-height: 44px; }
+.limpar, .limpar-form { min-height: 44px; }
+.card-acao a, .obr a, .obr-cta a { display: inline-flex; align-items: center; min-height: 44px; }
+.checklist input[type=radio], .filtro-lic input[type=checkbox] { width: 20px; height: 20px; }
