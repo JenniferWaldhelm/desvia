@@ -986,3 +986,7 @@ details > summary { cursor: pointer; }
 .grade-guias .gi { width: 72px; height: 72px; margin-bottom: 6px; }
 .grade-guias span { font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.15rem; font-weight: 800; letter-spacing: -.01em; }
 .grade-guias small { font-size: .9rem; line-height: 1.4; }
+/* cartões de ponto: sem buracos entre o telefone e a licença */
+.lista { align-items: start; gap: 18px; }
+.ponto { border: 2.5px solid var(--tinta); border-radius: 18px; box-shadow: 4px 4px 0 var(--tinta); }
+.ponto .licenca-box, .ponto > :last-child { margin-top: 0; }
