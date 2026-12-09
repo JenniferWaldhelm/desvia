@@ -1,3 +1,6 @@
 ID,Lat,Lng,Precisão,Achado
-MGI-038,-23.53449,-51.67156,rua,"Rua Padre Anchieta, Jardim Brasilia, Mandaguari, Paraná, Região Sul, 86975-000, Brasil"
-MGI-010,-23.52750,-51.67285,número,"Avenida Amazonas, Centro, Mandaguari, Paraná, Região Sul, 86975-000, Brasil"
+LDA-484,-23.29266,-51.18143,número,"Avenida Brasília, Coliseu, Vila Nova, Londrina, Paraná, Região Sul, 86070-250, Brasil"
+LDA-485,-23.32918,-51.15814,número,"Casa de Apoio Madre Leônia, 100, Rua Coração de Maria, Petrópolis, Jardim Petrópolis, Londrina, Paraná, Região Sul, 8601"
+LDA-486,-23.31114,-51.16121,número,"Praça Gabriel Martins, Centro, Londrina, Paraná, Região Sul, Brasil"
+MGA-462,-23.44954,-51.95702,número,"Rua dos Gerânios, Jardim Iguaçu, Maringá, Paraná, Região Sul, 87065-010, Brasil"
+CBR-005,,,não achado,
