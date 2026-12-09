@@ -299,6 +299,7 @@ def indice_guias(nomes, cats_ordem):
     return f"""<nav class="trilha" aria-label="Você está em"><a href="../">Início</a> › Guias</nav>
 <h1>Guias de descarte</h1>
 <p class="resposta">Como descartar cada tipo de resíduo em casa e na empresa, o que diz a lei e onde levar em cada cidade.</p>
+<p class="cta-inline"><span><b>Como fazer as pessoas separarem o lixo:</b> o que funciona em casa, no condomínio, na escola e na empresa.</span><a href="como-separar-o-lixo/">Ler o guia</a></p>
 <ul class="grade">{itens}</ul>"""
 
 

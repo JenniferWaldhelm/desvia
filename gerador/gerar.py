@@ -708,6 +708,7 @@ def guias_topo(n=8):
 
 def menu_guias(raiz, classe, rotulo, extra=False):
     itens = "".join(f'<a href="{raiz}guias/{s}/">{esc(nm)}</a>' for s, nm in guias_topo())
+    itens = f'<a class="m-dest" href="{raiz}guias/como-separar-o-lixo/">Como separar o lixo</a>' + itens
     total = len([s for s, _, _, _ in CATEGORIAS])
     mais = (f'<a class="m-sep" href="{raiz}#resultados">Buscar</a><a href="{raiz}residuos/">Cidades</a>'
             f'<a href="{raiz}empresas/">Para empresas</a><a href="{site_desvia.CADASTRO}" target="_blank" rel="noopener">Cadastre sua empresa</a>') if extra else ""
@@ -1146,6 +1147,7 @@ def gerar():
 <li><b>Se tiver quintal, faça compostagem.</b> Uma composteira caseira, feita com caixas ou baldes empilhados, transforma restos de comida em adubo. <a href="../../../guias/organicos/">Veja como descartar orgânicos</a>.</li>
 <li><b>Evite cheiro, moscas e bichos.</b> Use recipientes com tampa bem fechada. Na composteira, cubra os restos de comida com material seco, como folhas secas ou serragem.</li>
 </ul>
+<p>Quer levar a separação para o prédio, a escola ou o trabalho? Veja <a href="../../../guias/como-separar-o-lixo/">como fazer as pessoas separarem o lixo</a>.</p>
 {EXTRA_COLETA.get(cid_slug, "")}
 <h2>O que não vai na coleta comum</h2>
 <p>Estes itens têm destino próprio em {esc(cidade)}:</p>
@@ -1219,6 +1221,11 @@ def gerar():
         destino.write_text(artigo(pagina(titulo, descricao, f"{BASE_URL}/guias/{slug}/", "../../", corpo, jsonld), "../../",
                                   [x for x in GUIAS_RELACIONADOS.get(slug, ("reciclaveis", "eletronicos", "pilhas-e-baterias")) if x != slug][:3]), encoding="utf-8")
         urls.append((f"{BASE_URL}/guias/{slug}/", "0.8"))
+    import guia_separar as GS
+    (pasta_guias / GS.SLUG).mkdir(parents=True, exist_ok=True)
+    (pasta_guias / GS.SLUG / "index.html").write_text(
+        pagina(GS.TITULO, GS.DESCRICAO, f"{BASE_URL}/guias/{GS.SLUG}/", "../../", GS.corpo(), GS.jsonld()), encoding="utf-8")
+    urls.append((f"{BASE_URL}/guias/{GS.SLUG}/", "0.8"))
     (pasta_guias / "index.html").write_text(
         pagina("Guias de descarte de resíduos | Desvia",
                "Como descartar cada tipo de resíduo em casa e na empresa, o que diz a lei e onde levar.",
