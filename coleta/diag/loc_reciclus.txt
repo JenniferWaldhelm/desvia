@@ -50,24 +50,24 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=wp-global-styles-placeholder-inline-css */
 </style>
 <link rel='stylesheet' id='hello-elementor-css' href='https://reciclus.org.br/wp-content/themes/hello-elementor/assets/css/reset.css?ver=3.5.2' media='all' />
-<link rel='stylesheet' id='elementor-frontend-css' href='https://reciclus.org.br/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.1' media='all' />
-<link rel='stylesheet' id='widget-image-css' href='https://reciclus.org.br/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.4.1' media='all' />
-<link rel='stylesheet' id='widget-nav-menu-css' href='https://reciclus.org.br/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=4.4.1' media='all' />
-<link rel='stylesheet' id='widget-search-form-css' href='https://reciclus.org.br/wp-content/plugins/elementor-pro/assets/css/widget-search-form.min.css?ver=4.4.1' media='all' />
+<link rel='stylesheet' id='elementor-frontend-css' href='https://reciclus.org.br/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.3' media='all' />
+<link rel='stylesheet' id='widget-image-css' href='https://reciclus.org.br/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.4.3' media='all' />
+<link rel='stylesheet' id='widget-nav-menu-css' href='https://reciclus.org.br/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=4.4.2' media='all' />
+<link rel='stylesheet' id='widget-search-form-css' href='https://reciclus.org.br/wp-content/plugins/elementor-pro/assets/css/widget-search-form.min.css?ver=4.4.2' media='all' />
 <link rel='stylesheet' id='elementor-icons-shared-0-css' href='https://reciclus.org.br/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.min.css?ver=5.15.3' media='all' />
 <link rel='stylesheet' id='elementor-icons-fa-solid-css' href='https://reciclus.org.br/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.min.css?ver=5.15.3' media='all' />
-<link rel='stylesheet' id='widget-social-icons-css' href='https://reciclus.org.br/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=4.4.1' media='all' />
-<link rel='stylesheet' id='e-apple-webkit-css' href='https://reciclus.org.br/wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min.css?ver=4.4.1' media='all' />
-<link rel='stylesheet' id='widget-heading-css' href='https://reciclus.org.br/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.4.1' media='all' />
-<link rel='stylesheet' id='e-animation-fadeIn-css' href='https://reciclus.org.br/wp-content/plugins/elementor/assets/lib/animations/styles/fadeIn.min.css?ver=4.4.1' media='all' />
-<link rel='stylesheet' id='e-popup-css' href='https://reciclus.org.br/wp-content/plugins/elementor-pro/assets/css/conditionals/popup.min.css?ver=4.4.1' media='all' />
+<link rel='stylesheet' id='widget-social-icons-css' href='https://reciclus.org.br/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=4.4.3' media='all' />
+<link rel='stylesheet' id='e-apple-webkit-css' href='https://reciclus.org.br/wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min.css?ver=4.4.3' media='all' />
+<link rel='stylesheet' id='widget-heading-css' href='https://reciclus.org.br/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.4.3' media='all' />
+<link rel='stylesheet' id='e-animation-fadeIn-css' href='https://reciclus.org.br/wp-content/plugins/elementor/assets/lib/animations/styles/fadeIn.min.css?ver=4.4.3' media='all' />
+<link rel='stylesheet' id='e-popup-css' href='https://reciclus.org.br/wp-content/plugins/elementor-pro/assets/css/conditionals/popup.min.css?ver=4.4.2' media='all' />
 <link rel='stylesheet' id='elementor-icons-css' href='https://reciclus.org.br/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.57.0' media='all' />
-<link rel='stylesheet' id='elementor-post-8-css' href='https://reciclus.org.br/wp-content/uploads/elementor/css/post-8.css?ver=1794987028' media='all' />
-<link rel='stylesheet' id='elementor-post-4100-css' href='https://reciclus.org.br/wp-content/uploads/elementor/css/post-4100.css?ver=1794987028' media='all' />
-<link rel='stylesheet' id='elementor-post-7476-css' href='https://reciclus.org.br/wp-content/uploads/elementor/css/post-7476.css?ver=1794987028' media='all' />
-<link rel='stylesheet' id='elementor-post-4127-css' href='https://reciclus.org.br/wp-content/uploads/elementor/css/post-4127.css?ver=1794987028' media='all' />
-<link rel='stylesheet' id='elementor-post-4130-css' href='https://reciclus.org.br/wp-content/uploads/elementor/css/post-4130.css?ver=1794987028' media='all' />
-<link rel='stylesheet' id='elementor-post-16733-css' href='https://reciclus.org.br/wp-content/uploads/elementor/css/post-16733.css?ver=1794987028' media='all' />
+<link rel='stylesheet' id='elementor-post-8-css' href='https://reciclus.org.br/wp-content/uploads/elementor/css/post-8.css?ver=1796799857' media='all' />
+<link rel='stylesheet' id='elementor-post-4100-css' href='https://reciclus.org.br/wp-content/uploads/elementor/css/post-4100.css?ver=1796800746' media='all' />
+<link rel='stylesheet' id='elementor-post-7476-css' href='https://reciclus.org.br/wp-content/uploads/elementor/css/post-7476.css?ver=1796800746' media='all' />
+<link rel='stylesheet' id='elementor-post-4127-css' href='https://reciclus.org.br/wp-content/uploads/elementor/css/post-4127.css?ver=1796799858' media='all' />
+<link rel='stylesheet' id='elementor-post-4130-css' href='https://reciclus.org.br/wp-content/uploads/elementor/css/post-4130.css?ver=1796799858' media='all' />
+<link rel='stylesheet' id='elementor-post-16733-css' href='https://reciclus.org.br/wp-content/uploads/elementor/css/post-16733.css?ver=1796799858' media='all' />
 <link rel='stylesheet' id='elementor-gf-montserrat-css' href='https://fonts.googleapis.com/css?family=Montserrat:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&#038;display=swap' media='all' />
 <link rel='stylesheet' id='elementor-icons-fa-brands-css' href='https://reciclus.org.br/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.min.css?ver=5.15.3' media='all' />
 <script id="jquery-js" src="https://code.jquery.com/jquery-3.7.1.min.js?ver=3.7.1"></script>
@@ -84,7 +84,7 @@ gtag("config", "AW-773134470");
  window._googlesitekit = window._googlesitekit || {}; window._googlesitekit.throttledEvents = []; window._googlesitekit.gtagEvent = (name, data) => { var key = JSON.stringify( { name, data } ); if ( !! window._googlesitekit.throttledEvents[ key ] ) { return; } window._googlesitekit.throttledEvents[ key ] = true; setTimeout( () => { delete window._googlesitekit.throttledEvents[ key ]; }, 5 ); gtag( "event", name, { ...data, event_source: "site-kit", ...( data && data.user_data ? {"developer_id.dZjRkOT":true} : {} ) } ); }; 
 //# sourceURL=google_gtagjs-js-after
 </script>
-<meta name="generator" content="Site Kit by Google 1.192.0" /><meta name="generator" content="Elementor 4.4.1; settings: css_print_method-external, google_font-enabled, font_display-swap">
+<meta name="generator" content="Site Kit by Google 1.193.0" /><meta name="generator" content="Elementor 4.4.3; settings: css_print_method-external, google_font-enabled, font_display-swap">
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -358,7 +358,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-element elementor-element-19337d8 elementor-absolute elementor-widget elementor-widget-image" data-id="19337d8" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
 																<a href="https://reciclus.org.br">
-							<img width="69" height="240" src="https://reciclus.org.br/wp-content/uploads/2023/06/topo-logo-reciclus.png" class="attachment-full size-full wp-image-4874" alt="" />								</a>
+							<img alt="" class="attachment-full size-full wp-image-4874" height="240" src="https://reciclus.org.br/wp-content/uploads/2023/06/topo-logo-reciclus.png" width="69">								</a>
 															</div>
 				</div>
 				<div class="elementor-element elementor-element-ef95515 elementor-nav-menu__align-end elementor-nav-menu--dropdown-none elementor-widget elementor-widget-nav-menu" data-id="ef95515" data-element_type="widget" data-e-type="widget" data-settings="{&quot;submenu_icon&quot;:{&quot;value&quot;:&quot;&quot;,&quot;library&quot;:&quot;&quot;},&quot;layout&quot;:&quot;horizontal&quot;}" data-widget_type="nav-menu.default">
@@ -447,7 +447,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-element elementor-element-1894570 elementor-widget elementor-widget-image" data-id="1894570" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
 				<div class="elementor-widget-container">
 																<a href="https://reciclus.org.br">
-							<img width="188" height="57" src="https://reciclus.org.br/wp-content/uploads/2023/06/topo-logo-reciclus-m.png" class="attachment-full size-full wp-image-4875" alt="" />								</a>
+							<img alt="" class="attachment-full size-full wp-image-4875" height="57" src="https://reciclus.org.br/wp-content/uploads/2023/06/topo-logo-reciclus-m.png" width="188">								</a>
 															</div>
 				</div>
 				<div class="elementor-element elementor-element-3053a21 elementor-nav-menu--stretch elementor-nav-menu__text-align-center elementor-nav-menu--dropdown-tablet elementor-nav-menu--toggle elementor-nav-menu--burger elementor-widget elementor-widget-nav-menu" data-id="3053a21" data-element_type="widget" data-e-type="widget" data-settings="{&quot;full_width&quot;:&quot;stretch&quot;,&quot;layout&quot;:&quot;horizontal&quot;,&quot;submenu_icon&quot;:{&quot;value&quot;:&quot;&lt;i class=\&quot;fas fa-caret-down\&quot; aria-hidden=\&quot;true\&quot;&gt;&lt;\/i&gt;&quot;,&quot;library&quot;:&quot;fa-solid&quot;},&quot;toggle&quot;:&quot;burger&quot;}" data-widget_type="nav-menu.default">
@@ -1680,13 +1680,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 														>
 					PORTO RICO				</option>
 								<option
-					value="104"
-					data-label="PRUDENTÓPOLIS"
-					data-counter-prefix=""
-					data-counter-suffix=""
-														>
-					PRUDENTÓPOLIS				</option>
-								<option
 					value="831"
 					data-label="QUATRO BARRAS"
 					data-counter-prefix=""
@@ -2141,7 +2134,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				<div class="elementor-element elementor-element-5d0dc40 elementor-widget elementor-widget-jet-listing-grid" data-id="5d0dc40" data-element_type="widget" data-e-type="widget" id="pontos-entrega-lista" data-settings="{&quot;columns&quot;:&quot;1&quot;}" data-widget_type="jet-listing-grid.default">
 				<div class="elementor-widget-container">
-					<div class="jet-listing-grid jet-listing"><div class="jet-listing-grid__items grid-col-desk-1 grid-col-tablet-1 grid-col-mobile-1 jet-listing-grid--7476" data-queried-id="4100|WP_Post" data-nav="{&quot;enabled&quot;:false,&quot;type&quot;:null,&quot;more_el&quot;:null,&quot;query&quot;:{&quot;allowed_query_ids&quot;:[&quot;&quot;],&quot;signature&quot;:&quot;ffbc94c36e3ab864a0699c3763479f22b07b00bad422701de41a06bf681421ec&quot;},&quot;widget_settings&quot;:{&quot;lisitng_id&quot;:7476,&quot;posts_num&quot;:20,&quot;columns&quot;:1,&quot;columns_tablet&quot;:1,&quot;columns_mobile&quot;:1,&quot;column_min_width&quot;:240,&quot;column_min_width_tablet&quot;:240,&quot;column_min_width_mobile&quot;:240,&quot;inline_columns_css&quot;:false,&quot;is_archive_template&quot;:&quot;&quot;,&quot;post_status&quot;:[&quot;publish&quot;],&quot;use_random_posts_num&quot;:&quot;&quot;,&quot;max_posts_num&quot;:9,&quot;not_found_message&quot;:&quot;&lt;strong&gt;Busca sem resultados&lt;\/strong&gt;, tente novamente&quot;,&quot;is_masonry&quot;:false,&quot;equal_columns_height&quot;:&quot;&quot;,&quot;use_load_more&quot;:&quot;&quot;,&quot;load_more_id&quot;:&quot;&quot;,&quot;load_more_type&quot;:&quot;click&quot;,&quot;load_more_offset&quot;:null,&quot;use_custom_post_types&quot;:&quot;&quot;,&quot;custom_post_types&quot;:[],&quot;hide_widget_if&quot;:&quot;&quot;,&quot;carousel_enabled&quot;:&quot;&quot;,&quot;slides_to_scroll&quot;:&quot;1&quot;,&quot;arrows&quot;:&quot;true&quot;,&quot;arrow_icon&quot;:&quot;fa fa-angle-left&quot;,&quot;dots&quot;:&quot;&quot;,&quot;autoplay&quot;:&quot;true&quot;,&quot;pause_on_hover&quot;:&quot;true&quot;,&quot;autoplay_speed&quot;:5000,&quot;infinite&quot;:&quot;true&quot;,&quot;center_mode&quot;:&quot;&quot;,&quot;effect&quot;:&quot;slide&quot;,&quot;speed&quot;:500,&quot;inject_alternative_items&quot;:&quot;&quot;,&quot;injection_items&quot;:[],&quot;scroll_slider_enabled&quot;:&quot;&quot;,&quot;scroll_slider_on&quot;:[&quot;desktop&quot;,&quot;tablet&quot;,&quot;mobile&quot;],&quot;custom_query&quot;:false,&quot;custom_query_id&quot;:&quot;&quot;,&quot;_element_id&quot;:&quot;pontos-entrega-lista&quot;,&quot;collapse_first_last_gap&quot;:false,&quot;list_tag_selection&quot;:&quot;&quot;,&quot;allowed_listing_ids&quot;:[7476],&quot;list_items_wrapper_tag&quot;:&quot;div&quot;,&quot;list_item_tag&quot;:&quot;div&quot;,&quot;empty_items_wrapper_tag&quot;:&quot;div&quot;,&quot;_jet_engine_settings_signature&quot;:&quot;6c2ba30ecda10d9fa55c9c88f4d4e557811f9484364ae20a7945e573efa79282&quot;}}" data-page="1" data-pages="36" data-listing-source="posts" data-listing-id="7476" data-query-id=""><div class="jet-listing-grid__item jet-listing-dynamic-post-11379 elementor-dcss-7022180813779686" data-post-id="11379"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
+					<div class="jet-listing-grid jet-listing"><div class="jet-listing-grid__items grid-col-desk-1 grid-col-tablet-1 grid-col-mobile-1 jet-listing-grid--7476" data-queried-id="4100|WP_Post" data-nav="{&quot;enabled&quot;:false,&quot;type&quot;:null,&quot;more_el&quot;:null,&quot;query&quot;:{&quot;allowed_query_ids&quot;:[&quot;&quot;],&quot;signature&quot;:&quot;ffbc94c36e3ab864a0699c3763479f22b07b00bad422701de41a06bf681421ec&quot;},&quot;widget_settings&quot;:{&quot;lisitng_id&quot;:7476,&quot;posts_num&quot;:20,&quot;columns&quot;:1,&quot;columns_tablet&quot;:1,&quot;columns_mobile&quot;:1,&quot;column_min_width&quot;:240,&quot;column_min_width_tablet&quot;:240,&quot;column_min_width_mobile&quot;:240,&quot;inline_columns_css&quot;:false,&quot;is_archive_template&quot;:&quot;&quot;,&quot;post_status&quot;:[&quot;publish&quot;],&quot;use_random_posts_num&quot;:&quot;&quot;,&quot;max_posts_num&quot;:9,&quot;not_found_message&quot;:&quot;&lt;strong&gt;Busca sem resultados&lt;\/strong&gt;, tente novamente&quot;,&quot;is_masonry&quot;:false,&quot;equal_columns_height&quot;:&quot;&quot;,&quot;use_load_more&quot;:&quot;&quot;,&quot;load_more_id&quot;:&quot;&quot;,&quot;load_more_type&quot;:&quot;click&quot;,&quot;load_more_offset&quot;:null,&quot;use_custom_post_types&quot;:&quot;&quot;,&quot;custom_post_types&quot;:[],&quot;hide_widget_if&quot;:&quot;&quot;,&quot;carousel_enabled&quot;:&quot;&quot;,&quot;slides_to_scroll&quot;:&quot;1&quot;,&quot;arrows&quot;:&quot;true&quot;,&quot;arrow_icon&quot;:&quot;fa fa-angle-left&quot;,&quot;dots&quot;:&quot;&quot;,&quot;autoplay&quot;:&quot;true&quot;,&quot;pause_on_hover&quot;:&quot;true&quot;,&quot;autoplay_speed&quot;:5000,&quot;infinite&quot;:&quot;true&quot;,&quot;center_mode&quot;:&quot;&quot;,&quot;effect&quot;:&quot;slide&quot;,&quot;speed&quot;:500,&quot;inject_alternative_items&quot;:&quot;&quot;,&quot;injection_items&quot;:[],&quot;scroll_slider_enabled&quot;:&quot;&quot;,&quot;scroll_slider_on&quot;:[&quot;desktop&quot;,&quot;tablet&quot;,&quot;mobile&quot;],&quot;custom_query&quot;:false,&quot;custom_query_id&quot;:&quot;&quot;,&quot;_element_id&quot;:&quot;pontos-entrega-lista&quot;,&quot;collapse_first_last_gap&quot;:false,&quot;list_tag_selection&quot;:&quot;&quot;,&quot;allowed_listing_ids&quot;:[7476],&quot;list_items_wrapper_tag&quot;:&quot;div&quot;,&quot;list_item_tag&quot;:&quot;div&quot;,&quot;empty_items_wrapper_tag&quot;:&quot;div&quot;,&quot;_jet_engine_settings_signature&quot;:&quot;6c2ba30ecda10d9fa55c9c88f4d4e557811f9484364ae20a7945e573efa79282&quot;}}" data-page="1" data-pages="35" data-listing-source="posts" data-listing-id="7476" data-query-id=""><div class="jet-listing-grid__item jet-listing-dynamic-post-11379 elementor-dcss-720775716670578" data-post-id="11379"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
 				<div class="elementor-element elementor-element-b68da96 e-con-full e-flex e-con e-parent" data-id="b68da96" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2ad428b maiusculas elementor-widget elementor-widget-heading" data-id="2ad428b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -2157,7 +2150,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				</div>
 				</div>
-		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-10577 elementor-dcss-7022180845037270" data-post-id="10577"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
+		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-10577 elementor-dcss-720775774868561" data-post-id="10577"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
 				<div class="elementor-element elementor-element-b68da96 e-con-full e-flex e-con e-parent" data-id="b68da96" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2ad428b maiusculas elementor-widget elementor-widget-heading" data-id="2ad428b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -2173,7 +2166,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				</div>
 				</div>
-		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-16146 elementor-dcss-7022180859481267" data-post-id="16146"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
+		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-16146 elementor-dcss-720775791685187" data-post-id="16146"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
 				<div class="elementor-element elementor-element-b68da96 e-con-full e-flex e-con e-parent" data-id="b68da96" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2ad428b maiusculas elementor-widget elementor-widget-heading" data-id="2ad428b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -2189,7 +2182,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				</div>
 				</div>
-		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-16252 elementor-dcss-7022180873862780" data-post-id="16252"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
+		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-16252 elementor-dcss-720775815086524" data-post-id="16252"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
 				<div class="elementor-element elementor-element-b68da96 e-con-full e-flex e-con e-parent" data-id="b68da96" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2ad428b maiusculas elementor-widget elementor-widget-heading" data-id="2ad428b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -2205,7 +2198,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				</div>
 				</div>
-		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-11371 elementor-dcss-7022180888830507" data-post-id="11371"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
+		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-11371 elementor-dcss-720775845052679" data-post-id="11371"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
 				<div class="elementor-element elementor-element-b68da96 e-con-full e-flex e-con e-parent" data-id="b68da96" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2ad428b maiusculas elementor-widget elementor-widget-heading" data-id="2ad428b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -2221,7 +2214,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				</div>
 				</div>
-		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-16055 elementor-dcss-7022180908923897" data-post-id="16055"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
+		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-16055 elementor-dcss-720775871527823" data-post-id="16055"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
 				<div class="elementor-element elementor-element-b68da96 e-con-full e-flex e-con e-parent" data-id="b68da96" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2ad428b maiusculas elementor-widget elementor-widget-heading" data-id="2ad428b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -2237,7 +2230,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				</div>
 				</div>
-		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-16991 elementor-dcss-7022180924424543" data-post-id="16991"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
+		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-16991 elementor-dcss-720775898753845" data-post-id="16991"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
 				<div class="elementor-element elementor-element-b68da96 e-con-full e-flex e-con e-parent" data-id="b68da96" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2ad428b maiusculas elementor-widget elementor-widget-heading" data-id="2ad428b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -2253,7 +2246,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				</div>
 				</div>
-		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-16904 elementor-dcss-7022180939103545" data-post-id="16904"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
+		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-16904 elementor-dcss-720775921679089" data-post-id="16904"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
 				<div class="elementor-element elementor-element-b68da96 e-con-full e-flex e-con e-parent" data-id="b68da96" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2ad428b maiusculas elementor-widget elementor-widget-heading" data-id="2ad428b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -2269,7 +2262,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				</div>
 				</div>
-		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-16992 elementor-dcss-7022180953666114" data-post-id="16992"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
+		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-16992 elementor-dcss-720775947868904" data-post-id="16992"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
 				<div class="elementor-element elementor-element-b68da96 e-con-full e-flex e-con e-parent" data-id="b68da96" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2ad428b maiusculas elementor-widget elementor-widget-heading" data-id="2ad428b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -2285,7 +2278,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				</div>
 				</div>
-		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-16993 elementor-dcss-7022180968118051" data-post-id="16993"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
+		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-16993 elementor-dcss-720775973270282" data-post-id="16993"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
 				<div class="elementor-element elementor-element-b68da96 e-con-full e-flex e-con e-parent" data-id="b68da96" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2ad428b maiusculas elementor-widget elementor-widget-heading" data-id="2ad428b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -2301,7 +2294,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				</div>
 				</div>
-		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-16994 elementor-dcss-7022180982373288" data-post-id="16994"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
+		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-16994 elementor-dcss-720775997895251" data-post-id="16994"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
 				<div class="elementor-element elementor-element-b68da96 e-con-full e-flex e-con e-parent" data-id="b68da96" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2ad428b maiusculas elementor-widget elementor-widget-heading" data-id="2ad428b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -2317,7 +2310,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				</div>
 				</div>
-		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-16995 elementor-dcss-7022180996696626" data-post-id="16995"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
+		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-16995 elementor-dcss-720776020668920" data-post-id="16995"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
 				<div class="elementor-element elementor-element-b68da96 e-con-full e-flex e-con e-parent" data-id="b68da96" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2ad428b maiusculas elementor-widget elementor-widget-heading" data-id="2ad428b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -2333,7 +2326,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				</div>
 				</div>
-		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-10905 elementor-dcss-7022181011081052" data-post-id="10905"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
+		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-10905 elementor-dcss-720776042513710" data-post-id="10905"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
 				<div class="elementor-element elementor-element-b68da96 e-con-full e-flex e-con e-parent" data-id="b68da96" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2ad428b maiusculas elementor-widget elementor-widget-heading" data-id="2ad428b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -2349,7 +2342,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				</div>
 				</div>
-		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-8776 elementor-dcss-7022181025384900" data-post-id="8776"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
+		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-8776 elementor-dcss-720776059478123" data-post-id="8776"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
 				<div class="elementor-element elementor-element-b68da96 e-con-full e-flex e-con e-parent" data-id="b68da96" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2ad428b maiusculas elementor-widget elementor-widget-heading" data-id="2ad428b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -2365,7 +2358,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				</div>
 				</div>
-		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-8792 elementor-dcss-7022181040047726" data-post-id="8792"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
+		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-8792 elementor-dcss-720776076196139" data-post-id="8792"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
 				<div class="elementor-element elementor-element-b68da96 e-con-full e-flex e-con e-parent" data-id="b68da96" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2ad428b maiusculas elementor-widget elementor-widget-heading" data-id="2ad428b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -2381,7 +2374,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				</div>
 				</div>
-		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-8789 elementor-dcss-7022181054319376" data-post-id="8789"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
+		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-8789 elementor-dcss-720776095024221" data-post-id="8789"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
 				<div class="elementor-element elementor-element-b68da96 e-con-full e-flex e-con e-parent" data-id="b68da96" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2ad428b maiusculas elementor-widget elementor-widget-heading" data-id="2ad428b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -2397,7 +2390,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				</div>
 				</div>
-		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-10906 elementor-dcss-7022181069235966" data-post-id="10906"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
+		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-10906 elementor-dcss-720776111969910" data-post-id="10906"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
 				<div class="elementor-element elementor-element-b68da96 e-con-full e-flex e-con e-parent" data-id="b68da96" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2ad428b maiusculas elementor-widget elementor-widget-heading" data-id="2ad428b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -2413,7 +2406,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				</div>
 				</div>
-		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-10903 elementor-dcss-7022181084080691" data-post-id="10903"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
+		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-10903 elementor-dcss-720776129598465" data-post-id="10903"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
 				<div class="elementor-element elementor-element-b68da96 e-con-full e-flex e-con e-parent" data-id="b68da96" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2ad428b maiusculas elementor-widget elementor-widget-heading" data-id="2ad428b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -2429,7 +2422,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				</div>
 				</div>
-		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-8129 elementor-dcss-7022181098829292" data-post-id="8129"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
+		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-8129 elementor-dcss-720776145637619" data-post-id="8129"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
 				<div class="elementor-element elementor-element-b68da96 e-con-full e-flex e-con e-parent" data-id="b68da96" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2ad428b maiusculas elementor-widget elementor-widget-heading" data-id="2ad428b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -2445,7 +2438,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				</div>
 				</div>
-		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-10902 elementor-dcss-7022181113360683" data-post-id="10902"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
+		</div><div class="jet-listing-grid__item jet-listing-dynamic-post-10902 elementor-dcss-720776161088352" data-post-id="10902"  >		<div data-elementor-type="jet-listing-items" data-elementor-id="7476" class="elementor elementor-7476" data-elementor-post-type="jet-engine">
 				<div class="elementor-element elementor-element-b68da96 e-con-full e-flex e-con e-parent" data-id="b68da96" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-2ad428b maiusculas elementor-widget elementor-widget-heading" data-id="2ad428b" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -2484,7 +2477,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-element elementor-element-d73f7ea elementor-widget elementor-widget-image" data-id="d73f7ea" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
 				<div class="elementor-widget-container">
 																<a href="https://reciclus.org.br">
-							<img width="39" height="158" src="https://reciclus.org.br/wp-content/uploads/2023/06/rodape-logo-reciclus.png" class="attachment-full size-full wp-image-4864" alt="" />								</a>
+							<img alt="" class="attachment-full size-full wp-image-4864" height="158" src="https://reciclus.org.br/wp-content/uploads/2023/06/rodape-logo-reciclus.png" width="39">								</a>
 															</div>
 				</div>
 				</div>
@@ -2533,7 +2526,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				<div class="elementor-element elementor-element-65c75d2 elementor-widget__width-inherit elementor-widget elementor-widget-image" data-id="65c75d2" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img width="261" height="261" src="https://reciclus.org.br/wp-content/uploads/2023/06/handtalk-selo-branco.png" class="attachment-full size-full wp-image-15780" alt="" srcset="https://reciclus.org.br/wp-content/uploads/2023/06/handtalk-selo-branco.png 261w, https://reciclus.org.br/wp-content/uploads/2023/06/handtalk-selo-branco-150x150.png 150w" sizes="(max-width: 261px) 100vw, 261px" />															</div>
+															<img alt="" class="attachment-full size-full wp-image-15780" height="261" sizes="(max-width: 261px) 100vw, 261px" src="https://reciclus.org.br/wp-content/uploads/2023/06/handtalk-selo-branco.png" srcset="https://reciclus.org.br/wp-content/uploads/2023/06/handtalk-selo-branco.png 261w, https://reciclus.org.br/wp-content/uploads/2023/06/handtalk-selo-branco-150x150.png 150w" width="261">															</div>
 				</div>
 				<div class="elementor-element elementor-element-6c7167f elementor-hidden-desktop elementor-view-default elementor-widget elementor-widget-icon" data-id="6c7167f" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
 				<div class="elementor-widget-container">
@@ -2622,12 +2615,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 					<div class="e-con-inner">
 				<div class="elementor-element elementor-element-4c0d735 link-sublinhado elementor-widget-mobile__width-initial elementor-widget elementor-widget-heading" data-id="4c0d735" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<div class="elementor-heading-title elementor-size-default">© Reciclus 2023 – Todos os Direitos Reservados – <a href="/politica-de-privacidade/" class="link-bdbdbd">Política de Privacidade</a></div>				</div>
+					<div class="elementor-heading-title elementor-size-default">© Reciclus 2023 – Todos os Direitos Reservados – <a class="link-bdbdbd" href="/politica-de-privacidade/">Política de Privacidade</a></div>				</div>
 				</div>
 				<div class="elementor-element elementor-element-9d566e5 elementor-fixed botao-tenha-um-coletor-reciclus elementor-widget elementor-widget-image" data-id="9d566e5" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_position&quot;:&quot;fixed&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
 																<a href="https://api.whatsapp.com/send?phone=5511953710085" target="_blank" rel="noopener noreferrer nofollow">
-							<img width="191" height="190" src="https://reciclus.org.br/wp-content/uploads/2023/10/icone-fale-com-luzia.svg" class="attachment-full size-full wp-image-15618" alt="" />								</a>
+							<img alt="" class="attachment-full size-full wp-image-15618" height="190" src="https://reciclus.org.br/wp-content/uploads/2023/10/icone-fale-com-luzia.svg" width="191">								</a>
 															</div>
 				</div>
 					</div>
@@ -2663,18 +2656,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             var ht = new HT({"token":"1f0bbc6dd9854331673fc86b59620b13","avatar":"MAYA"});
         </script>
         <link rel='stylesheet' id='fme-frontend-css-css' href='https://reciclus.org.br/wp-content/plugins/form-masks-for-elementor/assets/css/mask-frontend.css?ver=1' media='all' />
-<script id="elementor-webpack-runtime-js" src="https://reciclus.org.br/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.1"></script>
-<script id="elementor-frontend-modules-js" src="https://reciclus.org.br/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.1"></script>
+<script id="elementor-webpack-runtime-js" src="https://reciclus.org.br/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.3"></script>
+<script id="elementor-frontend-modules-js" src="https://reciclus.org.br/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.3"></script>
 <script id="jquery-ui-core-js-before">
 jQuery.uiBackCompat = true;
 //# sourceURL=jquery-ui-core-js-before
 </script>
 <script id="jquery-ui-core-js" src="https://reciclus.org.br/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2"></script>
 <script id="elementor-frontend-js-before">
-var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Compartilhar no Facebook","shareOnX":"Compartilhar no X","pinIt":"Fixar","download":"Baixar","downloadImage":"Baixar imagem","fullscreen":"Tela cheia","zoom":"Zoom","share":"Compartilhar","playVideo":"Reproduzir v\u00eddeo","previous":"Anterior","next":"Pr\u00f3ximo","close":"Fechar","a11yCarouselPrevSlideMessage":"Slide anterior","a11yCarouselNextSlideMessage":"Pr\u00f3ximo slide","a11yCarouselFirstSlideMessage":"Este \u00e9 o primeiro slide","a11yCarouselLastSlideMessage":"Este \u00e9 o \u00faltimo slide","a11yCarouselPaginationBulletMessage":"Ir para o slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Dispositivos m\u00f3veis no modo retrato","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Dispositivos m\u00f3veis no modo paisagem","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet no modo retrato","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet no modo paisagem","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Notebook","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Tela ampla (widescreen)","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.4.1","is_static":false,"experimentalFeatures":{"container":true,"e_mcp_revision_snapshots":true,"nested-elements":true,"import-export-customization":true,"e_pro_atomic_form":true,"e_pro_collection_loop":true},"urls":{"assets":"https:\/\/reciclus.org.br\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/reciclus.org.br\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/reciclus.org.br\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"d49dd79749","atomicFormsSendForm":"c4a757c9b7"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"body_background_background":"classic","active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes"},"post":{"id":4100,"title":"Pontos%20de%20Entrega%20%7C%20Reciclus","excerpt":"","featuredImage":"https:\/\/reciclus.org.br\/wp-content\/uploads\/2023\/06\/onde-descartar-banner-1024x273.jpg"}};
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Compartilhar no Facebook","shareOnX":"Compartilhar no X","pinIt":"Fixar","download":"Baixar","downloadImage":"Baixar imagem","fullscreen":"Tela cheia","zoom":"Zoom","share":"Compartilhar","playVideo":"Reproduzir v\u00eddeo","previous":"Anterior","next":"Pr\u00f3ximo","close":"Fechar","a11yCarouselPrevSlideMessage":"Slide anterior","a11yCarouselNextSlideMessage":"Pr\u00f3ximo slide","a11yCarouselFirstSlideMessage":"Este \u00e9 o primeiro slide","a11yCarouselLastSlideMessage":"Este \u00e9 o \u00faltimo slide","a11yCarouselPaginationBulletMessage":"Ir para o slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Dispositivos m\u00f3veis no modo retrato","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Dispositivos m\u00f3veis no modo paisagem","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet no modo retrato","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet no modo paisagem","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Notebook","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Tela ampla (widescreen)","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.4.3","is_static":false,"experimentalFeatures":{"container":true,"e_mcp_revision_snapshots":true,"nested-elements":true,"import-export-customization":true,"e_pro_atomic_form":true,"e_pro_collection_loop":true},"urls":{"assets":"https:\/\/reciclus.org.br\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/reciclus.org.br\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/reciclus.org.br\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"b2c47c5485","atomicFormsSendForm":"9471ac53a9"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"body_background_background":"classic","active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes"},"post":{"id":4100,"title":"Pontos%20de%20Entrega%20%7C%20Reciclus","excerpt":"","featuredImage":"https:\/\/reciclus.org.br\/wp-content\/uploads\/2023\/06\/onde-descartar-banner-1024x273.jpg"}};
 //# sourceURL=elementor-frontend-js-before
 </script>
-<script id="elementor-frontend-js" src="https://reciclus.org.br/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.1"></script>
+<script id="elementor-frontend-js" src="https://reciclus.org.br/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.3"></script>
 <script id="smartmenus-js" src="https://reciclus.org.br/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1"></script>
 <script id="googlesitekit-events-provider-content-events-js-before">
 window._googlesitekit = window._googlesitekit || {};
@@ -2685,7 +2678,7 @@ window._googlesitekit.contentEvents = {"postID":4100,"isReadableSinglePost":fals
 <script id="jet-plugins-js" src="https://reciclus.org.br/wp-content/plugins/jet-engine/assets/lib/jet-plugins/jet-plugins.js?ver=1.1.0"></script>
 <script id="jet-engine-jet-smart-filters-compatibility-js" src="https://reciclus.org.br/wp-content/plugins/jet-engine/assets/js/frontend/modules/jet-smart-filters.js?ver=3.9.1"></script>
 <script id="jet-engine-frontend-js-extra">
-var JetEngineSettings = {"ajaxurl":"https://reciclus.org.br/wp-admin/admin-ajax.php","ajaxlisting":"https://reciclus.org.br/lista-pontos-entrega/?jsf=jet-engine%3Apontos-entrega-lista&tax=estado%3A11&pagenum=1&nocache=1","restNonce":"f14f845a48","hoverActionTimeout":"400","post_id":"4100","sliderLibrary":"swiper","query_builder":{"custom_ids":[]},"addedPostCSS":["7476"],"maps_api_disabled":"1","queried_object_id":"4100","queried_object_class":"WP_Post"};
+var JetEngineSettings = {"ajaxurl":"https://reciclus.org.br/wp-admin/admin-ajax.php","ajaxlisting":"https://reciclus.org.br/lista-pontos-entrega/?jsf=jet-engine%3Apontos-entrega-lista&tax=estado%3A11&pagenum=1&nocache=1","restNonce":"c4fb79fdab","hoverActionTimeout":"400","post_id":"4100","sliderLibrary":"swiper","query_builder":{"custom_ids":[]},"addedPostCSS":["7476"],"maps_api_disabled":"1","queried_object_id":"4100","queried_object_class":"WP_Post"};
 //# sourceURL=jet-engine-frontend-js-extra
 </script>
 <script id="jet-engine-frontend-js" src="https://reciclus.org.br/wp-content/plugins/jet-engine/assets/js/frontend/frontend.js?ver=3.9.1"></script>
@@ -2696,11 +2689,11 @@ wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
 //# sourceURL=wp-i18n-js-after
 </script>
 <script id="elementor-pro-frontend-js-before">
-var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/reciclus.org.br\/wp-admin\/admin-ajax.php","nonce":"60dcd0fe7b","urls":{"assets":"https:\/\/reciclus.org.br\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/reciclus.org.br\/wp-json\/"},"settings":{"lazy_load_background_images":false},"popup":{"hasPopUps":true},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"facebook_sdk":{"lang":"pt_BR","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/reciclus.org.br\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
+var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/reciclus.org.br\/wp-admin\/admin-ajax.php","nonce":"49cb725277","urls":{"assets":"https:\/\/reciclus.org.br\/wp-content\/plugins\/elementor-pro\/assets\/","rest":"https:\/\/reciclus.org.br\/wp-json\/"},"settings":{"lazy_load_background_images":false},"popup":{"hasPopUps":true},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"facebook_sdk":{"lang":"pt_BR","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/reciclus.org.br\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json"}};
 //# sourceURL=elementor-pro-frontend-js-before
 </script>
-<script id="elementor-pro-frontend-js" src="https://reciclus.org.br/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.4.1"></script>
-<script id="pro-elements-handlers-js" src="https://reciclus.org.br/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.4.1"></script>
+<script id="elementor-pro-frontend-js" src="https://reciclus.org.br/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.4.2"></script>
+<script id="pro-elements-handlers-js" src="https://reciclus.org.br/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.4.2"></script>
 <script id="fme-custom-mask-script-js-extra">
 var fmeData = {"pluginUrl":"https://reciclus.org.br/wp-content/plugins/form-masks-for-elementor/","errorMessages":{"mask-cnpj":"CNPJ inv\u00e1lido.","mask-cpf":"CPF inv\u00e1lido.","mask-cep":"CEP inv\u00e1lido (XXXXX-XXX).","mask-phus":"N\u00famero inv\u00e1lido: (123) 456-7890","mask-ph8":"N\u00famero inv\u00e1lido: 1234-5678","mask-ddd8":"N\u00famero inv\u00e1lido: (DDD) 1234-5678","mask-ddd9":"N\u00famero inv\u00e1lido: (DDD) 91234-5678","mask-dmy":"Data inv\u00e1lida: dd/mm/aaaa","mask-mdy":"Data inv\u00e1lida: mm/dd/aaaa","mask-hms":"Hora inv\u00e1lida: hh:mm:ss","mask-hm":"Hora inv\u00e1lida: hh:mm","mask-dmyhm":"Data inv\u00e1lida: dd/mm/aaaa hh:mm","mask-mdyhm":"Data inv\u00e1lida: mm/dd/aaaa hh:mm","mask-my":"Data inv\u00e1lida: mm/aaaa","mask-ccs":"N\u00famero de cart\u00e3o de cr\u00e9dito inv\u00e1lido.","mask-cch":"N\u00famero de cart\u00e3o de cr\u00e9dito inv\u00e1lido.","mask-ccmy":"Data inv\u00e1lida.","mask-ccmyy":"Data inv\u00e1lida.","mask-ipv4":"Endere\u00e7o IPv4 inv\u00e1lido."}};
 //# sourceURL=fme-custom-mask-script-js-extra
@@ -2720,7 +2713,7 @@ var JetMapListingLocationDistanceFilterData = {"apiAutocomplete":"https://recicl
 <script id="jet-maps-listings-location-distance-js" src="https://reciclus.org.br/wp-content/plugins/jet-engine/includes/modules/maps-listings/assets/js/public/location-distance.js?ver=3.9.1"></script>
 <script id="jet-maps-listings-map-sync-js" src="https://reciclus.org.br/wp-content/plugins/jet-engine/includes/modules/maps-listings/assets/js/public/map-sync.js?ver=3.9.1"></script>
 <script id="jet-smart-filters-js-extra">
-var JetSmartFilterSettings = {"ajaxurl":"https://reciclus.org.br/wp-admin/admin-ajax.php","siteurl":"https://reciclus.org.br","sitepath":"","baseurl":"/lista-pontos-entrega/","selectors":{"epro-loop-builder":{"selector":".elementor-loop-container","action":"replace","inDepth":true,"idPrefix":"#"},"jet-engine":{"selector":".jet-listing-grid.jet-listing","action":"replace","inDepth":true,"idPrefix":"#","list":".jet-listing-grid__items"},"jsf-listing":{"selector":".jsf-listing","action":"replace","inDepth":true,"idPrefix":"#","item":".jsf-listing__item"},"default-woo-archive":{"selector":".woocommerce .products","action":"insert","inDepth":false,"idPrefix":"#","list":".products","item":".product"},"jet-engine-maps":{"selector":".jet-map-listing","action":"insert","inDepth":true,"idPrefix":"#"}},"queries":{"jet-engine":{"pontos-entrega-lista":{"post_status":["publish"],"post_type":"wpsl_stores","posts_per_page":"20","paged":"1","ignore_sticky_posts":"1","order":"ASC","orderby":"title","_jsf_query_signature":"v2:eb39c13442e7fb3f4ae22ac14f03c932c3c852c3c71aa2ac980d8eee79047af6","_jsf_query_context":{"rules":{"_meta_query_sl-titulo-repetido,wpsl_address,wpsl_zip|search":{"type":"filter"},"_tax_query_cidade":{"type":"filter"},"_tax_query_estado":{"type":"filter"},"jet_paged":{"type":"pagination","max":36}},"signature":"v2:1ad16b65ff752e5a03fd95aee2fb8c94036f82245e4ae34d32676dfd90d601bd"}}}},"settings":{"jet-engine":{"pontos-entrega-lista":{"lisitng_id":"7476","allowed_listing_ids":"","columns":"1","columns_tablet":"","columns_mobile":"","column_min_width":240,"column_min_width_tablet":240,"column_min_width_mobile":240,"inline_columns_css":false,"post_status":["publish"],"use_random_posts_num":"","posts_num":20,"max_posts_num":9,"not_found_message":"\u003Cstrong\u003EBusca sem resultados\u003C/strong\u003E, tente novamente","is_masonry":"","equal_columns_height":"","use_load_more":"","load_more_id":"","load_more_type":"click","loader_text":"","loader_spinner":"","use_custom_post_types":"","custom_post_types":[],"hide_widget_if":"","carousel_enabled":"","slides_to_scroll":"1","arrows":"true","arrow_icon":"fa fa-angle-left","dots":"","autoplay":"true","pause_on_hover":"true","autoplay_speed":5000,"infinite":"true","center_mode":"","effect":"slide","speed":500,"inject_alternative_items":"","injection_items":[],"scroll_slider_enabled":"","scroll_slider_on":["desktop","tablet","mobile"],"custom_query":"","_element_id":"pontos-entrega-lista","collapse_first_last_gap":"","list_items_wrapper_tag":"div","list_item_tag":"div","empty_items_wrapper_tag":"div","list_tags_selection":"","jsf_signature":"v3:99819c4a6ab8e91750e54d327667d96750875954f73384845f318dd44ee7456f"}}},"misc":{"week_start":"0","url_type":"plain","valid_url_params":["jsf","tax","meta","date","sort","alphabet","_s","_sm","pagenum","plain_query","jet-smart-filters","jet_paged","search","_tax_query_","_meta_query_","_date_query_","_sort_","__s_","geo_query","map_sync"]},"props":{"jet-engine":{"pontos-entrega-lista":{"found_posts":716,"max_num_pages":36,"page":1}}},"extra_props":{},"templates":{"active_tag":{"label":"\u003Cdiv class=\"jet-active-tag__label\"\u003E/% $value %/\u003Cspan class=\"jet-active-tag__label-separator\"\u003E:\u003C/span\u003E\u003C/div\u003E","value":"\u003Cdiv class=\"jet-active-tag__val\"\u003E/% $value %/\u003C/div\u003E","remove":"\u003Cdiv class=\"jet-active-tag__remove\"\u003E&times;\u003C/div\u003E"},"active_filter":{"label":"\u003Cdiv class=\"jet-active-filter__label\"\u003E/% $value %/\u003Cspan class=\"jet-active-filter__label-separator\"\u003E:\u003C/span\u003E\u003C/div\u003E","value":"\u003Cdiv class=\"jet-active-filter__val\"\u003E/% $value %/\u003C/div\u003E","remove":"\u003Cdiv class=\"jet-active-filter__remove\"\u003E&times;\u003C/div\u003E"},"pagination":{"item":"\u003Cdiv class=\"jet-filters-pagination__link\"\u003E/% $value %/\u003C/div\u003E","dots":"\u003Cdiv class=\"jet-filters-pagination__dots\"\u003E&hellip;\u003C/div\u003E","load_more":"\u003Cdiv class=\"jet-filters-pagination__link\"\u003E/% $value %/\u003C/div\u003E"}},"plugin_settings":{"use_tabindex":"false","use_url_aliases":"false","url_aliases":[{"needle":"/jsf/jet-engine/","replacement":"/filter/"}],"provider_preloader":{"template":"","fixed_position":false,"fixed_edge_gap":80},"url_custom_symbols":""},"datePickerData":{"closeText":"Done","prevText":"Prev","nextText":"Next","currentText":"Today","monthNames":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesShort":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"dayNames":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"dayNamesShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],"dayNamesMin":["Su","Mo","Tu","We","Th","Fr","Sa"],"weekHeader":"Wk"},"query_context":{"jet-engine":{"pontos-entrega-lista":{"rules":{"_meta_query_sl-titulo-repetido,wpsl_address,wpsl_zip|search":{"type":"filter"},"_tax_query_cidade":{"type":"filter"},"_tax_query_estado":{"type":"filter"},"jet_paged":{"type":"pagination","max":36}},"signature":"v2:1ad16b65ff752e5a03fd95aee2fb8c94036f82245e4ae34d32676dfd90d601bd"}}}};
+var JetSmartFilterSettings = {"ajaxurl":"https://reciclus.org.br/wp-admin/admin-ajax.php","siteurl":"https://reciclus.org.br","sitepath":"","baseurl":"/lista-pontos-entrega/","selectors":{"epro-loop-builder":{"selector":".elementor-loop-container","action":"replace","inDepth":true,"idPrefix":"#"},"jet-engine":{"selector":".jet-listing-grid.jet-listing","action":"replace","inDepth":true,"idPrefix":"#","list":".jet-listing-grid__items"},"jsf-listing":{"selector":".jsf-listing","action":"replace","inDepth":true,"idPrefix":"#","item":".jsf-listing__item"},"default-woo-archive":{"selector":".woocommerce .products","action":"insert","inDepth":false,"idPrefix":"#","list":".products","item":".product"},"jet-engine-maps":{"selector":".jet-map-listing","action":"insert","inDepth":true,"idPrefix":"#"}},"queries":{"jet-engine":{"pontos-entrega-lista":{"post_status":["publish"],"post_type":"wpsl_stores","posts_per_page":"20","paged":"1","ignore_sticky_posts":"1","order":"ASC","orderby":"title","_jsf_query_signature":"v2:eb39c13442e7fb3f4ae22ac14f03c932c3c852c3c71aa2ac980d8eee79047af6","_jsf_query_context":{"rules":{"_meta_query_sl-titulo-repetido,wpsl_address,wpsl_zip|search":{"type":"filter"},"_tax_query_cidade":{"type":"filter"},"_tax_query_estado":{"type":"filter"},"jet_paged":{"type":"pagination","max":35}},"signature":"v2:1394d38f2efc03e0bd50890a0d3705af85048f791490af41a0159584d225110a"}}}},"settings":{"jet-engine":{"pontos-entrega-lista":{"lisitng_id":"7476","allowed_listing_ids":"","columns":"1","columns_tablet":"","columns_mobile":"","column_min_width":240,"column_min_width_tablet":240,"column_min_width_mobile":240,"inline_columns_css":false,"post_status":["publish"],"use_random_posts_num":"","posts_num":20,"max_posts_num":9,"not_found_message":"\u003Cstrong\u003EBusca sem resultados\u003C/strong\u003E, tente novamente","is_masonry":"","equal_columns_height":"","use_load_more":"","load_more_id":"","load_more_type":"click","loader_text":"","loader_spinner":"","use_custom_post_types":"","custom_post_types":[],"hide_widget_if":"","carousel_enabled":"","slides_to_scroll":"1","arrows":"true","arrow_icon":"fa fa-angle-left","dots":"","autoplay":"true","pause_on_hover":"true","autoplay_speed":5000,"infinite":"true","center_mode":"","effect":"slide","speed":500,"inject_alternative_items":"","injection_items":[],"scroll_slider_enabled":"","scroll_slider_on":["desktop","tablet","mobile"],"custom_query":"","_element_id":"pontos-entrega-lista","collapse_first_last_gap":"","list_items_wrapper_tag":"div","list_item_tag":"div","empty_items_wrapper_tag":"div","list_tags_selection":"","jsf_signature":"v3:99819c4a6ab8e91750e54d327667d96750875954f73384845f318dd44ee7456f"}}},"misc":{"week_start":"0","url_type":"plain","valid_url_params":["jsf","tax","meta","date","sort","alphabet","_s","_sm","pagenum","plain_query","jet-smart-filters","jet_paged","search","_tax_query_","_meta_query_","_date_query_","_sort_","__s_","geo_query","map_sync"]},"props":{"jet-engine":{"pontos-entrega-lista":{"found_posts":700,"max_num_pages":35,"page":1}}},"extra_props":{},"templates":{"active_tag":{"label":"\u003Cdiv class=\"jet-active-tag__label\"\u003E/% $value %/\u003Cspan class=\"jet-active-tag__label-separator\"\u003E:\u003C/span\u003E\u003C/div\u003E","value":"\u003Cdiv class=\"jet-active-tag__val\"\u003E/% $value %/\u003C/div\u003E","remove":"\u003Cdiv class=\"jet-active-tag__remove\"\u003E&times;\u003C/div\u003E"},"active_filter":{"label":"\u003Cdiv class=\"jet-active-filter__label\"\u003E/% $value %/\u003Cspan class=\"jet-active-filter__label-separator\"\u003E:\u003C/span\u003E\u003C/div\u003E","value":"\u003Cdiv class=\"jet-active-filter__val\"\u003E/% $value %/\u003C/div\u003E","remove":"\u003Cdiv class=\"jet-active-filter__remove\"\u003E&times;\u003C/div\u003E"},"pagination":{"item":"\u003Cdiv class=\"jet-filters-pagination__link\"\u003E/% $value %/\u003C/div\u003E","dots":"\u003Cdiv class=\"jet-filters-pagination__dots\"\u003E&hellip;\u003C/div\u003E","load_more":"\u003Cdiv class=\"jet-filters-pagination__link\"\u003E/% $value %/\u003C/div\u003E"}},"plugin_settings":{"use_tabindex":"false","use_url_aliases":"false","url_aliases":[{"needle":"/jsf/jet-engine/","replacement":"/filter/"}],"provider_preloader":{"template":"","fixed_position":false,"fixed_edge_gap":80},"url_custom_symbols":""},"datePickerData":{"closeText":"Done","prevText":"Prev","nextText":"Next","currentText":"Today","monthNames":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesShort":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"dayNames":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"dayNamesShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],"dayNamesMin":["Su","Mo","Tu","We","Th","Fr","Sa"],"weekHeader":"Wk"},"query_context":{"jet-engine":{"pontos-entrega-lista":{"rules":{"_meta_query_sl-titulo-repetido,wpsl_address,wpsl_zip|search":{"type":"filter"},"_tax_query_cidade":{"type":"filter"},"_tax_query_estado":{"type":"filter"},"jet_paged":{"type":"pagination","max":35}},"signature":"v2:1394d38f2efc03e0bd50890a0d3705af85048f791490af41a0159584d225110a"}}}};
 //# sourceURL=jet-smart-filters-js-extra
 </script>
 <script id="jet-smart-filters-js" src="https://reciclus.org.br/wp-content/plugins/jet-smart-filters/assets/js/public.js?ver=3.8.6.3"></script>
@@ -2730,4 +2723,4 @@ var JetSmartFilterSettings = {"ajaxurl":"https://reciclus.org.br/wp-admin/admin-
 </html>
 
 
-<!-- Page cached by LiteSpeed Cache 7.9.3 on 2026-11-21 13:23:05 -->
+<!-- Page cached by LiteSpeed Cache 7.9.4 on 2026-12-09 11:31:15 -->
