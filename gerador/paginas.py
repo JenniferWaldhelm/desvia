@@ -51,9 +51,7 @@ def guia_icone(s):
 
 GUIA_FOTOS = {
  "pilhas-e-baterias": ("baterias", "Mão com luva amarela separando pilhas usadas em uma caixa de papelão", 900, 597),
- "oleo-de-cozinha": ("oleo", "Duas garrafas PET com óleo de cozinha usado", 450, 679),
  "entulho": ("entulho", "Pilha grande de tijolos quebrados sob um céu azul", 1016, 666),
- "sucata-metalica": ("metal", "Mão amassando uma lata de alumínio sobre uma pia com outras latas", 450, 678),
  "reciclaveis": ("plastico", "Homem separando garrafas plásticas ao lado de lixeiras verde e azul", 1018, 677),
  "texteis": ("roupas", "Voluntários separando roupas doadas em caixas plásticas, em um salão com luz natural", 1020, 674),
 }
@@ -61,7 +59,7 @@ def guia_visual(s):
     if s in GUIA_FOTOS:
         n, alt, w, h = GUIA_FOTOS[s]
         return f'<figure class="guia-fig"><div class="moldura guia-foto"><img src="../../imagens/{n}.webp" alt="{alt}" width="{w}" height="{h}" decoding="async"></div><figcaption>{alt}</figcaption></figure>'
-    return guia_icone(s)
+    return f'<div class="guia-band">{guia_icone(s)}</div>'
 
 
 def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
@@ -289,8 +287,8 @@ def guia(slug, nomes, contagens, cidades, validas=None, acoes_cat=None):
     faq_html = "".join(f'<details><summary>{esc(q)}</summary><p>{esc(r)}</p></details>' for q, r in faq)
     corpo = f"""<nav class="trilha" aria-label="Você está em"><a href="../../">Início</a> › <a href="../">Guias</a> › {esc(curto)}</nav>
 <article class="guia">
-<header class="guia-topo"><div class="guia-ilu">{guia_visual(slug)}</div><div><h1>Como descartar {esc(frase)}</h1>
-<p class="resposta">{esc(g['intro'])}</p></div></header>
+<header class="guia-topo"><p class="guia-etq">Guia de descarte</p><div class="guia-tit"><h1>Como descartar {esc(frase)}</h1>
+<p class="resposta">{esc(g['intro'])}</p></div>{guia_visual(slug)}</header>
 <nav class="sumario" aria-label="Neste guia">{'<a href="#ordem">Nesta ordem</a>' if slug in H.HIERARQUIA else ""}{'<a href="#separar">Separar e guardar</a>' if slug in H.ACONDICIONAR else ""}<a href="#casa">Em casa</a><a href="#empresa">Na empresa</a>{"".join(f'<a href="#{i}">{esc(t)}</a>' for i, t, _ in x.get("secoes", [])[:2])}<a href="#lei">O que diz a lei</a><a href="#onde">Onde levar</a><a href="#duvidas">Dúvidas</a></nav>
 {ordem_3r(slug, acoes_cat)}
 <h2 id="casa">Em casa</h2><ul>{casa}</ul>
