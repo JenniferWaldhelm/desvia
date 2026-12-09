@@ -60,7 +60,7 @@ GUIA_FOTOS = {
 def guia_visual(s):
     if s in GUIA_FOTOS:
         n, alt, w, h = GUIA_FOTOS[s]
-        return f'<div class="moldura guia-foto"><img src="../../imagens/{n}.webp" alt="{alt}" width="{w}" height="{h}" decoding="async"></div>'
+        return f'<figure class="guia-fig"><div class="moldura guia-foto"><img src="../../imagens/{n}.webp" alt="{alt}" width="{w}" height="{h}" decoding="async"></div><figcaption>{alt}</figcaption></figure>'
     return guia_icone(s)
 
 

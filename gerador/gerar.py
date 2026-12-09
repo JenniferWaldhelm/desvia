@@ -671,14 +671,17 @@ def artigo(html_pg, raiz, leia=()):
     ini, fim = html_pg.find("<main>"), html_pg.find("</main>")
     texto = re.sub(r"<[^>]+>", " ", html_pg[ini:fim])
     minutos = max(1, round(len(texto.split()) / 200))
-    byline = f'<p class="byline">Atualizado em {HOJE:%d/%m/%Y} · Leitura de {minutos} min</p>'
+    byline = f'<p class="byline">Por Desvia · Atualizado em {HOJE:%d/%m/%Y} · Leitura de {minutos} min</p>'
     html_pg = html_pg.replace("</h1>", "</h1>\n" + byline, 1).replace("<details>", "<details open>")
     if leia:
         G = site_desvia.G
-        cards = "".join(f'<li><a href="{raiz}guias/{s}/"><b>Como descartar {esc(G_NOMES.get(s, s))}</b>'
+        THUMB = {"pilhas-e-baterias": "baterias", "oleo-de-cozinha": "oleo", "entulho": "entulho", "sucata-metalica": "metal", "reciclaveis": "plastico", "texteis": "roupas"}
+        def mini(s):
+            return (f'<img src="{raiz}imagens/{THUMB[s]}.webp" alt="" width="120" height="80" loading="lazy">' if s in THUMB else "")
+        cards = "".join(f'<li><a href="{raiz}guias/{s}/">{mini(s)}<b>Como descartar {esc(G_NOMES.get(s, s))}</b>'
                         f'<span>{esc(G.GUIAS[s]["intro"][:110].rsplit(" ", 1)[0])}…</span></a></li>'
                         for s in leia if s in G.GUIAS)
-        html_pg = html_pg.replace("</main>", f'<section class="leia"><h2>Leia também</h2><ul>{cards}</ul></section>\n</main>', 1)
+        html_pg = html_pg.replace("</main>", f'<section class="leia"><h2>Veja também</h2><ul>{cards}</ul></section>\n</main>', 1)
     return html_pg.replace("<main>", '<main class="artigo">', 1)
 
 
