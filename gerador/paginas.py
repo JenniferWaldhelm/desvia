@@ -77,9 +77,12 @@ def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
         ("O Desvia é da prefeitura?", "Não. O Desvia é um projeto independente que reúne informações públicas. As regras oficiais de cada cidade são as da prefeitura e do órgão ambiental."),
     ]
     faq_html = "".join(f'<details><summary>{esc(q)}</summary><p>{esc(r)}</p></details>' for q, r in faq)
-    corpo = f"""<section class="hero-busca">
-  <h1>Onde descartar, doar ou reciclar no norte do Paraná</h1>
-  <p>Pontos de entrega, brechós, cooperativas e empresas de coleta em {len(cidades)} cidades, com a situação da licença ambiental de cada empresa.</p>
+    total_fmt = f"{total:,}".replace(",", ".")
+    corpo = f"""<section class="hero-busca hero-c">
+ <div class="hero-txt">
+  <p class="selo-hero">{total_fmt} pontos · {len(cidades)} cidades</p>
+  <h1>Pra onde vai <em>isso?</em></h1>
+  <p class="lead">Onde descartar, doar ou reciclar no norte do Paraná: pontos de entrega, brechós, cooperativas e empresas de coleta em {len(cidades)} cidades, com a situação da licença ambiental de cada empresa.</p>
   <form class="busca" id="busca" role="search" toolname="buscar_onde_descartar_formulario" tooldescription="Busca onde descartar um resíduo em uma cidade, com a licença ambiental de cada empresa.">
     <label class="campo"><span>O que você tem?</span><input id="q" name="q" type="search" toolparamdescription="Resíduo a descartar, por exemplo pilha, óleo, entulho" placeholder="sofá, roupa, pilha, remédio, entulho…" autocomplete="off"></label>
     <label class="campo campo-cidade"><span>Cidade</span><select id="cidade" name="cidade" toolparamdescription="Cidade"><option value="">Todas as cidades</option>{opcoes_cidade}</select></label>
@@ -97,7 +100,10 @@ def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
   </form>
   <button type="button" class="btn-ajuda" data-ajuda>🧭 Não sabe se doa, vende ou descarta? Me ajude a decidir</button>
   <ul class="selos"><li>{total} pontos e empresas</li><li>{len(cidades)} cidades</li><li title="{esc(", ".join(fontes))}">{len(fontes)} fontes consultadas</li><li>Licença ambiental conferida</li></ul>
+ </div>
+ <figure class="hero-foto"><div class="moldura"><picture><source type="image/webp" srcset="imagens/hero-lixeiras-640.webp 640w, imagens/hero-lixeiras.webp 1100w" sizes="(max-width: 860px) 100vw, 560px"><img src="imagens/hero-lixeiras.webp" alt="Quatro lixeiras de coleta seletiva, amarela, rosa, verde e azul, rotuladas metal, plástico, vidro e papel, diante de uma parede de tijolos" width="1100" height="613" fetchpriority="high" decoding="async"></picture></div><figcaption class="etq">Cada cor, um destino</figcaption></figure>
 </section>
+<div class="tira-cores" aria-hidden="true"><i style="background:var(--c-perigoso)"></i><i style="background:var(--c-papel)"></i><i style="background:var(--c-plastico)"></i><i style="background:var(--c-vidro)"></i><i style="background:var(--c-metal)"></i><i style="background:#1B1B1B"></i><i style="background:var(--c-organico)"></i><i style="background:var(--c-outros)"></i></div>
 
 <section class="ferramenta" id="resultados" data-esperar hidden aria-label="Resultados">
   <aside class="painel">
@@ -107,6 +113,32 @@ def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
   <div class="mapa-wrap"><div id="mapa" role="region" aria-label="Mapa"></div>
     <div class="legenda" role="group" aria-label="Filtrar pela situação da licença"><b>Cor dos pontos</b><small>Toque para mostrar ou esconder</small><button type="button" data-st="valida" aria-pressed="true"><i style="background:#2A7A2A"></i>Licença ambiental válida</button><button type="button" data-st="vencida" aria-pressed="true"><i style="background:#C77700"></i>Licença ambiental vencendo ou vencida</button><button type="button" data-st="publico" aria-pressed="true"><i style="background:#1A3A8F"></i>Serviço público</button><button type="button" data-st="entrega" aria-pressed="true"><i style="background:#2B7A8C"></i>Ponto de entrega</button><button type="button" data-st="nao_localizada" aria-pressed="true"><i style="background:#7A7F8C"></i>Licença ambiental não localizada</button></div>
   </div>
+</section>
+
+<section class="mosaico-sec" aria-labelledby="h-mosaico">
+  <h2 class="sec-h" id="h-mosaico">Cada coisa no seu caminho, com gente no caminho</h2>
+  <div class="mosaico">
+    <a class="m-a" href="guias/pilhas-e-baterias/"><img src="imagens/baterias.webp" alt="Mão com luva amarela separando pilhas usadas em uma caixa de papelão" width="900" height="597" loading="lazy" style="object-position:55% 60%"><span class="lb" style="background:var(--c-perigoso)">Perigosos</span></a>
+    <a class="m-b" href="guias/reciclaveis/"><img src="imagens/papel.webp" alt="Mão deixando um papelão dobrado em uma lixeira azul de reciclagem" width="453" height="682" loading="lazy"><span class="lb" style="background:var(--c-papel);color:#fff">Papel</span></a>
+    <a class="m-c" href="guias/reciclaveis/"><img src="imagens/vidro.webp" alt="Mão pegando uma garrafa de vidro dentro de uma pia com outras garrafas" width="494" height="666" loading="lazy"><span class="lb" style="background:var(--c-vidro)">Vidro</span></a>
+    <a class="m-d" href="guias/oleo-de-cozinha/"><img src="imagens/oleo.webp" alt="Duas garrafas PET com óleo de cozinha usado" width="450" height="679" loading="lazy"><span class="lb" style="background:var(--c-organico);color:#fff">Óleo</span></a>
+    <a class="m-e" href="guias/reciclaveis/"><img src="imagens/plastico.webp" alt="Homem separando garrafas plásticas ao lado de lixeiras verde e azul" width="1018" height="677" loading="lazy" style="object-position:55% 45%"><span class="lb" style="background:var(--c-plastico);color:#fff">Plástico</span></a>
+    <a class="m-f" href="guias/entulho/"><img src="imagens/entulho.webp" alt="Pilha grande de tijolos quebrados sob um céu azul" width="1016" height="666" loading="lazy" style="object-position:50% 70%"><span class="lb" style="background:var(--c-outros)">Entulho</span></a>
+    <a class="m-g" href="guias/sucata-metalica/"><img src="imagens/metal.webp" alt="Mão amassando uma lata de alumínio sobre uma pia com outras latas" width="450" height="678" loading="lazy"><span class="lb" style="background:var(--c-metal)">Metal</span></a>
+  </div>
+</section>
+
+<section class="metade" aria-labelledby="h-pessoas">
+  <div class="foto"><img src="imagens/coop.webp" alt="Equipe de uniforme azul separando materiais recicláveis em uma esteira de triagem" width="906" height="683" loading="lazy"></div>
+  <div class="txt"><span class="mono">Quem faz acontecer</span><h2 class="sec-h" id="h-pessoas">Atrás de cada ponto, uma pessoa</h2><p>Cooperativas, comerciantes e técnicos que recebem o que você leva. O Desvia confere nas fontes públicas e por telefone, e mostra quem são.</p><a class="pq-btn" href="residuos/">Conhecer os pontos</a></div>
+</section>
+
+<section class="escada-sec" aria-labelledby="h-escada">
+  <div><h2 class="sec-h" id="h-escada">Antes de jogar fora, nesta ordem</h2>
+    <ol class="degraus"><li>1 Reusar</li><li>2 Consertar</li><li>3 Reciclar</li><li>4 Tratar</li><li>5 Aterro</li></ol>
+    <p class="nota">Ordem da Lei 12.305/2010, a Política Nacional de Resíduos Sólidos.</p></div>
+  <div class="escada-foto"><div class="moldura"><img src="imagens/roupas.webp" alt="Voluntários separando roupas doadas em caixas plásticas, em um salão com luz natural" width="1020" height="674" loading="lazy" style="object-position:35% 50%"></div>
+    <div class="num-flutua"><b>{total_fmt}</b>pontos em {len(cidades)} cidades do Paraná</div></div>
 </section>
 
 <section class="fontes-sec" id="como-funciona">
@@ -128,6 +160,7 @@ def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
 <section class="para-quem" id="empresas">
   <h2>Para quem é o Desvia</h2>
   <p class="sub">Hoje, a informação sobre resíduos fica espalhada. A Receita Federal mostra o que a empresa faz, mas não mostra a licença. A licença fica no Ibama, no Instituto Água e Terra (IAT) ou na prefeitura, cada um com o seu sistema. E as regras para o morador ficam no plano municipal de resíduos. O Desvia junta tudo em uma só busca.</p>
+  <figure class="empresas-foto"><img src="imagens/tecnico.webp" alt="Técnico de capacete e colete refletivo anotando em uma prancheta dentro de um galpão" width="1021" height="677" loading="lazy"><figcaption class="etq">Sua empresa está em dia?</figcaption></figure>
   <div class="pq-grade">
     <article class="pq"><span class="pq-tag">Quem precisa descartar</span><h3>Moradores, empresas e técnicos</h3>
       <p>Saiba se é melhor doar, vender, reciclar ou descartar, qual é a sua obrigação e onde levar. Em cada local, veja se ele tem licença.</p>

@@ -642,7 +642,7 @@ COORD_CACHE = _cache_coord()
 CSS_LINK = '<link rel="stylesheet" href="{raiz}residuos/estilo.css">'
 FONTES = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
           '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-          '<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">')
+          '<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=DM+Mono:wght@500&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">')
 
 
 def compartilhar(url, titulo):
@@ -728,7 +728,7 @@ def menu_cidade(url):
 
 
 def cabecalho(raiz, url):
-    return (f'<header><nav><a class="logo" href="{raiz or "./"}">♻ <i class="lp">Projeto </i><span>Desvia</span></a><div class="menu">'
+    return (f'<header><nav><a class="logo" href="{raiz or "./"}" aria-label="desvia, página inicial"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="#CFF36B" stroke="#0D2A21" stroke-width="3"/><path d="M8 26C14 10 22 30 32 14" fill="none" stroke="#0D2A21" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="1 6"/></svg>desvia</a><div class="menu">'
             f'{menu_cidade(url)}<a class="m-l" href="{raiz}#resultados">Buscar</a>{menu_guias(raiz, "m-guias", "Guias")}'
             f'<a class="menu-emp" href="{raiz}empresas/"><i class="lp">Para </i>empresas</a>{menu_guias(raiz, "m-mob", "☰", extra=True)}</div></nav></header>')
 
@@ -781,7 +781,7 @@ def pagina(titulo, descricao, url, raiz, corpo, jsonld, mapa=False):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#155E45">
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#F3EEDF">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>{esc(titulo)}</title>
 <meta name="description" content="{esc(descricao)}">
@@ -810,7 +810,7 @@ def pagina(titulo, descricao, url, raiz, corpo, jsonld, mapa=False):
   <div><b>Desvia</b><a href="{raiz}">Buscar onde descartar</a><a href="{raiz}guias/">Guias por resíduo</a><a href="{raiz}empresas/">Para empresas</a><a href="{raiz}privacidade/">Cookies e privacidade</a></div>
   <div><b>Cidades</b>{"".join(f'<a href="{raiz}residuos/{c}/">{esc(n)}</a>' for c, n in CIDADES.items())}</div>
   <div><b>Contato</b><a href="{site_desvia.WHATSAPP}" target="_blank" rel="noopener">WhatsApp</a><a href="{site_desvia.CADASTRO}" target="_blank" rel="noopener">Cadastre sua empresa</a></div>
-</nav><p class="rod-mawe">O Desvia é mantido pela <a href="https://projetomawe.com.br/" target="_blank" rel="noopener" data-goatcounter-click="mawe-rodape">Mawé</a>, consultoria ambiental. Nenhuma empresa paga para aparecer na lista.</p></footer>
+</nav><p class="rod-mawe">O Desvia é mantido pela <a href="https://projetomawe.com.br/" target="_blank" rel="noopener" data-goatcounter-click="mawe-rodape">Mawé</a>, consultoria ambiental. Nenhuma empresa paga para aparecer na lista.</p><div class="rod-marca" aria-hidden="true">desvia</div></footer>
 {f'''<div id="cookies" class="cookies" hidden role="dialog" aria-label="Aviso de cookies"><p><b>Podemos medir sua visita?</b>Usamos o Google Analytics só para saber como o site é usado e melhorar o Desvia. Sem anúncios. <a href="{raiz}privacidade/">Saiba mais</a></p><div class="cookies-bt"><button type="button" data-c="nao">Recusar</button><button type="button" data-c="sim" class="cookies-ok">Aceitar</button></div></div>
 <script>document.addEventListener("click",function(e){{var b=e.target.closest("[data-copiar]");if(!b)return;var t=b.getAttribute("data-copiar");(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){{b.classList.add("copiado");b.title="Copiado";setTimeout(function(){{b.classList.remove("copiado");b.title="Copiar"}},1500)}}).catch(function(){{}})}});</script>
 <script>document.addEventListener("click",function(e){{var c=e.target.closest("article.ponto");if(!c)return;var a=e.target.closest("a,button");if(!a)return;var h=a.getAttribute("href")||"",k=a.hasAttribute("data-copiar")?"copiar":/^tel:/.test(h)?"ligar":/google\\.com\\/maps/.test(h)?"rota":a.hasAttribute("data-ver")?"mapa":a.classList.contains("informar")?"informar":/docs\\.google\\.com\\/forms/.test(h)?"confirmar":/^mailto:/.test(h)?"email":/wa\\.me/.test(h)?"whatsapp":/^http/.test(h)?"site":"";if(!k)return;var id=(c.getAttribute("data-id")||c.id||"").replace(/^[pv]-/,"").toUpperCase();try{{window.goatcounter&&goatcounter.count&&goatcounter.count({{path:"ponto/"+id+"/"+k,title:"ponto/"+id+"/"+k,event:true}})}}catch(x){{}}}});</script>
