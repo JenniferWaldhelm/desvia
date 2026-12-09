@@ -34,6 +34,50 @@ def fontes_usadas(pontos):
     return sorted(achadas)
 
 
+GUIA_ICONES = {
+ "embalagens-de-agrotoxico": ('#7CB518','<path d="M16 14h16l2 6v20H14V20zM20 8h8v6h-8zM18 28h12M18 34h12"/>'),
+ "limpa-fossa": ('#8A5A33','<rect x="6" y="24" width="30" height="14" rx="3"/><path d="M36 28h6M36 34h6M12 24v-6h10v6M10 38v3M32 38v3"/>'),
+ "madeira": ('#B07A3C','<ellipse cx="24" cy="14" rx="14" ry="6"/><path d="M10 14v20c0 3 6 6 14 6s14-3 14-6V14M18 14c0 2 3 3 6 3"/>'),
+ "oleo-lubrificante": ('#222','<path d="M12 36h24l-3-16H15zM20 20v-6h8v6M30 12l8-4M24 28c3 3 3 5 0 6-3-1-3-3 0-6z"/>'),
+ "organicos": ('#2E9A5B','<path d="M10 38c0-16 10-26 28-28 0 18-10 28-28 28zM10 38l16-16"/>'),
+ "poda-e-galhos": ('#2E9A5B','<path d="M24 42V22M24 30l-9-8M24 26l9-9M24 22V8M15 22l-5-5M33 17l5-5"/><circle cx="24" cy="8" r="3"/>'),
+ "residuos-classe-ii": ('#8E98A3','<path d="M14 14h20l-2 26H16zM10 14h28M20 8h8v6M20 22v12M28 22v12"/>'),
+ "residuos-de-saude": ('#E94B4B','<rect x="8" y="14" width="32" height="26" rx="4"/><path d="M24 20v14M17 27h14M18 14v-4h12v4"/>'),
+ "residuos-perigosos": ('#F2C230','<path d="M24 6l19 34H5zM24 18v10M24 32v3"/>'),
+ "tintas-e-solventes": ('#F28C30','<path d="M10 20h28l-3 20H13zM14 20v-4a10 10 0 0 1 20 0v4M10 28h28"/>'),
+ "como-separar-o-lixo": ('#2F6FDE','<path d="M12 12h10v10H12zM26 12h10v10H26zM12 26h10v10H12zM26 26h10v10H26z"/>'),
+ "reciclaveis": ('#2F6FDE','<path d="M16 10l8-4 8 8M32 14l-4 8h10M34 36l-8 4-6-8M20 32l8-2-2 10M12 34l-4-8 12-2"/>'),
+ "sucata-metalica": ('#8E98A3','<path d="M8 30l8-10h20l4 10zM8 30v8h32v-8M16 30v8M24 30v8M32 30v8"/>'),
+ "texteis": ('#E94B8B','<path d="M16 8l-10 8 6 6 4-3v21h16V19l4 3 6-6-10-8c-1 4-4 6-8 6s-7-2-8-6z"/>'),
+ "pilhas-e-baterias": ('#E94B4B','<rect x="14" y="16" width="20" height="26" rx="3"/><path d="M20 12h8v4h-8zM19 26l6-5v5h4l-6 6v-5z"/>'),
+ "eletronicos": ('#2F6FDE','<rect x="8" y="12" width="32" height="20" rx="3"/><path d="M18 40h12M24 32v8"/>'),
+ "oleo-de-cozinha": ('#8A5A33','<path d="M24 8c6 8 11 14 11 21a11 11 0 0 1-22 0c0-7 5-13 11-21z"/><path d="M19 30a5 5 0 0 0 5 5"/>'),
+ "entulho": ('#8E98A3','<path d="M6 38h36M10 38V28h12v10M22 38V24h14v14M16 28v-4h8"/>'),
+ "lampadas": ('#F2C230','<path d="M24 7a11 11 0 0 0-6 20v5h12v-5a11 11 0 0 0-6-20zM19 37h10M21 41h6"/>'),
+ "pneus": ('#222','<circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="6"/><path d="M24 8v10M24 30v10M8 24h10M30 24h10"/>'),
+ "medicamentos": ('#E94B8B','<rect x="8" y="17" width="32" height="14" rx="7" transform="rotate(-35 24 24)"/><path d="M19 12l10 24" transform="rotate(-35 24 24) translate(0 0)"/>'),
+ "moveis-e-volumosos": ('#2E9A5B','<path d="M10 22v-6a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v6M6 24a4 4 0 0 1 8 0v4h20v-4a4 4 0 0 1 8 0v10H6zM12 38v4M36 38v4"/>'),
+}
+def guia_icone(s):
+    cor, d = GUIA_ICONES.get(s, ("#145C43", '<circle cx="24" cy="24" r="14"/><path d="M18 24l5 5 8-10"/>'))
+    return (f'<svg class="gi" viewBox="0 0 48 48" width="56" height="56" aria-hidden="true" fill="none" stroke="#0D2A21" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">'
+            f'<circle cx="24" cy="24" r="23" fill="{cor}" fill-opacity=".22" stroke="none"/>{d}</svg>')
+
+GUIA_FOTOS = {
+ "pilhas-e-baterias": ("baterias", "Mão com luva amarela separando pilhas usadas em uma caixa de papelão", 900, 597),
+ "entulho": ("entulho", "Pilha grande de tijolos quebrados sob um céu azul", 1016, 666),
+ "reciclaveis": ("plastico", "Homem separando garrafas plásticas ao lado de lixeiras verde e azul", 1018, 677),
+ "texteis": ("roupas", "Voluntários separando roupas doadas em caixas plásticas, em um salão com luz natural", 1020, 674),
+}
+def guia_visual(s):
+    if s in GUIA_FOTOS:
+        n, alt, w, h = GUIA_FOTOS[s]
+        return f'<figure class="guia-fig"><div class="moldura guia-foto"><img src="../../imagens/{n}.webp" alt="{alt}" width="{w}" height="{h}" decoding="async"></div></figure>'
+    return f'<div class="guia-band">{guia_icone(s)}</div>'
+
+
+
+
 def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
     total = len(pontos)
     fontes = fontes_usadas(pontos)
@@ -167,6 +211,177 @@ var DESVIA_CIDADES = {json.dumps(cidades, ensure_ascii=False)};
 
 # Formulário de e-mail para empresas (Mailchimp). Endereço do "action" do formulário incorporado
 # do público "Desvia empresas". Vazio = o bloco não aparece.
+def home_v2(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
+    total = len(pontos)
+    fontes = fontes_usadas(pontos)
+    n_lic = sum(1 for p in pontos if p["_status"] in ("valida", "vencendo"))
+    opcoes_cidade = "".join(f'<option value="{s}">{esc(c)}</option>' for s, c in cidades.items())
+    chips = "".join(
+        f'<button type="button" class="chip" data-cat="{s}" aria-pressed="false">{esc(nomes[s][1])} <span class="n">{n}</span></button>'
+        for s, n in cats_ordem)
+    atalhos = ["pilhas-e-baterias", "eletronicos", "oleo-de-cozinha", "entulho", "lampadas", "pneus", "medicamentos", "moveis-e-volumosos"]
+    atalhos_html = "".join(f'<button type="button" data-atalho="{s}">{esc(nomes[s][1])}</button>'
+                           for s in atalhos if s in dict(cats_ordem))
+    guias_html = "".join(
+        f'<li><a href="guias/{s}/">{guia_icone(s)}<span>{esc(nomes[s][1])}</span><small>{esc(G.GUIAS[s]["intro"][:80].rsplit(" ", 1)[0])}…</small></a></li>'
+        for s in atalhos if s in G.GUIAS and s in dict(cats_ordem))
+    cidades_html = "".join(
+        f'<li><a href="residuos/{s}/"><span>{esc(c)}</span><small>{len(contagens[s])} tipos de resíduo</small></a></li>'
+        for s, c in cidades.items())
+    n_pts = {cs: sum(1 for p in pontos if cs in p["_cidades"]) for cs in cidades}
+    REGIOES = [("Região de Londrina", ["londrina", "cambe", "ibipora", "rolandia", "arapongas", "apucarana", "cambira", "jandaia-do-sul"]),
+               ("Região de Maringá", ["maringa", "sarandi", "marialva", "mandaguari"])]
+    pin = '<svg class="pin" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="#0D2A21" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z" fill="#CFF36B"/><circle cx="12" cy="9" r="2.5"/></svg>'
+    regioes_html = "".join(
+        f'<h3 class="regiao-t">{esc(nome)}</h3><ul class="fontes-grade cid-cards">'
+        + "".join(f'<li><a href="residuos/{s}/">{pin}<b>{esc(cidades[s])}</b><span>{n_pts[s]} pontos</span></a></li>'
+                  for s in lista if s in cidades)
+        + "</ul>" for nome, lista in REGIOES)
+    FONTES_TXT = [
+        ("IAT", "Instituto Água e Terra: licença ambiental das empresas no Paraná."),
+        ("Ibama (CTF)", "Cadastro Técnico Federal: quem declara atividade com resíduos."),
+        ("Receita Federal", "CNPJ, atividade, endereço e situação de cada empresa."),
+        ("Prefeituras", "Ecopontos, coleta, cooperativas e regras de cada cidade."),
+        ("SINISA", "Quanto lixo cada cidade gera e quanto recicla."),
+        ("Programas de logística reversa", "Reciclus, Green Eletron, ABREE, Reciclanip, Jogue Limpo e LogMed: onde entregar lâmpadas, pilhas, eletrônicos, pneus, embalagens e remédios."),
+    ]
+    fontes_html = "".join(f'<li><b>{esc(n)}</b><span>{esc(t)}</span></li>' for n, t in FONTES_TXT)
+    opcoes_tipo = "".join(f'<option value="{s}">{esc(nomes[s][1])}</option>' for s, _ in cats_ordem)
+    cats_js = json.dumps({s: nomes[s][1] for s, _ in cats_ordem}, ensure_ascii=False)
+    faq = [
+        ("De onde vêm os dados?", "De fontes públicas: o Instituto Água e Terra (IAT), que dá a licença ambiental no Paraná; o Cadastro Técnico Federal do Ibama; a Receita Federal; as prefeituras; e os programas oficiais de logística reversa. Cada local mostra de qual fonte veio a informação e em que data consultamos."),
+        ("Por que aparecem empresas sem licença?", "Porque elas funcionam e você pode encontrá-las de qualquer jeito. O Desvia mostra todas e deixa claro a situação de cada uma: licença válida, vencida ou não localizada nas bases consultadas. Não localizada quer dizer que não achamos a licença nas fontes públicas; a empresa pode ter licença em outro órgão. Antes de contratar, peça a licença atual."),
+        ("Sou empresa de coleta ou destinação. Como apareço com licença verificada?", "Mande sua licença pelo WhatsApp. Conferimos com o órgão que emitiu a licença e atualizamos o seu cadastro."),
+        ("O Desvia é da prefeitura?", "Não. O Desvia é um projeto independente que reúne informações públicas. As regras oficiais de cada cidade são as da prefeitura e do órgão ambiental."),
+    ]
+    faq_html = "".join(f'<details><summary>{esc(q)}</summary><p>{esc(r)}</p></details>' for q, r in faq)
+    total_fmt = f"{total:,}".replace(",", ".")
+    corpo = f"""<section class="hero-busca hero-c">
+ <div class="hero-txt">
+  <p class="eyebrow">Pra onde vai isso?</p>
+  <h1>Onde <em>descartar, doar ou reciclar</em> no norte do Paraná</h1>
+  <p class="lead">Pontos de entrega, brechós, cooperativas e empresas de coleta em {len(cidades)} cidades, com a situação da licença ambiental.</p>
+  <form class="busca" id="busca" role="search" toolname="buscar_onde_descartar_formulario" tooldescription="Busca onde descartar um resíduo em uma cidade, com a licença ambiental de cada empresa.">
+    <label class="campo"><span>O que você tem?</span><input id="q" name="q" type="search" toolparamdescription="Resíduo a descartar, por exemplo pilha, óleo, entulho" placeholder="sofá, roupa, pilha, remédio, entulho…" autocomplete="off"></label>
+    <label class="campo campo-cidade"><span>Cidade</span><select id="cidade" name="cidade" toolparamdescription="Cidade"><option value="">Todas</option>{opcoes_cidade}</select></label>
+    <button type="submit" class="btn-lupa" aria-label="Buscar" title="Buscar"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
+  <button type="button" class="limpar limpar-form" data-limpar>✕ Limpar filtros</button>
+  </form>
+  <button type="button" class="btn-ajuda btn-ajuda-fora" data-ajuda>🧭 Não sabe se doa, vende ou descarta? Me ajude a decidir</button>
+ </div>
+ <figure class="hero-foto"><div class="moldura"><picture><source type="image/webp" srcset="imagens/hero-mascara-640.webp 640w, imagens/hero-mascara.webp 1024w" sizes="(max-width: 860px) 100vw, 560px"><img src="imagens/hero-mascara.webp" alt="Moça de máscara deixando um copo descartável em uma lixeira de coleta em um parque" width="1024" height="681" fetchpriority="high" decoding="async"></picture></div><figcaption class="etq">Cada coisa, um destino</figcaption><ul class="selos"><li>{total} pontos e empresas</li><li>{len(cidades)} cidades</li><li title="{esc(", ".join(fontes))}">{len(fontes)} fontes consultadas</li><li>Licença ambiental consultada</li></ul></figure>
+</section>
+<div class="tira-cores" aria-hidden="true"><i style="background:var(--c-perigoso)"></i><i style="background:var(--c-papel)"></i><i style="background:var(--c-plastico)"></i><i style="background:var(--c-vidro)"></i><i style="background:var(--c-metal)"></i><i style="background:#1B1B1B"></i><i style="background:var(--c-organico)"></i><i style="background:var(--c-outros)"></i></div>
+
+<section class="ferramenta" id="resultados" data-esperar hidden aria-label="Resultados">
+  <aside class="painel">
+    <div class="listhead"><span><b id="count">0</b> resultados</span><button type="button" class="limpar" id="limpar" data-limpar>Limpar filtros</button></div>
+    <div class="res-ferr">
+    <button type="button" class="btn-perto btn-perto-res" data-perto>📍 Perto de mim</button>
+    <details class="mais-filtros mf-home" id="maisFiltros"><summary aria-label="Filtros" title="Filtros"><span class="n-filtros" id="nFiltros"></span></summary><div class="busca-filtros">
+      <label class="filtro"><span>O que você quer fazer</span><select id="fQuem" name="quem">
+        <option value="todos">Tudo</option><option value="doar">Doar</option><option value="vender">Vender ou trocar</option>
+        <option value="reciclar">Reciclar</option><option value="descartar">Descartar com segurança</option>
+        <option value="empresa">Empresas: coleta e destinação</option></select></label>
+      <label class="filtro"><span>Tipo de resíduo</span><select id="fTipo" name="tipo"><option value="">Todos os tipos</option>{opcoes_tipo}</select></label>
+      <label class="filtro-lic"><input type="checkbox" id="fLic"> Esconder empresas com licença ambiental vencida ou não localizada</label>
+    </div></details>
+    </div>
+
+    <div class="lista-js" id="lista" aria-live="polite"></div>
+  </aside>
+  <div class="mapa-wrap"><div id="mapa" role="region" aria-label="Mapa"></div>
+    <div class="legenda" role="group" aria-label="Filtrar pela situação da licença"><b>Cor dos pontos</b><small>Toque para mostrar ou esconder</small><button type="button" data-st="valida" aria-pressed="true"><i style="background:#2A7A2A"></i>Licença ambiental válida</button><button type="button" data-st="vencida" aria-pressed="true"><i style="background:#C77700"></i>Licença ambiental vencendo ou vencida</button><button type="button" data-st="publico" aria-pressed="true"><i style="background:#1A3A8F"></i>Serviço público</button><button type="button" data-st="entrega" aria-pressed="true"><i style="background:#2B7A8C"></i>Ponto de entrega</button><button type="button" data-st="nao_localizada" aria-pressed="true"><i style="background:#7A7F8C"></i>Licença ambiental não localizada</button></div>
+  </div>
+</section>
+
+<section class="mosaico-sec" aria-labelledby="h-mosaico">
+  <h2 class="sec-h" id="h-mosaico">Cada coisa no seu caminho, com gente no caminho</h2>
+  <div class="mosaico">
+    <a class="m-a" href="guias/pilhas-e-baterias/"><img src="imagens/baterias.webp" alt="Mão com luva amarela separando pilhas usadas em uma caixa de papelão" width="900" height="597" loading="lazy" style="object-position:55% 60%"><span class="lb" style="background:var(--c-perigoso)">Perigosos</span></a>
+    <a class="m-b" href="guias/reciclaveis/"><img src="imagens/papel.webp" alt="Mão deixando um papelão dobrado em uma lixeira azul de reciclagem" width="453" height="682" loading="lazy"><span class="lb" style="background:var(--c-papel);color:#fff">Papel</span></a>
+    <a class="m-c" href="guias/reciclaveis/"><img src="imagens/vidro.webp" alt="Mão pegando uma garrafa de vidro dentro de uma pia com outras garrafas" width="494" height="666" loading="lazy"><span class="lb" style="background:var(--c-vidro)">Vidro</span></a>
+    <a class="m-d" href="guias/oleo-de-cozinha/"><img src="imagens/oleo.webp" alt="Duas garrafas PET com óleo de cozinha usado" width="450" height="679" loading="lazy"><span class="lb" style="background:var(--c-organico);color:#fff">Óleo</span></a>
+    <a class="m-e" href="guias/reciclaveis/"><img src="imagens/plastico.webp" alt="Homem separando garrafas plásticas ao lado de lixeiras verde e azul" width="1018" height="677" loading="lazy" style="object-position:55% 45%"><span class="lb" style="background:var(--c-plastico);color:#fff">Plástico</span></a>
+    <a class="m-f" href="guias/entulho/"><img src="imagens/entulho.webp" alt="Pilha grande de tijolos quebrados sob um céu azul" width="1016" height="666" loading="lazy" style="object-position:50% 70%"><span class="lb" style="background:var(--c-outros)">Entulho</span></a>
+    <a class="m-g" href="guias/sucata-metalica/"><img src="imagens/metal.webp" alt="Mão amassando uma lata de alumínio sobre uma pia com outras latas" width="450" height="678" loading="lazy"><span class="lb" style="background:var(--c-metal)">Metal</span></a>
+  </div>
+</section>
+
+<section class="metade" aria-labelledby="h-pessoas">
+  <div class="foto"><img src="imagens/coop.webp" alt="Equipe de uniforme azul separando materiais recicláveis em uma esteira de triagem" width="906" height="683" loading="lazy"></div>
+  <div class="txt"><span class="mono">Quem faz acontecer</span><h2 class="sec-h" id="h-pessoas">Atrás de cada ponto, uma pessoa</h2><p>Cooperativas, comerciantes e técnicos que recebem o que você leva. O Desvia reúne dados de fontes públicas e mostra o contato e a situação da licença de cada um. Ligue antes de levar.</p><a class="pq-btn" href="residuos/">Conhecer os pontos</a></div>
+</section>
+
+<section class="escada-sec" aria-labelledby="h-escada">
+  <div><h2 class="sec-h" id="h-escada">Antes de jogar fora, nesta ordem</h2>
+    <ol class="degraus"><li>1 Reusar</li><li>2 Consertar</li><li>3 Reciclar</li><li>4 Tratar</li><li>5 Aterro</li></ol>
+    <p class="nota">Ordem da Lei 12.305/2010, a Política Nacional de Resíduos Sólidos.</p></div>
+  <div class="escada-foto"><div class="moldura"><img src="imagens/roupas.webp" alt="Voluntários separando roupas doadas em caixas plásticas, em um salão com luz natural" width="1020" height="674" loading="lazy" style="object-position:35% 50%"></div>
+    <div class="num-flutua"><b>{total_fmt}</b>pontos em {len(cidades)} cidades do Paraná</div></div>
+</section>
+
+<section class="fontes-sec" id="como-funciona">
+  <h2>De onde vêm os dados</h2>
+  <p class="sub">Informações públicas que hoje ficam espalhadas em vários sites, reunidas numa só busca, com a data da consulta em cada ponto.</p>
+  <ul class="fontes-grade">{fontes_html}</ul>
+</section>
+
+<section class="cidades-sec">
+  <h2>Cidades</h2>
+  <div class="regioes">{regioes_html}</div>
+  {pedir_cidade()}
+</section>
+
+<section class="blocos">
+  <div><h2>Guias de descarte</h2><p class="sub">Como descartar cada resíduo em casa e na empresa: onde levar e o que diz a lei.</p><ul class="grade">{guias_html}</ul><p><a href="guias/">Ver todos os guias →</a></p></div>
+</section>
+
+<section class="para-quem" id="empresas">
+  <h2>Para quem é o Desvia</h2>
+  <p class="sub">Hoje, a informação sobre resíduos fica espalhada. A Receita Federal mostra o que a empresa faz, mas não mostra a licença. A licença fica no Ibama, no Instituto Água e Terra (IAT) ou na prefeitura, cada um com o seu sistema. E as regras para o morador ficam no plano municipal de resíduos. O Desvia junta tudo em uma só busca.</p>
+  <figure class="empresas-foto"><img src="imagens/tecnico.webp" alt="Técnico de capacete e colete refletivo anotando em uma prancheta dentro de um galpão" width="1021" height="677" loading="lazy"><figcaption class="etq">Sua empresa está em dia?</figcaption></figure>
+  <div class="pq-grade">
+    <article class="pq"><span class="pq-tag">Quem precisa descartar</span><h3>Moradores, empresas e técnicos</h3>
+      <p>Saiba se é melhor doar, vender, reciclar ou descartar, qual é a sua obrigação e onde levar. Em cada local, veja se ele tem licença.</p>
+      <div class="pq-acoes"><button type="button" class="pq-btn" data-ajuda>Me ajude a decidir</button><a href="empresas/">Sua empresa está em dia? →</a></div></article>
+    <article class="pq"><span class="pq-tag">Quem presta serviço</span><h3>Reuso, reciclagem, coleta, transporte e destinação</h3>
+      <p>Apareça para quem procura o seu serviço. Conferimos a sua licença ambiental e mostramos no seu cadastro. Se houver pendência, você fica sabendo o que corrigir.</p>
+      <div class="pq-acoes"><a class="pq-btn" href="{CADASTRO}" target="_blank" rel="noopener">Cadastrar minha empresa</a></div></article>
+    <article class="pq"><span class="pq-tag">Prefeituras</span><h3>Gestão de resíduos e plano municipal (PMGIRS)</h3>
+      <p>Veja quem trabalha com resíduos na cidade, com que licença, onde há pontos de entrega e onde faltam. Use no plano municipal, na fiscalização e para orientar a população.</p>
+      <div class="pq-acoes"><a class="pq-btn" href="residuos/">Veja os dados da sua cidade</a></div></article>
+  </div>
+</section>
+
+
+
+<section class="faq"><h2>Perguntas frequentes</h2>{faq_html}</section>
+
+<script>
+var PONTOS = {hub.dados_js(pontos, "", ctx)};
+var CATS = {cats_js};
+var SINONIMOS = {json.dumps(SINONIMOS, ensure_ascii=False)};
+var DESVIA_FORM = "{CADASTRO}";
+var PEDIR_RESIDUO = "{hub.PEDIR_RESIDUO}";
+var GRUPOS = {json.dumps(hub.grupos(ctx), ensure_ascii=False)};
+var DESVIA_CIDADES = {json.dumps(cidades, ensure_ascii=False)};
+</script>
+<script src="residuos/hub-v2.js" defer></script>
+<script src="residuos/webmcp.js" defer></script>"""
+    jsonld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Desvia",
+               "url": ctx["base"] + "/",
+               "potentialAction": {"@type": "SearchAction", "target": ctx["base"] + "/?q={search_term_string}",
+                                   "query-input": "required name=search_term_string"}},
+              {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                  {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]}]
+    return corpo, jsonld
+
+
+# Formulário de e-mail para empresas (Mailchimp). Endereço do "action" do formulário incorporado
+# do público "Desvia empresas". Vazio = o bloco não aparece.
+
+
 MAILCHIMP_EMPRESAS = ""
 
 
