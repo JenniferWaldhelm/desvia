@@ -957,3 +957,5 @@ main h3 { color: var(--tinta); }
 main.artigo p, main.artigo li { font-size: 1.05rem; line-height: 1.65; }
 main.artigo > .resposta, main > .resposta { font-size: 1.2rem; color: var(--cinza); line-height: 1.4; }
 .obr h3 { color: var(--tinta); }
+.oficial { font-size: .95rem; margin: 4px 0 12px; } .oficial a { font-weight: 700; color: var(--floresta, #145C43); }
+.dia-coleta h2, .dia-coleta h3 { margin-top: 0; } .dia-coleta { padding-top: 18px; }

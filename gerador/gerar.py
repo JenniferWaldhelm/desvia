@@ -666,6 +666,18 @@ def compartilhar(url, titulo):
             'c.onclick=function(){(navigator.clipboard?navigator.clipboard.writeText(c.dataset.url):Promise.reject()).then(function(){c.title="Link copiado ✓";c.classList.add("ok")},function(){prompt("Copie o link:",c.dataset.url)})}})();</script>')
 
 
+def _topo_coleta(caixa, link, alvo, cidade, links):
+    """Se a cidade tem a caixa do Desvia (setores no mapa), ela vira a principal e o mapa oficial
+    fica como link pequeno logo abaixo; sem a caixa, mantém o botão do mapa oficial."""
+    seta = " ↗" if alvo else ""
+    extra = "".join(f'<p><a class="pq-btn" href="{esc(l)}" target="_blank" rel="noopener">Ver dias da coleta seletiva (recicláveis) ↗</a></p>' for l in links[1:2])
+    aviso = '<p class="regra">Os setores e dias de coleta podem mudar quando há novo contrato do serviço (licitação). Confira sempre a fonte oficial antes de colocar o lixo para fora.</p>\n'
+    if caixa:
+        return (caixa + f'<p class="oficial">Prefere o mapa oficial? <a href="{esc(link)}"{alvo}>Ver dias e horários da coleta em {esc(cidade)}{seta}</a></p>\n'
+                + "".join(f'<p class="oficial"><a href="{esc(l)}" target="_blank" rel="noopener">Ver dias da coleta seletiva (recicláveis) ↗</a></p>' for l in links[1:2]) + "\n" + aviso)
+    return (f'<p><a class="pq-btn" href="{esc(link)}"{alvo}>Ver dias e horários da coleta em {esc(cidade)}{seta}</a></p>\n' + extra + "\n" + aviso)
+
+
 def artigo(html_pg, raiz, leia=()):
     """Páginas de leitura (coleta, guias): data e tempo de leitura, perguntas abertas e 'Leia também'."""
     ini, fim = html_pg.find("<main>"), html_pg.find("</main>")
@@ -1156,14 +1168,10 @@ def gerar():
             link, alvo = "#bairros", ""
         corpo = f"""<nav class="trilha" aria-label="Você está em"><a href="../../">Cidades</a> › <a href="../">{esc(cidade)}</a> › Coleta de lixo</nav>
 <h1>Que dia passa o lixo na sua rua em {esc(cidade)}?</h1>
-<p class="resposta">Os dias e horários da coleta comum e da coleta seletiva em {esc(cidade)} são definidos pelo responsável pelo serviço: <b>{esc(titular)}</b>. Consulte o seu bairro {em_link}:</p>
-<p><a class="pq-btn" href="{esc(link)}"{alvo}>Ver dias e horários da coleta em {esc(cidade)}{" ↗" if alvo else ""}</a></p>
-{"".join(f'<p><a class="pq-btn" href="{esc(l)}" target="_blank" rel="noopener">Ver dias da coleta seletiva (recicláveis) ↗</a></p>' for l in links[1:2])}
-<p class="regra">Os setores e dias de coleta podem mudar quando há novo contrato do serviço (licitação). Confira sempre a fonte oficial antes de colocar o lixo para fora.</p>
-
-{caixa_dia_coleta(cid_slug)}<h2>Como descobrir o dia da coleta na sua rua</h2>
+<p class="resposta">Os dias e horários da coleta comum e da coleta seletiva em {esc(cidade)} são definidos pelo responsável pelo serviço: <b>{esc(titular)}</b>. Consulte o seu bairro {em_link}{"." if caixa_dia_coleta(cid_slug) else ":"}</p>
+{_topo_coleta(caixa_dia_coleta(cid_slug), link, alvo, cidade, links)}<h2>Como descobrir o dia da coleta na sua rua</h2>
 <ol class="lista-texto">
-<li>Abra {tipo_link} no botão acima.</li>
+<li>Abra {tipo_link} {"no link acima" if caixa_dia_coleta(cid_slug) else "no botão acima"}.</li>
 <li>Procure o seu endereço ou bairro.</li>
 <li>Anote os <b>dois dias</b>: o da coleta comum (lixo orgânico e rejeito) e o da <b>coleta seletiva</b> (recicláveis), que costumam ser diferentes.</li>
 </ol>
