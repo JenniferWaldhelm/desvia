@@ -679,6 +679,52 @@ def artigo(html_pg, raiz, leia=()):
     return html_pg.replace("<main>", '<main class="artigo">', 1)
 
 
+
+PRIORIDADE_GUIAS = ["eletronicos", "pilhas-e-baterias", "medicamentos", "oleo-de-cozinha",
+                    "moveis-e-volumosos", "entulho", "lampadas", "texteis"]
+_GUIAS_TOPO = None
+
+
+def guias_topo(n=8):
+    """Os guias mais procurados: visitas às páginas de resíduo (metricas/paginas-residuo.csv)
+    mais um peso fixo para a ordem padrão, para a lista não mudar toda semana."""
+    global _GUIAS_TOPO
+    if _GUIAS_TOPO is None:
+        vis = {}
+        try:
+            with open(RAIZ / "metricas" / "paginas-residuo.csv", encoding="utf-8") as f:
+                for r in csv.DictReader(f):
+                    vis[r["residuo"]] = vis.get(r["residuo"], 0) + int(r["visitas"] or 0)
+        except (OSError, ValueError, KeyError):
+            pass
+        nomes = {s: c for s, _, c, _ in CATEGORIAS}
+        def nota(sl):
+            pr = len(PRIORIDADE_GUIAS) - PRIORIDADE_GUIAS.index(sl) if sl in PRIORIDADE_GUIAS else 0
+            return vis.get(sl, 0) + 3 * pr
+        cand = [s for s in nomes if (RAIZ / "guias" / s).exists() or s in PRIORIDADE_GUIAS]
+        _GUIAS_TOPO = [(s, nomes[s]) for s in sorted(cand, key=lambda s: -nota(s))[:n]]
+    return _GUIAS_TOPO
+
+
+def menu_guias(raiz, classe, rotulo, extra=False):
+    itens = "".join(f'<a href="{raiz}guias/{s}/">{esc(nm)}</a>' for s, nm in guias_topo())
+    total = len([s for s, _, _, _ in CATEGORIAS])
+    mais = (f'<a class="m-sep" href="{raiz}#resultados">Buscar</a><a href="{raiz}residuos/">Cidades</a>'
+            f'<a href="{raiz}empresas/">Para empresas</a><a href="{site_desvia.CADASTRO}" target="_blank" rel="noopener">Cadastre sua empresa</a>') if extra else ""
+    aria = ' aria-label="Menu"' if extra else ""
+    tit = '<span class="m-tit">Guias mais procurados</span>' if extra else ""
+    return (f'<details class="{classe}"><summary{aria}>{rotulo}</summary><div class="m-drop">{tit}{itens}'
+            f'<a class="m-todos" href="{raiz}guias/">Ver todos os {total} guias</a>{mais}</div></details>')
+
+
+def menu_cidade(url):
+    m = re.search(r"/residuos/([a-z-]+)/", url or "")
+    atual = m.group(1) if m and m.group(1) in CIDADES else ""
+    ops = ('<option value="">Cidade</option>' if not atual else "") + "".join(
+        f'<option value="{c}"{" selected" if c == atual else ""}>{esc(n)}</option>' for c, n in sorted(CIDADES.items(), key=lambda x: norm(x[1])))
+    return f'<select class="cid-sel" data-cid-sel aria-label="Escolher cidade">{ops}</select>'
+
+
 def pagina(titulo, descricao, url, raiz, corpo, jsonld, mapa=False):
     leaflet = ('<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">'
                '<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>'
@@ -709,7 +755,7 @@ def pagina(titulo, descricao, url, raiz, corpo, jsonld, mapa=False):
 {f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA4}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}var _ok=false;try{{_ok=localStorage.getItem("desvia-cookies")==="sim"}}catch(e){{}}gtag("consent","default",{{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:_ok?"granted":"denied"}});gtag("js",new Date());gtag("config","{GA4}");function desviaGA(){{gtag("consent","update",{{analytics_storage:"granted"}})}}</script>' if GA4 else ""}
 </head>
 <body>
-<header><nav><a class="logo" href="{raiz or './'}">♻ Projeto <span>Desvia</span></a><div class="menu"><a href="{raiz}#resultados">Buscar</a><a href="{raiz}guias/">Guias</a><a href="{raiz}residuos/">Cidades</a><a href="{raiz}empresas/">Para empresas</a><a class="menu-cta" href="{site_desvia.CADASTRO}" target="_blank" rel="noopener">Cadastre sua empresa</a></div></nav></header>
+<header><nav><a class="logo" href="{raiz or './'}">♻ <i class="lp">Projeto </i><span>Desvia</span></a><div class="menu">{menu_cidade(url)}<a class="m-l" href="{raiz}#resultados">Buscar</a>{menu_guias(raiz, "m-guias", "Guias")}<a class="menu-emp" href="{raiz}empresas/"><i class="lp">Para </i>empresas</a>{menu_guias(raiz, "m-mob", "☰", extra=True)}</div></nav></header>
 <main>
 {corpo}
 </main>
@@ -719,12 +765,13 @@ def pagina(titulo, descricao, url, raiz, corpo, jsonld, mapa=False):
   <div><b>Desvia</b><a href="{raiz}">Buscar onde descartar</a><a href="{raiz}guias/">Guias por resíduo</a><a href="{raiz}empresas/">Para empresas</a><a href="{raiz}privacidade/">Cookies e privacidade</a></div>
   <div><b>Cidades</b>{"".join(f'<a href="{raiz}residuos/{c}/">{esc(n)}</a>' for c, n in CIDADES.items())}</div>
   <div><b>Contato</b><a href="{site_desvia.WHATSAPP}" target="_blank" rel="noopener">WhatsApp</a><a href="{site_desvia.CADASTRO}" target="_blank" rel="noopener">Cadastre sua empresa</a></div>
-</nav></footer>
+</nav><p class="rod-mawe">O Desvia é mantido pela <a href="https://projetomawe.com.br/" target="_blank" rel="noopener" data-goatcounter-click="mawe-rodape">Mawé</a>, consultoria ambiental. Nenhuma empresa paga para aparecer na lista.</p></footer>
 {f'''<div id="cookies" class="cookies" hidden role="dialog" aria-label="Aviso de cookies"><p><b>Podemos medir sua visita?</b>Usamos o Google Analytics só para saber como o site é usado e melhorar o Desvia. Sem anúncios. <a href="{raiz}privacidade/">Saiba mais</a></p><div class="cookies-bt"><button type="button" data-c="nao">Recusar</button><button type="button" data-c="sim" class="cookies-ok">Aceitar</button></div></div>
 <script>document.addEventListener("click",function(e){{var b=e.target.closest("[data-copiar]");if(!b)return;var t=b.getAttribute("data-copiar");(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){{b.classList.add("copiado");b.title="Copiado";setTimeout(function(){{b.classList.remove("copiado");b.title="Copiar"}},1500)}}).catch(function(){{}})}});</script>
 <script>document.addEventListener("click",function(e){{var c=e.target.closest("article.ponto");if(!c)return;var a=e.target.closest("a,button");if(!a)return;var h=a.getAttribute("href")||"",k=a.hasAttribute("data-copiar")?"copiar":/^tel:/.test(h)?"ligar":/google\\.com\\/maps/.test(h)?"rota":a.hasAttribute("data-ver")?"mapa":a.classList.contains("informar")?"informar":/docs\\.google\\.com\\/forms/.test(h)?"confirmar":/^mailto:/.test(h)?"email":/wa\\.me/.test(h)?"whatsapp":/^http/.test(h)?"site":"";if(!k)return;var id=(c.getAttribute("data-id")||c.id||"").replace(/^[pv]-/,"").toUpperCase();try{{window.goatcounter&&goatcounter.count&&goatcounter.count({{path:"ponto/"+id+"/"+k,title:"ponto/"+id+"/"+k,event:true}})}}catch(x){{}}}});</script>
 <script>(function(){{var b=document.getElementById("cookies");if(!b)return;var v=null;try{{v=localStorage.getItem("desvia-cookies")}}catch(e){{}}if(!v)b.hidden=false;b.addEventListener("click",function(e){{var c=e.target.getAttribute("data-c");if(!c)return;try{{localStorage.setItem("desvia-cookies",c)}}catch(x){{}}b.hidden=true;if(c==="sim"&&window.desviaGA)desviaGA()}});document.querySelectorAll("[data-cookies-abrir]").forEach(function(a){{a.addEventListener("click",function(ev){{ev.preventDefault();b.hidden=false}})}})}})();</script>''' if GA4 else ""}
 {f'<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>' if GOATCOUNTER else ""}
+<script>(function(){{var s=document.querySelector("[data-cid-sel]");if(!s)return;s.addEventListener("change",function(){{var c=s.value;if(!c)return;var m=location.pathname.match(/\/residuos\/[^\/]+\/(.*)$/),r=m?m[1]:"",base="/residuos/"+c+"/";if(!r){{location.href=base;return}}fetch(base+r,{{method:"HEAD"}}).then(function(x){{location.href=x.ok?base+r:base}}).catch(function(){{location.href=base}})}});document.addEventListener("click",function(e){{document.querySelectorAll(".menu details[open]").forEach(function(d){{if(!d.contains(e.target))d.removeAttribute("open")}})}})}})();</script>
 </body>
 </html>
 """

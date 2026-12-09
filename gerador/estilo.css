@@ -171,8 +171,8 @@ main.home { padding-top: 0; }
 .cta-inline a { background: var(--verde); color: #fff; text-decoration: none; font-weight: 700; padding: 9px 16px; border-radius: 10px; }
 
 @media (max-width: 860px) {
-  .menu a:not(.menu-cta):not([href$="guias/"]) { display: none; }
-  .menu a { padding: 6px 8px; font-size: .85rem; white-space: nowrap; }
+  .menu > a.m-l { display: none; }
+  .menu > a { padding: 6px 8px; font-size: .85rem; white-space: nowrap; }
   .menu .menu-cta { font-size: .8rem; padding: 6px 10px; }
   .logo { font-size: 1.05rem; }
   .hero-busca { padding-top: 32px; }
@@ -182,7 +182,6 @@ main.home { padding-top: 0; }
   .busca button { padding: 14px; }
 }
 
-@media (max-width: 400px) { .menu a[href$="guias/"] { display: none; } }
 .guia > ul.grade { padding-left: 0; }
 
 /* ── Limpar busca ── */
@@ -578,3 +577,34 @@ p.conferido.conf-ok { color: #155E45; font-weight: 600; }
 .news button { background: var(--verde); color: #fff; border: 0; border-radius: 10px; padding: 10px 16px; font-weight: 700; cursor: pointer; }
 .news-lgpd { font-size: .85rem; color: var(--cinza); }
 .visivel-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Menu: cidade, guias, empresas (dez/2026) */
+i.lp { font-style: normal; }
+.menu .cid-sel { appearance: none; -webkit-appearance: none; background: rgba(255,255,255,.12) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23fff'/%3E%3C/svg%3E") no-repeat right 10px center; color: #fff; border: 1.5px solid rgba(255,255,255,.35); border-radius: 6px; font: inherit; font-weight: 600; font-size: .88rem; padding: 6px 28px 6px 10px; margin-right: 4px; cursor: pointer; }
+.menu .cid-sel option { color: #1b1b1b; }
+.menu .cid-sel:focus-visible, .menu summary:focus-visible { outline: 2px solid #F2C14E; outline-offset: 2px; }
+.menu .menu-emp { background: #F2C14E; color: #1f3d2b; font-weight: 700; margin-left: 6px; }
+.menu .menu-emp:hover { background: #ffd36b; color: #1f3d2b; }
+.menu details { position: relative; }
+.menu summary { list-style: none; cursor: pointer; color: rgba(255,255,255,.88); font-weight: 600; font-size: .9rem; padding: 6px 10px; border-radius: 6px; }
+.menu summary::-webkit-details-marker { display: none; }
+.menu .m-guias > summary::after { content: " ▾"; font-size: .75em; }
+.menu summary:hover, .menu details[open] > summary { background: rgba(255,255,255,.1); color: #fff; }
+.menu .m-drop { position: absolute; right: 0; top: calc(100% + 8px); background: #fff; border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,.18); padding: 8px; min-width: 230px; display: flex; flex-direction: column; z-index: 1100; }
+.menu .m-drop a { color: #1f3d2b; padding: 9px 10px; border-radius: 6px; font-size: .92rem; }
+.menu .m-drop a:hover { background: #EEF6F0; color: #1f3d2b; }
+.menu .m-drop .m-todos { color: var(--verde); font-weight: 700; border-top: 1px solid #e3e8e4; margin-top: 4px; }
+.menu .m-drop .m-sep { border-top: 1px solid #e3e8e4; margin-top: 4px; }
+.menu .m-tit { font-size: .78rem; color: #5b6b61; padding: 4px 10px; }
+.menu .m-mob { display: none; }
+.menu .m-mob > summary { font-size: 1.15rem; padding: 4px 10px; }
+@media (max-width: 700px) {
+  .menu .m-l, .menu .m-guias { display: none !important; }
+  .menu .m-mob { display: block; }
+  .menu .menu-emp { display: inline-block !important; font-size: .82rem; padding: 6px 10px; text-transform: capitalize; }
+  .menu .cid-sel { font-size: .82rem; padding: 6px 24px 6px 8px; max-width: 120px; }
+  i.lp { display: none; }
+  .menu .m-drop { position: fixed; left: 12px; right: 12px; top: 60px; max-height: calc(100vh - 80px); overflow: auto; }
+}
+.rod-mawe { font-size: .85rem; margin-top: 10px; }
+.lista-resumo { font-size: .88rem; color: #5b6b61; margin: 2px 0 8px; }
