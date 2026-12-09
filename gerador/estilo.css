@@ -909,3 +909,17 @@ footer > p.rod-cidades { margin-top: 18px; }
 .guia h2 { color: var(--tinta); letter-spacing: -.02em; }
 @media (max-width: 600px) { .guia-topo { flex-direction: column; align-items: flex-start; } .guia-ilu .gi { width: 80px; height: 80px; } }
 .hub-hero h1 em { color: var(--tinta); } .hub-hero h1 { max-width: 20ch; }
+/* foto no topo de cidade e guia */
+.hub-hero-inner { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); column-gap: 48px; align-items: start; }
+.hub-hero-inner > *:not(.hub-foto) { grid-column: 1; }
+.hub-hero-inner > .hub-foto { grid-column: 2; grid-row: 1 / span 6; margin: 0; align-self: center; }
+.hub-foto .moldura { aspect-ratio: 4 / 3.2; }
+.hub-hero-inner > .trilha, .hub-hero-inner > .hero-badge { justify-self: start; }
+@media (max-width: 860px) { .hub-hero-inner { display: block; } .hub-foto { margin-top: 24px; } .hub-foto .moldura { aspect-ratio: 4 / 3; } }
+.guia-topo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 340px); gap: 28px; align-items: center; }
+.guia-topo:has(.guia-ilu .gi) { display: flex; }
+.guia-topo .guia-ilu { order: 2; }
+.guia-topo:has(.guia-ilu .gi) .guia-ilu { order: 0; }
+.guia-foto { aspect-ratio: 1 / 1; box-shadow: 6px 6px 0 var(--tinta); }
+@media (max-width: 700px) { .guia-topo { display: flex; flex-direction: column; align-items: stretch; } .guia-topo .guia-ilu { order: -1; } .guia-foto { aspect-ratio: 16 / 10; } }
+.guia-topo { margin-bottom: 26px; }
