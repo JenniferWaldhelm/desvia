@@ -835,3 +835,26 @@ footer > p.rod-cidades { margin-top: 18px; }
   .hero-c .busca .limpar-form { grid-row: 4; }
   .hero-c h1 { font-size: clamp(1.9rem, 8.5vw, 2.6rem); }
 }
+/* Hero v4: lupa + pin na primeira linha; filtros na barra de resultados */
+.hero-c .busca { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) 56px 56px; }
+.hero-c .busca .campo:not(.campo-cidade) { grid-column: 1; grid-row: 1; }
+.hero-c .busca .campo-cidade { grid-column: 2; grid-row: 1; }
+.hero-c .busca > button[type=submit].btn-lupa { grid-column: 3; grid-row: 1; width: 56px; padding: 0; min-height: 0; border: 0; border-left: 3px solid var(--tinta); border-radius: 0; display: flex; align-items: center; justify-content: center; background: var(--tangerina); color: var(--tinta); }
+.hero-c .busca > button[type=submit].btn-lupa:hover { background: #ff8f4d; }
+.hero-c .busca .btn-perto { grid-column: 4; grid-row: 1; width: 56px; border-radius: 0 17px 17px 0; }
+.hero-c .busca .limpar-form { grid-row: 2; }
+.hero-c .busca { min-height: 0; }
+.listhead { flex-wrap: wrap; }
+.mais-filtros.mf-home { flex: 1 0 100%; order: 3; margin: 6px 0 0; border: 2px solid var(--tinta); border-radius: 12px; background: #fff; }
+.mais-filtros.mf-home > summary { padding: 8px 12px; font-size: 1.05rem; color: var(--tinta); }
+.mais-filtros.mf-home > summary::before { content: "⚙"; }
+.mais-filtros.mf-home > summary::after { content: "Filtros"; font-size: .9rem; margin-left: 6px; transform: none; }
+@media (max-width: 860px) {
+  .hero-c .busca { grid-template-columns: minmax(0, 1fr) 56px 56px; }
+  .hero-c .busca .campo:not(.campo-cidade) { grid-column: 1 / -1; grid-row: 1; }
+  .hero-c .busca .campo-cidade { grid-column: 1; grid-row: 2; }
+  .hero-c .busca > button[type=submit].btn-lupa { grid-column: 2; grid-row: 2; border-top: 3px solid var(--tinta); }
+  .hero-c .busca .btn-perto { grid-column: 3; grid-row: 2; border-radius: 0 0 17px 0; }
+  .hero-c .busca .limpar-form { grid-row: 3; }
+}
+.painel > .mais-filtros.mf-home { flex: 0 0 auto; order: 0; margin: 8px 12px 0; }

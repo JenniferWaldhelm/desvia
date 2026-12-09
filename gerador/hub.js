@@ -265,11 +265,12 @@
   }
   var det = document.getElementById('maisFiltros');
   if (det && window.matchMedia && window.matchMedia('(min-width: 861px)').matches && !det.classList.contains('mf-home')) det.open = true;
+  function rot(bt, s) { if (!bt.hasAttribute('data-icone')) return s; bt.title = s.replace('📍 ', ''); return '📍'; }
   document.querySelectorAll('[data-perto]').forEach(function (bt) {
     bt.addEventListener('click', function () {
-      if (estado.pos) { estado.pos = null; bt.textContent = '📍 Perto de mim'; bt.setAttribute('aria-pressed', 'false'); render(); return; }
-      if (!navigator.geolocation) { bt.textContent = 'Localização indisponível'; return; }
-      bt.textContent = '📍 Localizando…';
+      if (estado.pos) { estado.pos = null; bt.textContent = rot(bt, '📍 Perto de mim'); bt.setAttribute('aria-pressed', 'false'); render(); return; }
+      if (!navigator.geolocation) { bt.textContent = rot(bt, 'Localização indisponível'); return; }
+      bt.textContent = rot(bt, '📍 Localizando…');
       navigator.geolocation.getCurrentPosition(function (g) {
         estado.pos = [g.coords.latitude, g.coords.longitude];
         bt.textContent = '✕ Ordenado por distância'; bt.setAttribute('aria-pressed', 'true');
@@ -277,7 +278,7 @@
         render();
         var r = document.getElementById('resultados') || document.getElementById('lista');
         if (r && r.scrollIntoView) r.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }, function () { bt.textContent = '📍 Não foi possível localizar'; setTimeout(function () { bt.textContent = '📍 Perto de mim'; }, 3000); },
+      }, function () { bt.textContent = rot(bt, '📍 Não foi possível localizar'); setTimeout(function () { bt.textContent = rot(bt, '📍 Perto de mim'); }, 3000); },
       { enableHighAccuracy: false, timeout: 10000, maximumAge: 600000 });
     });
   });
