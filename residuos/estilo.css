@@ -858,3 +858,22 @@ footer > p.rod-cidades { margin-top: 18px; }
   .hero-c .busca .limpar-form { grid-row: 3; }
 }
 .painel > .mais-filtros.mf-home { flex: 0 0 auto; order: 0; margin: 8px 12px 0; }
+/* pin só nos resultados */
+.hero-c .busca { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) 56px; }
+.hero-c .busca > button[type=submit].btn-lupa { border-radius: 0 17px 17px 0; }
+.painel > .btn-perto-res { flex: 0 0 auto; margin: 8px 12px 0; align-self: flex-start; min-height: 44px; padding: 0 16px; border: 2px solid var(--tinta); border-radius: 12px; background: #fff; color: var(--tinta); font: 600 .95rem 'Source Sans 3', sans-serif; cursor: pointer; }
+.painel > .btn-perto-res:hover { background: var(--limao); }
+.painel > .btn-perto-res[aria-pressed=true] { background: var(--limao); }
+@media (max-width: 860px) {
+  .hero-c .busca { grid-template-columns: minmax(0, 1fr) 56px; }
+  .hero-c .busca .campo-cidade { grid-column: 1; grid-row: 2; }
+  .hero-c .busca > button[type=submit].btn-lupa { grid-column: 2; grid-row: 2; border-radius: 0 0 17px 0; }
+}
+.res-ferr { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; padding: 8px 12px 0; flex: 0 0 auto; min-width: 0; }
+.res-ferr > .btn-perto-res { margin: 0; flex: 1 1 auto; align-self: stretch; }
+.res-ferr > .mais-filtros.mf-home { margin: 0; flex: 1 1 100%; order: 2; }
+.res-ferr > .mais-filtros.mf-home:not([open]) { flex: 0 0 auto; }
+.res-ferr > .mais-filtros.mf-home:not([open]) > summary { min-height: 44px; display: flex; align-items: center; }
+@media (max-width: 860px) { .res-ferr { order: 4; } .listhead { order: 5; } }
+.res-ferr > .btn-perto-res { width: auto; flex: 1 1 0; }
+.res-ferr > .mais-filtros.mf-home:not([open]) { flex: 0 0 auto; }

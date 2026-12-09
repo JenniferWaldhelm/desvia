@@ -103,7 +103,6 @@ def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
     <label class="campo"><span>O que você tem?</span><input id="q" name="q" type="search" toolparamdescription="Resíduo a descartar, por exemplo pilha, óleo, entulho" placeholder="sofá, roupa, pilha, remédio, entulho…" autocomplete="off"></label>
     <label class="campo campo-cidade"><span>Cidade</span><select id="cidade" name="cidade" toolparamdescription="Cidade"><option value="">Todas</option>{opcoes_cidade}</select></label>
     <button type="submit" class="btn-lupa" aria-label="Buscar" title="Buscar"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
-    <button type="button" class="btn-perto" data-perto data-icone aria-label="Perto de mim" title="Perto de mim">📍</button>
   <button type="button" class="limpar limpar-form" data-limpar>✕ Limpar filtros</button>
   </form>
   <button type="button" class="btn-ajuda btn-ajuda-fora" data-ajuda>🧭 Não sabe se doa, vende ou descarta? Me ajude a decidir</button>
@@ -115,6 +114,8 @@ def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
 <section class="ferramenta" id="resultados" data-esperar hidden aria-label="Resultados">
   <aside class="painel">
     <div class="listhead"><span><b id="count">0</b> resultados</span><button type="button" class="limpar" id="limpar" data-limpar>Limpar filtros</button></div>
+    <div class="res-ferr">
+    <button type="button" class="btn-perto btn-perto-res" data-perto>📍 Perto de mim</button>
     <details class="mais-filtros mf-home" id="maisFiltros"><summary aria-label="Filtros" title="Filtros"><span class="n-filtros" id="nFiltros"></span></summary><div class="busca-filtros">
       <label class="filtro"><span>O que você quer fazer</span><select id="fQuem" name="quem">
         <option value="todos">Tudo</option><option value="doar">Doar</option><option value="vender">Vender ou trocar</option>
@@ -123,6 +124,7 @@ def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
       <label class="filtro"><span>Tipo de resíduo</span><select id="fTipo" name="tipo"><option value="">Todos os tipos</option>{opcoes_tipo}</select></label>
       <label class="filtro-lic"><input type="checkbox" id="fLic"> Esconder empresas com licença ambiental vencida ou não localizada</label>
     </div></details>
+    </div>
 
     <div class="lista-js" id="lista" aria-live="polite"></div>
   </aside>
