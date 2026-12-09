@@ -61,6 +61,7 @@
   var param = busca.get('r');
   if (param && CATS[param]) estado.cat = param;
   if (selCidade && busca.get('cidade')) { selCidade.value = busca.get('cidade'); estado.cid = selCidade.value; }
+  if (['doar', 'vender', 'reciclar', 'descartar', 'empresa'].indexOf(busca.get('p')) >= 0) estado.p = busca.get('p');
   if (busca.get('q')) { estado.q = busca.get('q'); document.getElementById('q').value = estado.q; }
 
   function passa(p, semCidade) {
