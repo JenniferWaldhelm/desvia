@@ -96,15 +96,15 @@ def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
     total_fmt = f"{total:,}".replace(",", ".")
     corpo = f"""<section class="hero-busca hero-c">
  <div class="hero-txt">
-  <h1>Pra onde vai <em>isso?</em></h1>
-  <p class="lead">Onde descartar, doar ou reciclar no norte do Paraná: pontos de entrega, brechós, cooperativas e empresas de coleta em {len(cidades)} cidades, com a situação da licença ambiental de cada empresa.</p>
+  <p class="eyebrow">Pra onde vai isso?</p>
+  <h1>Onde <em>descartar, doar ou reciclar</em> no norte do Paraná</h1>
+  <p class="lead">Pontos de entrega, brechós, cooperativas e empresas de coleta em {len(cidades)} cidades, com a situação da licença ambiental.</p>
   <form class="busca" id="busca" role="search" toolname="buscar_onde_descartar_formulario" tooldescription="Busca onde descartar um resíduo em uma cidade, com a licença ambiental de cada empresa.">
     <label class="campo"><span>O que você tem?</span><input id="q" name="q" type="search" toolparamdescription="Resíduo a descartar, por exemplo pilha, óleo, entulho" placeholder="sofá, roupa, pilha, remédio, entulho…" autocomplete="off"></label>
     <label class="campo campo-cidade"><span>Cidade</span><select id="cidade" name="cidade" toolparamdescription="Cidade"><option value="">Todas</option>{opcoes_cidade}</select></label>
     <button type="submit">Buscar</button>
-    <button type="button" class="btn-perto" data-perto>📍 Perto de mim</button>
-    <button type="button" class="btn-ajuda" data-ajuda>🧭 Me ajude a decidir</button>
-    <details class="mais-filtros mf-home" id="maisFiltros"><summary>Filtros <span class="n-filtros" id="nFiltros"></span></summary><div class="busca-filtros">
+    <button type="button" class="btn-perto" data-perto aria-label="Perto de mim" title="Perto de mim">📍</button>
+    <details class="mais-filtros mf-home" id="maisFiltros"><summary aria-label="Filtros" title="Filtros"><span class="n-filtros" id="nFiltros"></span></summary><div class="busca-filtros">
       <label class="filtro"><span>O que você quer fazer</span><select id="fQuem" name="quem">
         <option value="todos">Tudo</option><option value="doar">Doar</option><option value="vender">Vender ou trocar</option>
         <option value="reciclar">Reciclar</option><option value="descartar">Descartar com segurança</option>
@@ -114,7 +114,8 @@ def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
     </div></details>
   <button type="button" class="limpar limpar-form" data-limpar>✕ Limpar filtros</button>
   </form>
-   </div>
+  <button type="button" class="btn-ajuda btn-ajuda-fora" data-ajuda>🧭 Não sabe se doa, vende ou descarta? Me ajude a decidir</button>
+ </div>
  <figure class="hero-foto"><div class="moldura"><picture><source type="image/webp" srcset="imagens/hero-mascara-640.webp 640w, imagens/hero-mascara.webp 1024w" sizes="(max-width: 860px) 100vw, 560px"><img src="imagens/hero-mascara.webp" alt="Moça de máscara deixando um copo descartável em uma lixeira de coleta em um parque" width="1024" height="681" fetchpriority="high" decoding="async"></picture></div><figcaption class="etq">Cada coisa, um destino</figcaption><ul class="selos"><li>{total} pontos e empresas</li><li>{len(cidades)} cidades</li><li title="{esc(", ".join(fontes))}">{len(fontes)} fontes consultadas</li><li>Licença ambiental conferida</li></ul></figure>
 </section>
 <div class="tira-cores" aria-hidden="true"><i style="background:var(--c-perigoso)"></i><i style="background:var(--c-papel)"></i><i style="background:var(--c-plastico)"></i><i style="background:var(--c-vidro)"></i><i style="background:var(--c-metal)"></i><i style="background:#1B1B1B"></i><i style="background:var(--c-organico)"></i><i style="background:var(--c-outros)"></i></div>
