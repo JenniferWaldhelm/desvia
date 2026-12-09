@@ -137,7 +137,7 @@ def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
       <div class="pq-acoes"><a class="pq-btn" href="{CADASTRO}" target="_blank" rel="noopener">Cadastrar minha empresa</a></div></article>
     <article class="pq"><span class="pq-tag">Prefeituras</span><h3>Gestão de resíduos e plano municipal (PMGIRS)</h3>
       <p>Veja quem trabalha com resíduos na cidade, com que licença, onde há pontos de entrega e onde faltam. Use no plano municipal, na fiscalização e para orientar a população.</p>
-      <div class="pq-acoes"><a class="pq-btn" href="{PREFEITURA}" target="_blank" rel="noopener">Falar com o Desvia</a></div></article>
+      <div class="pq-acoes"><a class="pq-btn" href="residuos/">Veja os dados da sua cidade</a></div></article>
   </div>
 </section>
 

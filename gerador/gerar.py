@@ -726,6 +726,50 @@ def menu_cidade(url):
     return f'<select class="cid-sel" data-cid-sel aria-label="Escolher cidade">{ops}</select>'
 
 
+
+def cabecalho(raiz, url):
+    return (f'<header><nav><a class="logo" href="{raiz or "./"}">♻ <i class="lp">Projeto </i><span>Desvia</span></a><div class="menu">'
+            f'{menu_cidade(url)}<a class="m-l" href="{raiz}#resultados">Buscar</a>{menu_guias(raiz, "m-guias", "Guias")}'
+            f'<a class="menu-emp" href="{raiz}empresas/"><i class="lp">Para </i>empresas</a>{menu_guias(raiz, "m-mob", "☰", extra=True)}</div></nav></header>')
+
+
+JS_MENU = ('<script>(function(){var s=document.querySelector("[data-cid-sel]");if(s)s.addEventListener("change",function(){var c=s.value;if(!c)return;'
+           'var m=location.pathname.match(/\\/residuos\\/[^\\/]+\\/(.*)$/),r=m?m[1]:"",base="/residuos/"+c+"/";if(!r){location.href=base;return}'
+           'fetch(base+r,{method:"HEAD"}).then(function(x){location.href=x.ok?base+r:base}).catch(function(){location.href=base})});'
+           'document.addEventListener("click",function(e){document.querySelectorAll(".menu details[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})})})();</script>')
+
+
+def atualizar_menu_placa():
+    """A página de placas é feita à mão: troca só o cabeçalho pelo menu do site, com o CSS do menu junto."""
+    arq = RAIZ / "placa-de-coleta-seletiva" / "index.html"
+    if not arq.exists():
+        return
+    css = (RAIZ / "gerador" / "estilo.css").read_text(encoding="utf-8")
+    regras, media, dentro = [], None, []
+    sel_ok = re.compile(r"\s*(header(\s|\{)|header nav|\.logo|\.menu|i\.lp)")
+    for linha in css.splitlines():
+        if media is None and linha.startswith("@media") and linha.rstrip().endswith("{"):
+            media, dentro = linha, []
+        elif media is not None and linha.strip() == "}":
+            if dentro:
+                regras.append(media + "\n" + "\n".join(dentro) + "\n}")
+            media = None
+        elif media is not None:
+            if sel_ok.match(linha) and "menu-cta" not in linha:
+                dentro.append(linha)
+        elif sel_ok.match(linha) and "menu-cta" not in linha and "{" in linha:
+            regras.append(linha)
+    regras.append(".menu summary, .menu > a, .menu .menu-emp { white-space: nowrap; }")
+    estilo = "\n".join(regras).replace("var(--verde-claro)", "#2E8B57").replace("var(--verde)", "#155E45")
+    bloco_html = f'<!--menu-desvia--><style>{estilo}</style>{cabecalho("../", "")}{JS_MENU}<!--/menu-desvia-->'
+    h = arq.read_text(encoding="utf-8")
+    if "<!--menu-desvia-->" in h:
+        h = re.sub(r"<!--menu-desvia-->.*?<!--/menu-desvia-->", lambda m: bloco_html, h, count=1, flags=re.S)
+    else:
+        h = re.sub(r'<header class="dv-header">.*?</header>', lambda m: bloco_html, h, count=1, flags=re.S)
+    arq.write_text(h, encoding="utf-8")
+
+
 def pagina(titulo, descricao, url, raiz, corpo, jsonld, mapa=False):
     leaflet = ('<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">'
                '<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>'
@@ -756,7 +800,7 @@ def pagina(titulo, descricao, url, raiz, corpo, jsonld, mapa=False):
 {f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA4}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}var _ok=false;try{{_ok=localStorage.getItem("desvia-cookies")==="sim"}}catch(e){{}}gtag("consent","default",{{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:_ok?"granted":"denied"}});gtag("js",new Date());gtag("config","{GA4}");function desviaGA(){{gtag("consent","update",{{analytics_storage:"granted"}})}}</script>' if GA4 else ""}
 </head>
 <body>
-<header><nav><a class="logo" href="{raiz or './'}">♻ <i class="lp">Projeto </i><span>Desvia</span></a><div class="menu">{menu_cidade(url)}<a class="m-l" href="{raiz}#resultados">Buscar</a>{menu_guias(raiz, "m-guias", "Guias")}<a class="menu-emp" href="{raiz}empresas/"><i class="lp">Para </i>empresas</a>{menu_guias(raiz, "m-mob", "☰", extra=True)}</div></nav></header>
+{cabecalho(raiz, url)}
 <main>
 {corpo}
 </main>
@@ -1301,6 +1345,7 @@ def gerar():
     (RAIZ / "llms.txt").write_text("\n".join(linhas_llms), encoding="utf-8")
 
     linhas = "\n".join(f"  <url><loc>{u}</loc><lastmod>{HOJE.isoformat()}</lastmod><priority>{pr}</priority></url>" for u, pr in urls)
+    atualizar_menu_placa()
     (RAIZ / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{linhas}\n</urlset>\n',
         encoding="utf-8")

@@ -449,7 +449,47 @@
 </head>
 <body>
 
-<header class="dv-header"><nav><a class="dv-logo" href="/">♻ Projeto <span>Desvia</span></a><div class="dv-menu"><a href="/#resultados">Buscar</a><a href="/guias/">Guias</a><a href="/residuos/">Cidades</a><a href="/empresas/">Para empresas</a><a class="menu-cta" href="https://docs.google.com/forms/d/e/1FAIpQLSdV7aBhtu6Lx6uHXM5MxB13WXaX9or0uAkJa9rJz395m_Rj4Q/viewform" target="_blank" rel="noopener">Cadastre sua empresa</a></div></nav></header>
+<!--menu-desvia--><style>header { background: #155E45; padding: 0 16px; position: sticky; top: 0; z-index: 1000; }
+header nav { max-width: 1160px; margin: 0 auto; height: 56px; display: flex; align-items: center; justify-content: space-between; }
+.logo { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.25rem; color: #fff; text-decoration: none; white-space: nowrap; }
+.logo span { color: #9FD67A; }
+.menu { display: flex; align-items: center; gap: 4px; }
+.menu a { color: rgba(255,255,255,.88); text-decoration: none; font-weight: 600; font-size: .9rem; padding: 6px 10px; border-radius: 6px; }
+.menu a:hover { background: rgba(255,255,255,.1); color: #fff; }
+@media (max-width: 860px) {
+  .menu > a.m-l { display: none; }
+  .menu > a { padding: 6px 8px; font-size: .85rem; white-space: nowrap; }
+  .logo { font-size: 1.05rem; }
+}
+i.lp { font-style: normal; }
+.menu .cid-sel { appearance: none; -webkit-appearance: none; background: rgba(255,255,255,.12) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23fff'/%3E%3C/svg%3E") no-repeat right 10px center; color: #fff; border: 1.5px solid rgba(255,255,255,.35); border-radius: 6px; font: inherit; font-weight: 600; font-size: .88rem; padding: 6px 28px 6px 10px; margin-right: 4px; cursor: pointer; }
+.menu .cid-sel option { color: #1b1b1b; }
+.menu .cid-sel:focus-visible, .menu summary:focus-visible { outline: 2px solid #F2C14E; outline-offset: 2px; }
+.menu .menu-emp { background: #F2C14E; color: #1f3d2b; font-weight: 700; margin-left: 6px; }
+.menu .menu-emp:hover { background: #ffd36b; color: #1f3d2b; }
+.menu details { position: relative; }
+.menu summary { list-style: none; cursor: pointer; color: rgba(255,255,255,.88); font-weight: 600; font-size: .9rem; padding: 6px 10px; border-radius: 6px; }
+.menu summary::-webkit-details-marker { display: none; }
+.menu .m-guias > summary::after { content: " ▾"; font-size: .75em; }
+.menu summary:hover, .menu details[open] > summary { background: rgba(255,255,255,.1); color: #fff; }
+.menu .m-drop { position: absolute; right: 0; top: calc(100% + 8px); background: #fff; border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,.18); padding: 8px; min-width: 230px; display: flex; flex-direction: column; z-index: 1100; }
+.menu .m-drop a { color: #1f3d2b; padding: 9px 10px; border-radius: 6px; font-size: .92rem; }
+.menu .m-drop a:hover { background: #EEF6F0; color: #1f3d2b; }
+.menu .m-drop .m-todos { color: #155E45; font-weight: 700; border-top: 1px solid #e3e8e4; margin-top: 4px; }
+.menu .m-drop .m-sep { border-top: 1px solid #e3e8e4; margin-top: 4px; }
+.menu .m-tit { font-size: .78rem; color: #5b6b61; padding: 4px 10px; }
+.menu .m-mob { display: none; }
+.menu .m-mob > summary { font-size: 1.15rem; padding: 4px 10px; }
+@media (max-width: 700px) {
+  .menu .m-l, .menu .m-guias { display: none !important; }
+  .menu .m-mob { display: block; }
+  .menu .menu-emp { display: inline-block !important; font-size: .82rem; padding: 6px 10px; text-transform: capitalize; }
+  .menu .cid-sel { font-size: .82rem; padding: 6px 24px 6px 8px; max-width: 120px; }
+  i.lp { display: none; }
+  .menu .m-drop { position: fixed; left: 12px; right: 12px; top: 60px; max-height: calc(100vh - 80px); overflow: auto; }
+}
+.menu .m-drop .m-dest { font-weight: 700; color: #155E45; border-bottom: 1px solid #e3e8e4; margin-bottom: 4px; }
+.menu summary, .menu > a, .menu .menu-emp { white-space: nowrap; }</style><header><nav><a class="logo" href="../">♻ <i class="lp">Projeto </i><span>Desvia</span></a><div class="menu"><select class="cid-sel" data-cid-sel aria-label="Escolher cidade"><option value="">Cidade</option><option value="apucarana">Apucarana</option><option value="arapongas">Arapongas</option><option value="cambe">Cambé</option><option value="cambira">Cambira</option><option value="ibipora">Ibiporã</option><option value="jandaia-do-sul">Jandaia do Sul</option><option value="londrina">Londrina</option><option value="mandaguari">Mandaguari</option><option value="marialva">Marialva</option><option value="maringa">Maringá</option><option value="rolandia">Rolândia</option><option value="sarandi">Sarandi</option></select><a class="m-l" href="../#resultados">Buscar</a><details class="m-guias"><summary>Guias</summary><div class="m-drop"><a class="m-dest" href="../guias/como-separar-o-lixo/">Como separar o lixo</a><a href="../guias/eletronicos/">Eletrônicos</a><a href="../guias/pilhas-e-baterias/">Pilhas e baterias</a><a href="../guias/medicamentos/">Medicamentos</a><a href="../guias/oleo-de-cozinha/">Óleo de cozinha</a><a href="../guias/entulho/">Entulho (RCC)</a><a href="../guias/moveis-e-volumosos/">Móveis e volumosos</a><a href="../guias/lampadas/">Lâmpadas</a><a href="../guias/texteis/">Roupas e têxteis</a><a class="m-todos" href="../guias/">Ver todos os 22 guias</a></div></details><a class="menu-emp" href="../empresas/"><i class="lp">Para </i>empresas</a><details class="m-mob"><summary aria-label="Menu">☰</summary><div class="m-drop"><span class="m-tit">Guias mais procurados</span><a class="m-dest" href="../guias/como-separar-o-lixo/">Como separar o lixo</a><a href="../guias/eletronicos/">Eletrônicos</a><a href="../guias/pilhas-e-baterias/">Pilhas e baterias</a><a href="../guias/medicamentos/">Medicamentos</a><a href="../guias/oleo-de-cozinha/">Óleo de cozinha</a><a href="../guias/entulho/">Entulho (RCC)</a><a href="../guias/moveis-e-volumosos/">Móveis e volumosos</a><a href="../guias/lampadas/">Lâmpadas</a><a href="../guias/texteis/">Roupas e têxteis</a><a class="m-todos" href="../guias/">Ver todos os 22 guias</a><a class="m-sep" href="../#resultados">Buscar</a><a href="../residuos/">Cidades</a><a href="../empresas/">Para empresas</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSdV7aBhtu6Lx6uHXM5MxB13WXaX9or0uAkJa9rJz395m_Rj4Q/viewform" target="_blank" rel="noopener">Cadastre sua empresa</a></div></details></div></nav></header><script>(function(){var s=document.querySelector("[data-cid-sel]");if(s)s.addEventListener("change",function(){var c=s.value;if(!c)return;var m=location.pathname.match(/\/residuos\/[^\/]+\/(.*)$/),r=m?m[1]:"",base="/residuos/"+c+"/";if(!r){location.href=base;return}fetch(base+r,{method:"HEAD"}).then(function(x){location.href=x.ok?base+r:base}).catch(function(){location.href=base})});document.addEventListener("click",function(e){document.querySelectorAll(".menu details[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})})})();</script><!--/menu-desvia-->
 
 <div class="topbar">
   <div class="brand">
