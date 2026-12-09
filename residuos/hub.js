@@ -312,7 +312,9 @@
       if (!(estado.q || estado.cat || estado.cid || estado.pos || estado.ver)) { res.hidden = true; return; }
       if (res.hidden) { res.hidden = false; if (mapa) setTimeout(function () { mapa.invalidateSize(); render(); }, 0); }
     }
-    if (!mais) limite = POR_PAGINA;
+    // Sem busca nem filtro, a lista começa curta para não esconder o resto da página
+    var semFiltro = !estado.q && !estado.cat && !estado.pos && !estado.lic && !estado.loc && (!estado.p || estado.p === 'todos');
+    if (!mais) limite = semFiltro ? 5 : POR_PAGINA;
     estado.qcats = catsDaBusca(estado.q || '');
     var vis = PONTOS.filter(passa);
     if (estado.pos) {
@@ -331,8 +333,9 @@
     var avisePoucos = (vis.length > 0 && vis.length <= POUCOS && estado.cid)
       ? htmlAvisePoucos((window.DESVIA_CIDADES || {})[estado.cid] || estado.cid, estado.cat ? (CATS[estado.cat] || '') : '')
       : '';
-    lista.innerHTML = vis.length ? vis.slice(0, limite).map(cartao).join('') +
-      (resto > 0 ? '<button type="button" class="mais" data-mais="1">Mostrar mais ' + Math.min(resto, POR_PAGINA) + ' (faltam ' + resto + ')</button>' : '') +
+    lista.innerHTML = vis.length ? (semFiltro && resto > 0 && limite === 5 ? '<p class="lista-resumo">Mostrando 5 de ' + vis.length + ' locais. Busque pelo resíduo para filtrar.</p>' : '') +
+      vis.slice(0, limite).map(cartao).join('') +
+      (resto > 0 ? '<button type="button" class="mais" data-mais="1">' + (limite === 5 ? 'Ver mais locais (faltam ' + resto + ')' : 'Mostrar mais ' + Math.min(resto, POR_PAGINA) + ' (faltam ' + resto + ')') + '</button>' : '') +
       avisePoucos : sugestoes();
     var vz = vizinhos();
     if (vz.length) lista.insertAdjacentHTML('afterbegin', '<p class="ir-viz"><a href="#vizinhos">+ ' + vz.length + (vz.length === 1 ? ' ponto' : ' pontos') + ' perto de você em cidades vizinhas</a></p>');
@@ -604,7 +607,7 @@
     b.addEventListener('click', limparTudo);
   });
   lista.addEventListener('click', function (e) {
-    if (e.target.closest('[data-mais]')) { limite += POR_PAGINA; render(true); return; }
+    if (e.target.closest('[data-mais]')) { limite = limite === 5 ? POR_PAGINA : limite + POR_PAGINA; render(true); return; }
     if (e.target.closest('[data-ampliar]')) {
       estado.cid = ''; if (selCidade) selCidade.value = ''; render(); return;
     }
