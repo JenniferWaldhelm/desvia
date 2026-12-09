@@ -959,3 +959,21 @@ main.artigo > .resposta, main > .resposta { font-size: 1.2rem; color: var(--cinz
 .obr h3 { color: var(--tinta); }
 .oficial { font-size: .95rem; margin: 4px 0 12px; } .oficial a { font-weight: 700; color: var(--floresta, #145C43); }
 .dia-coleta h2, .dia-coleta h3 { margin-top: 0; } .dia-coleta { padding-top: 18px; }
+/* Acessibilidade: contraste e alvos de toque (revisão dez/2026) */
+.licenca.ok { color: #1F6A1F; }
+.checklist button[type=submit] { background: #1F6F4A; color: #fff; }
+summary { min-height: 44px; display: flex; align-items: center; }
+details > summary { cursor: pointer; }
+.trilha a, .rodape-links a, .rod-cidades a, .guia a.mais, .caixa-acoes a { display: inline-flex; align-items: center; min-height: 44px; }
+.tel-bt { min-width: 44px; min-height: 44px; }
+.menu .m-mob > summary { min-width: 44px; justify-content: center; }
+.busca input, .busca select { min-height: 44px; }
+.busca-filtros button, .busca-filtros select, .seg button { min-height: 44px; }
+.checklist label, .checklist input[type=radio] + span { min-height: 44px; display: inline-flex; align-items: center; }
+.checklist input[type=radio], .checklist input[type=checkbox], .filtro-lic input { min-width: 20px; min-height: 20px; }
+.checklist label { padding: 0 10px; }
+.outras a, .grade a, .cat-card { min-height: 44px; }
+@media (max-width: 860px) { .menu .m-drop a { min-height: 48px; } }
+.chip, .acoes a, .acoes button, .pq-acoes a { min-height: 44px; display: inline-flex; align-items: center; }
+.tel a:not(.tel-bt), .tel-linha a:not(.tel-bt) { display: inline-flex; align-items: center; min-height: 44px; }
+.hero-c .btn-perto { min-height: 44px; }
