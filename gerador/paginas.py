@@ -3,6 +3,7 @@ import json
 from sinonimos import SINONIMOS
 from html import escape as _esc
 
+import hierarquia as H
 import guias as G
 import guias_empresa as GE
 import hub
@@ -191,7 +192,23 @@ def _validas_html(slug, cidades, validas):
     return itens
 
 
-def guia(slug, nomes, contagens, cidades, validas=None):
+def ordem_3r(slug, acoes_cat):
+    h = H.HIERARQUIA.get(slug)
+    if not h:
+        return ""
+    itens = []
+    for k, tit, filtro, rot in H.PASSOS:
+        if not h.get(k):
+            continue
+        n = (acoes_cat or {}).get(filtro, 0)
+        link = f' <a href="../../?r={slug}&amp;p={filtro}#resultados">{esc(rot)}</a>' if filtro and n else ""
+        itens.append(f"<li><b>{esc(tit)}</b> {esc(h[k])}{link}</li>")
+    return ('<h2 id="ordem">Antes de jogar fora, nesta ordem</h2>'
+            '<p>A lei pede esta ordem: reusar, consertar, reciclar e só depois dar a destinação final (Lei 12.305/2010, art. 9º).</p>'
+            f'<ol class="passos-3r">{"".join(itens)}</ol>')
+
+
+def guia(slug, nomes, contagens, cidades, validas=None, acoes_cat=None):
     g = G.GUIAS[slug]
     x = GE.EXTRA.get(slug, {})
     frase, curto = nomes[slug]
@@ -206,7 +223,8 @@ def guia(slug, nomes, contagens, cidades, validas=None):
 <article class="guia">
 <h1>Como descartar {esc(frase)}</h1>
 <p class="resposta">{esc(g['intro'])}</p>
-<nav class="sumario" aria-label="Neste guia"><a href="#casa">Em casa</a><a href="#empresa">Na empresa</a>{"".join(f'<a href="#{i}">{esc(t)}</a>' for i, t, _ in x.get("secoes", [])[:2])}<a href="#lei">O que diz a lei</a><a href="#onde">Onde levar</a><a href="#duvidas">Dúvidas</a></nav>
+<nav class="sumario" aria-label="Neste guia">{'<a href="#ordem">Nesta ordem</a>' if slug in H.HIERARQUIA else ""}<a href="#casa">Em casa</a><a href="#empresa">Na empresa</a>{"".join(f'<a href="#{i}">{esc(t)}</a>' for i, t, _ in x.get("secoes", [])[:2])}<a href="#lei">O que diz a lei</a><a href="#onde">Onde levar</a><a href="#duvidas">Dúvidas</a></nav>
+{ordem_3r(slug, acoes_cat)}
 <h2 id="casa">Em casa</h2><ul>{casa}</ul>
 <h2 id="empresa">Na empresa</h2><p>{esc(g['empresa'])}</p>
 {"".join(f'<h2 id="{i}">{esc(t)}</h2>{h}' for i, t, h in x.get("secoes", []))}

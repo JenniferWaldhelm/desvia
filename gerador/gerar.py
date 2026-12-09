@@ -1208,7 +1208,12 @@ def gerar():
             if slug in p["_cats"] and p["_status"] in ("valida", "vencendo") and p["Tipo de ponto"] in EMPRESA:
                 for c in p["_cidades"] & set(CIDADES):
                     validas[c] = validas.get(c, 0) + 1
-        titulo, descricao, corpo, jsonld = site_desvia.guia(slug, nomes, contagens, CIDADES, validas)
+        acoes_cat = {}
+        for p in pontos:
+            if slug in p["_cats"] and p["_cidades"] & set(CIDADES):
+                for a in hub.acoes(p, norm):
+                    acoes_cat[a] = acoes_cat.get(a, 0) + 1
+        titulo, descricao, corpo, jsonld = site_desvia.guia(slug, nomes, contagens, CIDADES, validas, acoes_cat)
         destino = pasta_guias / slug / "index.html"
         destino.parent.mkdir(parents=True)
         destino.write_text(artigo(pagina(titulo, descricao, f"{BASE_URL}/guias/{slug}/", "../../", corpo, jsonld), "../../",
