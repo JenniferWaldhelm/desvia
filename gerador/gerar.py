@@ -672,7 +672,7 @@ def artigo(html_pg, raiz, leia=()):
     texto = re.sub(r"<[^>]+>", " ", html_pg[ini:fim])
     minutos = max(1, round(len(texto.split()) / 200))
     byline = f'<p class="byline">Por Desvia · Atualizado em {HOJE:%d/%m/%Y} · Leitura de {minutos} min</p>'
-    html_pg = html_pg.replace("</h1>", "</h1>\n" + byline, 1).replace("<details>", "<details open>")
+    html_pg = html_pg.replace("<details>", "<details open>")
     if leia:
         G = site_desvia.G
         THUMB = {"pilhas-e-baterias": "baterias", "oleo-de-cozinha": "oleo", "entulho": "entulho", "sucata-metalica": "metal", "reciclaveis": "plastico", "texteis": "roupas"}
