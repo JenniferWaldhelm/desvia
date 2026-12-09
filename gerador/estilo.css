@@ -948,3 +948,5 @@ footer > p.rod-cidades { margin-top: 18px; }
 .guia ul { margin: 6px 0 12px; }
 @media (max-width: 700px) { .guia-foto { aspect-ratio: 4 / 3; } .guia-tit .resposta { font-size: 1.12rem; } }
 .guia-topo { padding: 0; }
+.guia-topo { margin-bottom: 18px; } .guia-fig { margin: 0; } hr, .guia hr { display: none; }
+.guia-topo { border: 0 !important; box-shadow: none !important; background: none !important; position: static; }
