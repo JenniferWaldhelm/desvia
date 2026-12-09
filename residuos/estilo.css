@@ -950,3 +950,10 @@ footer > p.rod-cidades { margin-top: 18px; }
 .guia-topo { padding: 0; }
 .guia-topo { margin-bottom: 18px; } .guia-fig { margin: 0; } hr, .guia hr { display: none; }
 .guia-topo { border: 0 !important; box-shadow: none !important; background: none !important; position: static; }
+/* Páginas de leitura (coleta, empresas): mesmo formato de matéria dos guias */
+main h1 { color: var(--tinta); font-size: clamp(1.9rem, 4.6vw, 2.7rem); line-height: 1.12; letter-spacing: -.03em; }
+main h2 { color: var(--tinta); font-size: 1.25rem; font-weight: 800; letter-spacing: -.01em; margin: 28px 0 8px; }
+main h3 { color: var(--tinta); }
+main.artigo p, main.artigo li { font-size: 1.05rem; line-height: 1.65; }
+main.artigo > .resposta, main > .resposta { font-size: 1.2rem; color: var(--cinza); line-height: 1.4; }
+.obr h3 { color: var(--tinta); }
