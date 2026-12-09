@@ -877,3 +877,35 @@ footer > p.rod-cidades { margin-top: 18px; }
 @media (max-width: 860px) { .res-ferr { order: 4; } .listhead { order: 5; } }
 .res-ferr > .btn-perto-res { width: auto; flex: 1 1 0; }
 .res-ferr > .mais-filtros.mf-home:not([open]) { flex: 0 0 auto; }
+/* Páginas de cidade e guia */
+.hub-hero { background: var(--off-white); color: var(--tinta); text-align: left; padding: 2.4rem 1.25rem 2.6rem; border-bottom: 3px solid var(--tinta); }
+.hub-hero::before { width: 300px; height: 300px; top: -90px; right: -70px; background: var(--limao); opacity: .55; }
+.hub-hero::after { width: 160px; height: 160px; bottom: -60px; left: auto; right: 22%; background: var(--tangerina); opacity: .35; }
+.hub-hero-inner { max-width: 1160px; }
+.hub-hero .trilha, .hub-hero .trilha a { color: var(--cinza); }
+.hero-badge { background: var(--limao); border: 2px solid var(--tinta); color: var(--tinta); font-family: 'DM Mono', monospace; }
+.hub-hero h1 { color: var(--tinta); font-size: clamp(2.2rem, 5.2vw, 4rem); letter-spacing: -.04em; line-height: 1; max-width: 16ch; }
+.hub-hero h1 em { display: inline; background: linear-gradient(transparent 58%, var(--limao) 58%); }
+.hub-hero .resposta { color: var(--tinta); margin: 0 0 1.5rem; max-width: 52ch; }
+.hero-btns { justify-content: flex-start; }
+.btn-primary, .btn-secondary { border: 2.5px solid var(--tinta); border-radius: 12px; min-height: 48px; display: inline-flex; align-items: center; box-shadow: 4px 4px 0 var(--tinta); }
+.btn-primary { background: var(--tangerina); color: var(--tinta); }
+.btn-secondary { background: #fff; color: var(--tinta); }
+.btn-primary:hover, .btn-secondary:hover { background: var(--limao); filter: none; }
+.hub-stats { background: var(--off-white); border-bottom: 0; padding: 1.5rem 1rem 0; gap: 14px; }
+.hub-stats .stat { background: #fff; border: 2.5px solid var(--tinta); border-radius: 16px; padding: 12px 22px; box-shadow: 4px 4px 0 var(--tinta); min-width: 150px; }
+.hub-stats b { color: var(--tinta); }
+.cat-card { background: #fff; border: 2.5px solid var(--tinta); box-shadow: 4px 4px 0 var(--tinta); }
+.cat-card:hover { background: var(--limao); border-color: var(--tinta); }
+.section-tag { background: var(--limao); color: var(--tinta); border: 2px solid var(--tinta); font-family: 'DM Mono', monospace; }
+.section-title { letter-spacing: -.03em; color: var(--tinta); }
+.obr-cta { background: var(--limao); border-color: var(--tinta); color: var(--tinta); }
+.obr-cta h3, .obr-cta a { color: var(--tinta); }
+.obr-cta .obr-tag { background: #fff; color: var(--tinta); border: 2px solid var(--tinta); }
+.guia-topo { display: flex; gap: 22px; align-items: center; margin-bottom: 8px; }
+.guia-ilu .gi { width: 112px; height: 112px; flex: none; }
+.guia-topo h1 { font-size: clamp(1.9rem, 4.5vw, 3rem); line-height: 1.02; letter-spacing: -.035em; color: var(--tinta); }
+.guia-topo .resposta { margin-bottom: 0; }
+.guia h2 { color: var(--tinta); letter-spacing: -.02em; }
+@media (max-width: 600px) { .guia-topo { flex-direction: column; align-items: flex-start; } .guia-ilu .gi { width: 80px; height: 80px; } }
+.hub-hero h1 em { color: var(--tinta); } .hub-hero h1 { max-width: 20ch; }
