@@ -304,6 +304,7 @@ PERGUNTAS = [
 CALENDARIO = [
     ("A cada saída de resíduo", "Emitir o MTR no SINIR e receber o resíduo só com transportador licenciado."),
     ("A cada destinação", "Receber e arquivar o CDF do destinador."),
+    ("Quando a licença exigir (Paraná)", "Ter a Autorização Ambiental do IAT para destinar resíduos (Portaria IAP 212/2019, arts. 13 a 16). Ela costuma valer de 6 meses a 2 anos, ou menos, se a quantidade autorizada acabar antes. Algumas saem pelo SGA em até 3 dias depois do pagamento da taxa. Na renovação, anexe os MTRs da autorização anterior (Portaria IAT 37/2023, art. 4º)."),
     ("Periodicamente", "Declarar no SINIR a movimentação de resíduos (DMR), no prazo do sistema."),
     ("Até 31 de março", "Entregar o RAPP do IBAMA referente ao ano anterior (empresas com CTF)."),
     ("120 dias antes do vencimento", "Pedir a renovação da licença ambiental, para que ela continue valendo durante a análise."),
@@ -311,7 +312,7 @@ CALENDARIO = [
     ("Quando mudar o processo", "Atualizar o PGRS e treinar a equipe."),
 ]
 
-SERVICOS = ["Licenciamento ambiental (IAT e municípios)", "PGRS: elaboração e atualização", "MTR e declarações no SINIR",
+SERVICOS = ["Licenciamento ambiental (IAT e municípios)", "Autorização ambiental do IAT para destinar resíduos", "PGRS: elaboração e atualização", "MTR e declarações no SINIR",
             "Inventário e relatórios de resíduos (RAPP/CTF)", "Logística reversa: adesão a entidade gestora e plano no Contabilizando Resíduos", "Treinamento de equipes", "Regularização de pendências e renovações"]
 
 
