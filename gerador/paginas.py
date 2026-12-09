@@ -134,7 +134,7 @@ def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
   </form>
   <button type="button" class="btn-ajuda btn-ajuda-fora" data-ajuda>🧭 Não sabe se doa, vende ou descarta? Me ajude a decidir</button>
  </div>
- <figure class="hero-foto"><div class="moldura"><picture><source type="image/webp" srcset="imagens/hero-mascara-640.webp 640w, imagens/hero-mascara.webp 1024w" sizes="(max-width: 860px) 100vw, 560px"><img src="imagens/hero-mascara.webp" alt="Moça de máscara deixando um copo descartável em uma lixeira de coleta em um parque" width="1024" height="681" fetchpriority="high" decoding="async"></picture></div><figcaption class="etq">Cada coisa, um destino</figcaption><ul class="selos"><li>{total} pontos e empresas</li><li>{len(cidades)} cidades</li><li title="{esc(", ".join(fontes))}">{len(fontes)} fontes consultadas</li><li>Licença ambiental conferida</li></ul></figure>
+ <figure class="hero-foto"><div class="moldura"><picture><source type="image/webp" srcset="imagens/hero-mascara-640.webp 640w, imagens/hero-mascara.webp 1024w" sizes="(max-width: 860px) 100vw, 560px"><img src="imagens/hero-mascara.webp" alt="Moça de máscara deixando um copo descartável em uma lixeira de coleta em um parque" width="1024" height="681" fetchpriority="high" decoding="async"></picture></div><figcaption class="etq">Cada coisa, um destino</figcaption><ul class="selos"><li>{total} pontos e empresas</li><li>{len(cidades)} cidades</li><li title="{esc(", ".join(fontes))}">{len(fontes)} fontes consultadas</li><li>Licença ambiental consultada</li></ul></figure>
 </section>
 <div class="tira-cores" aria-hidden="true"><i style="background:var(--c-perigoso)"></i><i style="background:var(--c-papel)"></i><i style="background:var(--c-plastico)"></i><i style="background:var(--c-vidro)"></i><i style="background:var(--c-metal)"></i><i style="background:#1B1B1B"></i><i style="background:var(--c-organico)"></i><i style="background:var(--c-outros)"></i></div>
 
@@ -175,7 +175,7 @@ def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
 
 <section class="metade" aria-labelledby="h-pessoas">
   <div class="foto"><img src="imagens/coop.webp" alt="Equipe de uniforme azul separando materiais recicláveis em uma esteira de triagem" width="906" height="683" loading="lazy"></div>
-  <div class="txt"><span class="mono">Quem faz acontecer</span><h2 class="sec-h" id="h-pessoas">Atrás de cada ponto, uma pessoa</h2><p>Cooperativas, comerciantes e técnicos que recebem o que você leva. O Desvia confere nas fontes públicas e por telefone, e mostra quem são.</p><a class="pq-btn" href="residuos/">Conhecer os pontos</a></div>
+  <div class="txt"><span class="mono">Quem faz acontecer</span><h2 class="sec-h" id="h-pessoas">Atrás de cada ponto, uma pessoa</h2><p>Cooperativas, comerciantes e técnicos que recebem o que você leva. O Desvia reúne dados de fontes públicas e mostra o contato e a situação da licença de cada um. Ligue antes de levar.</p><a class="pq-btn" href="residuos/">Conhecer os pontos</a></div>
 </section>
 
 <section class="escada-sec" aria-labelledby="h-escada">
@@ -188,7 +188,7 @@ def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
 
 <section class="fontes-sec" id="como-funciona">
   <h2>De onde vêm os dados</h2>
-  <p class="sub">Informações públicas que hoje ficam espalhadas em vários sites, reunidas numa só busca e conferidas todo mês.</p>
+  <p class="sub">Informações públicas que hoje ficam espalhadas em vários sites, reunidas numa só busca, com a data da consulta em cada ponto.</p>
   <ul class="fontes-grade">{fontes_html}</ul>
 </section>
 
