@@ -616,3 +616,10 @@ i.lp { font-style: normal; }
 .passos-separar > li h3 { margin: 0 0 4px; font-size: 1.05rem; }
 .passos-separar > li { margin-bottom: 18px; }
 .fonte { font-size: .85rem; color: #5b6b61; margin-top: 24px; }
+.oferta { background: #F3F8F4; border: 1.5px solid #2E8B57; border-radius: 12px; padding: 20px 22px; margin: 28px 0; }
+.oferta h2 { margin: 6px 0 8px; }
+.oferta ol { padding-left: 1.3em; margin: 10px 0; }
+.oferta li { margin: 6px 0; line-height: 1.5; }
+.oferta .oferta-pgrs { font-size: .92rem; color: #3d4f44; }
+.oferta-btn { display: inline-block; background: var(--verde); color: #fff !important; font-weight: 700; padding: 12px 18px; border-radius: 8px; text-decoration: none; margin-top: 6px; }
+.oferta-btn:hover { background: #0f4a36; }
