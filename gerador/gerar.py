@@ -358,6 +358,18 @@ def caixa_dia_coleta(cid_slug):
 """
 
 
+# Em quantas partes o morador separa o lixo em cada cidade (conferido com a fonte oficial)
+SEPARACAO = {
+    "londrina": """<h2 id="separar">Em Londrina, o lixo de casa é separado em duas partes</h2>
+<table class="tabela"><thead><tr><th>Parte</th><th>O que vai</th><th>Quem coleta</th></tr></thead><tbody>
+<tr><td><b>1. Recicláveis</b></td><td>Papel, papelão, plástico, metal e vidro, limpos e secos</td><td>Coleta seletiva das cooperativas, no dia do seu setor</td></tr>
+<tr><td><b>2. Orgânicos e rejeitos, juntos</b></td><td>Restos de comida, cascas, papel higiênico, fraldas, guardanapos sujos e o que não é reciclável</td><td>Coleta comum da CMTU, que leva ao aterro</td></tr>
+</tbody></table>
+<p>Londrina <b>não tem coleta separada de orgânicos</b> para as casas. Se quiser tirar o orgânico do lixo comum, faça compostagem em casa: <a href="../../../guias/organicos/">veja como</a>. A separação em três partes (recicláveis, orgânicos e rejeitos) que você pode ver em escolas e condomínios é regra interna desses lugares, não da coleta da cidade.</p>
+<p class="fonte">Fonte: Prefeitura de Londrina, relatório de implementação do PMGIRS (2024), que trata a compostagem como ação descentralizada.</p>
+""",
+}
+
 EXTRA_COLETA = {
     "mandaguari": """<h2 id="bairros">Dias da coleta seletiva por bairro em Mandaguari</h2>
 <p>A coleta seletiva de recicláveis em Mandaguari é feita pela ACAMAN (Associação dos Catadores de Mandaguari). Os bairros são divididos em dois grupos:</p>
@@ -1203,7 +1215,7 @@ def gerar():
 {"".join(f'<p><a class="pq-btn" href="{esc(l)}" target="_blank" rel="noopener">Ver dias da coleta seletiva (recicláveis) ↗</a></p>' for l in links[1:2])}
 <p class="regra">Os setores e dias de coleta podem mudar quando há novo contrato do serviço (licitação). Confira sempre a fonte oficial antes de colocar o lixo para fora.</p>
 
-{caixa_dia_coleta(cid_slug)}<h2>Como descobrir o dia da coleta na sua rua</h2>
+{caixa_dia_coleta(cid_slug)}{SEPARACAO.get(cid_slug, '')}<h2>Como descobrir o dia da coleta na sua rua</h2>
 <ol class="lista-texto">
 <li>Abra {tipo_link} no botão acima.</li>
 <li>Procure o seu endereço ou bairro.</li>
