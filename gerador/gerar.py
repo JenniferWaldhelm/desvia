@@ -339,6 +339,27 @@ DIA_COLETA = {
 }
 
 
+def aviso_feriado(cid_slug):
+    """Aviso de mudança na coleta por feriado (dados/avisos-feriado.csv).
+    Só fonte oficial. Some sozinho depois da data 'fim' (no build e no navegador)."""
+    import csv as _csv, datetime as _dt
+    arq = RAIZ / "dados" / "avisos-feriado.csv"
+    if not arq.exists():
+        return ""
+    hoje = (_dt.datetime.utcnow() - _dt.timedelta(hours=3)).date().isoformat()
+    out = []
+    for r in _csv.DictReader(open(arq, encoding="utf-8")):
+        if r.get("cidade", "").strip() != cid_slug or not r.get("fim") or r["fim"] < hoje:
+            continue
+        fonte = (f' <a href="{esc(r["fonte_url"])}" target="_blank" rel="noopener">Fonte: {esc(r.get("fonte_nome") or "prefeitura")} ↗</a>'
+                 if r.get("fonte_url") else "")
+        out.append(f'<div class="aviso-feriado" data-fim="{esc(r["fim"])}"><b>{esc(r.get("titulo") or "Feriado")}:</b> {esc(r["texto"])}{fonte}</div>')
+    if not out:
+        return ""
+    return ("".join(out) + "<script>(function(){var h=new Date();h=new Date(h.getTime()-3*3600e3).toISOString().slice(0,10);"
+            "document.querySelectorAll('.aviso-feriado').forEach(function(e){if(e.dataset.fim<h)e.remove();});})();</script>\n")
+
+
 def caixa_dia_coleta(cid_slug):
     if cid_slug not in DIA_COLETA:
         return ""
@@ -1220,7 +1241,7 @@ def gerar():
             link, alvo = "#bairros", ""
         corpo = f"""<nav class="trilha" aria-label="Você está em"><a href="../../">Cidades</a> › <a href="../">{esc(cidade)}</a> › Coleta de lixo</nav>
 <h1>Que dia passa o lixo na sua rua em {esc(cidade)}?</h1>
-<p class="resposta">Os dias e horários da coleta comum e da coleta seletiva em {esc(cidade)} são definidos pelo responsável pelo serviço: <b>{esc(titular)}</b>. Consulte o seu bairro {em_link}:</p>
+{aviso_feriado(cid_slug)}<p class="resposta">Os dias e horários da coleta comum e da coleta seletiva em {esc(cidade)} são definidos pelo responsável pelo serviço: <b>{esc(titular)}</b>. Consulte o seu bairro {em_link}:</p>
 <p><a class="pq-btn" href="{esc(link)}"{alvo}>Ver dias e horários da coleta em {esc(cidade)}{" ↗" if alvo else ""}</a></p>
 {"".join(f'<p><a class="pq-btn" href="{esc(l)}" target="_blank" rel="noopener">Ver dias da coleta seletiva (recicláveis) ↗</a></p>' for l in links[1:2])}
 <p class="regra">Os setores e dias de coleta podem mudar quando há novo contrato do serviço (licitação). Confira sempre a fonte oficial antes de colocar o lixo para fora.</p>
