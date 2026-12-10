@@ -781,6 +781,7 @@ def atualizar_menu_placa():
         elif sel_ok.match(linha) and "menu-cta" not in linha and "{" in linha:
             regras.append(linha)
     regras.append(".menu summary, .menu > a, .menu .menu-emp { white-space: nowrap; }")
+    regras.append("@media print { header, .menu, .oferta-wrap, #implantacao, #cookies { display: none !important; } }")
     estilo = "\n".join(regras).replace("var(--verde-claro)", "#2E8B57").replace("var(--verde)", "#155E45")
     bloco_html = f'<!--menu-desvia--><style>{estilo}</style>{cabecalho("../", "")}{JS_MENU}<!--/menu-desvia-->'
     h = arq.read_text(encoding="utf-8")
