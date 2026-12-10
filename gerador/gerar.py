@@ -132,7 +132,10 @@ SERVICOS = [
 # Limite de pequeno gerador (coleta pública) por cidade, informado pela Jen
 # Limite do pequeno gerador por cidade: (limite, observação, fonte, link). Informado pela Jen em 12 e 17/11/2026.
 LIMITE_GERADOR = {
-    "londrina": ("600 litros por semana", "", "", ""),
+    "londrina": ("600 litros por semana",
+                 "Acima desse volume, o estabelecimento é grande gerador e contrata a coleta e a destinação por conta própria.",
+                 "Decreto Municipal nº 1.001/2019, art. 2º",
+                 "https://repositorio.londrina.pr.gov.br/index.php/menu-ambiente/legislacao-16/31558-decreto-municipal-n-1001-2019/file"),
     "cambe": ("200 litros por dia ou 1.000 litros por semana",
               "O grande gerador entrega o PGRS à Secretaria de Agricultura e Meio Ambiente (SAMA), pelo PGRS Digital, com taxa de análise de R$ 319 (valor de dez/2026). O plano é elaborado e implantado por responsável técnico habilitado, e cada envio de resíduo sai com MTR. Mesmo abaixo desse volume, quem gera resíduo perigoso (Classe I) continua responsável pelo destino dele.",
               "Decreto Municipal nº 545/2026 (PGRS Digital)", "https://www.cambe.pr.gov.br/index.php/pgrs-digital/"),
@@ -1239,31 +1242,52 @@ def gerar():
         alvo = ' target="_blank" rel="noopener"'
         if "mandaguari.html" in link:  # página antiga: os bairros agora estão nesta página
             link, alvo = "#bairros", ""
+        botoes = [f'<a class="pq-btn" href="{esc(link)}"{alvo}>Ver dias e horários da coleta em {esc(cidade)}{" ↗" if alvo else ""}</a>']
+        botoes += [f'<a class="pq-btn" href="{esc(l)}" target="_blank" rel="noopener">Ver dias da coleta seletiva (recicláveis) ↗</a>' for l in links[1:2]]
+        caixa = caixa_dia_coleta(cid_slug)
+        if caixa:  # a caixa responde sem sair do site: vem primeiro; o mapa oficial fica como apoio
+            caixa_topo, caixa_resto = caixa, ""
+            discretos = " · ".join(x.replace('class="pq-btn" ', "") for x in botoes)
+            botoes_oficiais = f'<p class="link-oficial">Prefere ver no mapa oficial? {discretos}</p>'
+        else:
+            caixa_topo, caixa_resto = "", ""
+            botoes_oficiais = "\n".join(f"<p>{x}</p>" for x in botoes)
+        perfis = (f'<nav class="perfis" aria-label="Para quem cuida de um lugar"><p>Você cuida de um comércio, condomínio ou escola?</p>'
+                  f'<a href="#comercio" data-goatcounter-click="perfil-comercio-{cid_slug}">Comércio ou serviço</a>'
+                  f'<a href="#condominio" data-goatcounter-click="perfil-condominio-{cid_slug}">Condomínio</a>'
+                  f'<a href="#condominio" data-goatcounter-click="perfil-escola-{cid_slug}">Escola ou empresa</a></nav>')
         corpo = f"""<nav class="trilha" aria-label="Você está em"><a href="../../">Cidades</a> › <a href="../">{esc(cidade)}</a> › Coleta de lixo</nav>
 <h1>Que dia passa o lixo na sua rua em {esc(cidade)}?</h1>
 {aviso_feriado(cid_slug)}<p class="resposta">Os dias e horários da coleta comum e da coleta seletiva em {esc(cidade)} são definidos pelo responsável pelo serviço: <b>{esc(titular)}</b>. Consulte o seu bairro {em_link}:</p>
-<p><a class="pq-btn" href="{esc(link)}"{alvo}>Ver dias e horários da coleta em {esc(cidade)}{" ↗" if alvo else ""}</a></p>
-{"".join(f'<p><a class="pq-btn" href="{esc(l)}" target="_blank" rel="noopener">Ver dias da coleta seletiva (recicláveis) ↗</a></p>' for l in links[1:2])}
+{caixa_topo}{botoes_oficiais}
 <p class="regra">Os setores e dias de coleta podem mudar quando há novo contrato do serviço (licitação). Confira sempre a fonte oficial antes de colocar o lixo para fora.</p>
-
-{caixa_dia_coleta(cid_slug)}{SEPARACAO.get(cid_slug, '')}<h2>Como descobrir o dia da coleta na sua rua</h2>
+{perfis}
+{caixa_resto}{SEPARACAO.get(cid_slug, '')}<h2>Como descobrir o dia da coleta na sua rua</h2>
 <ol class="lista-texto">
-<li>Abra {tipo_link} no botão acima.</li>
+<li>Abra {tipo_link} {"pelo link acima" if caixa else "no botão acima"}.</li>
 <li>Procure o seu endereço ou bairro.</li>
 <li>Anote os <b>dois dias</b>: o da coleta comum (lixo orgânico e rejeito) e o da <b>coleta seletiva</b> (recicláveis), que costumam ser diferentes.</li>
 </ol>
 
-<section class="caixa-empresas">
-<h2>Tem empresa ou comércio? O descarte é diferente</h2>
-<p>A coleta da prefeitura é para o resíduo doméstico. Comércio e serviço só podem usá-la como <b>pequeno gerador</b>{(", até <b>" + LIMITE_GERADOR[cid_slug][0] + "</b>") if cid_slug in LIMITE_GERADOR else " (o limite de volume é definido pela prefeitura: confirme antes)"}. Acima disso, ou com resíduo de indústria, obra ou serviço de saúde, a empresa é <b>grande gerador</b> e precisa:</p>
+<section class="caixa-empresas" id="comercio">
+<h2>Seu comércio pode deixar o lixo para a coleta da prefeitura?</h2>
+<p>{(f"Pode, se gerar até <b>{LIMITE_GERADOR[cid_slug][0]}</b> de lixo parecido com o de casa: aí ele é <b>pequeno gerador</b>." if cid_slug in LIMITE_GERADOR else "Pode, se for <b>pequeno gerador</b> (o limite de volume é definido pela prefeitura: confirme antes).")} A coleta da prefeitura é feita para o resíduo doméstico. Acima desse volume, ou com resíduo de indústria, obra ou serviço de saúde, a empresa é <b>grande gerador</b> e precisa:</p>
 <ul class="lista-texto">
 <li>contratar coleta e destinação com empresa <b>licenciada</b>;</li>
 <li>emitir o <b>MTR</b> (Manifesto de Transporte de Resíduos) e guardar o <b>CDF</b> (Certificado de Destinação Final) de cada envio;</li>
 <li>ter o <b>PGRS</b> (Plano de Gerenciamento de Resíduos Sólidos), que é obrigatório para o grande gerador.</li>
 </ul>
 {(f'<p>{esc(LIMITE_GERADOR[cid_slug][1])}</p>' if LIMITE_GERADOR.get(cid_slug, ("", ""))[1] else "")}{('<p><a href="../../../empresas/pgrs-cambe/">Veja como entregar o PGRS em Cambé</a>.</p>' if cid_slug == "cambe" else "")}{(f'<p class="nota">Fonte: <a href="{LIMITE_GERADOR[cid_slug][3]}" target="_blank" rel="noopener">{esc(LIMITE_GERADOR[cid_slug][2])}</a>.</p>' if LIMITE_GERADOR.get(cid_slug, ("", "", "", ""))[3] else "")}
-<p class="caixa-acoes">{f'<a class="pq-btn" href="../servicos/coleta-de-residuos-para-empresas/">Ver empresas de coleta em {esc(cidade)}</a>' if (SAIDA / cid_slug / "servicos" / "coleta-de-residuos-para-empresas").exists() else ""}<a href="../../../empresas/">Checklist para empresas</a><a href="https://wa.me/5543920024725?text=Ol%C3%A1%2C%20vim%20pelo%20Desvia%20e%20preciso%20de%20ajuda%20com%20res%C3%ADduos%20da%20minha%20empresa" target="_blank" rel="noopener" data-goatcounter-click="mawe-coleta-{cid_slug}">Fale com uma especialista</a></p>
+<p class="caixa-acoes"><a class="pq-btn" href="https://wa.me/5543920024725?text=Ol%C3%A1%2C%20vim%20pelo%20Desvia%20e%20quero%20um%20or%C3%A7amento%20de%20PGRS%20e%20MTR%20para%20o%20meu%20com%C3%A9rcio%20em%20{quote(cidade)}" target="_blank" rel="noopener" data-goatcounter-click="mawe-coleta-{cid_slug}">Pedir orçamento de PGRS e MTR pelo WhatsApp</a></p>
+<p class="nota">Atendimento da Mawé, consultoria ambiental que mantém o Desvia. A conversa é sem compromisso.</p>
+<p class="caixa-acoes">{f'<a href="../servicos/coleta-de-residuos-para-empresas/">Ver empresas de coleta em {esc(cidade)}</a>' if (SAIDA / cid_slug / "servicos" / "coleta-de-residuos-para-empresas").exists() else ""}<a href="../../../empresas/">Checklist para empresas</a></p>
 </section>
+
+<section class="caixa-predio" id="condominio">
+<h2>Cuida de um condomínio, escola ou empresa?</h2>
+<p>Em casa, separar o lixo é um hábito. Num prédio ou numa empresa, depende de lixeira no lugar certo, placa clara e combinado com todos. <a href="../../../placa-de-coleta-seletiva/" data-goatcounter-click="coleta-placa-{cid_slug}">Monte grátis a placa das lixeiras</a> e veja <a href="../../../guias/como-separar-o-lixo/">o passo a passo para as pessoas separarem</a>.</p>
+</section>
+{site_desvia.oferta_implantacao("coleta-" + cid_slug)}
 
 <h2>Dicas para a coleta passar sem problema</h2>
 <ul class="lista-texto">
