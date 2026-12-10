@@ -333,6 +333,9 @@ DIA_COLETA = {
     # gerado por coleta/setores_londrina.py
     "londrina": ("setores-londrina.geojson", -23.3045, -51.1696,
                  "CMTU Londrina (GeoLondrina, setores da coleta domiciliar e da coleta seletiva), consulta em 26/11/2026"),
+    # coleta comum: KMZ da Prefeitura de Cambé (2025); seletiva: mapas da prefeitura vetorizados e conferidos pela Jen (10/12/2026)
+    "cambe": ("setores-cambe.geojson", -23.2766, -51.2779,
+              "Prefeitura de Cambé (mapas da coleta domiciliar 2025 e da coleta seletiva por cooperativa), vetorizados pelo Desvia e conferidos em 10/12/2026"),
 }
 
 
