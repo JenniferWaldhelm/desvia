@@ -1051,6 +1051,15 @@ def gerar():
                 descricao = ((f"Pequena reforma: {n_pub} {'ponto' if n_pub == 1 else 'pontos'} da prefeitura, com o limite permitido. "
                               if n_pub else "Pequena reforma: veja a regra da prefeitura. ")
                              + f"Obra maior: {n_emp} {'empresa' if n_emp == 1 else 'empresas'} de caçamba e transporte, com a situação da licença ambiental.")
+            # Título e descrição ajustados às buscas do Search Console (aprovado pela Jen em 10/12/2026)
+            if (cid_slug, cat) == ("londrina", "entulho"):
+                titulo = "Descarte de entulho em Londrina: PEVs da prefeitura e caçambas | Desvia"
+                descricao = (f"Pequena reforma: leve aos PEVs do Jd. Nova Conquista e do Residencial Vista Bela, dentro do limite. "
+                             f"Obra maior: {n_emp} {'empresa' if n_emp == 1 else 'empresas'} de caçamba e transporte, com a situação da licença ambiental.")
+            elif (cid_slug, cat) == ("londrina", "eletronicos"):
+                titulo = "Descarte de lixo eletrônico em Londrina: onde levar | Desvia"
+                descricao = (f"{len(pts)} lugares para levar celular, carregador, computador, TV e eletrodomésticos em Londrina, "
+                             f"como a ONG e-Letro e lojas que recebem. Com endereço e a situação da licença ambiental.")
             regra = REGRAS_LOCAIS.get((cid_slug, cat)) or REGRAS_LOCAIS.get((cid_slug, "*"), "")
             faq = faq_categoria(cat, frase, cidade, pts)
             outras = "".join(f'<li><a href="../{s}/">{esc(nomes[s][1])}</a></li>' for s in cats_ordem if s != cat)
