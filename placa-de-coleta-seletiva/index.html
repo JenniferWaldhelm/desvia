@@ -319,6 +319,34 @@
 
   ::selection{ background:var(--verde-menta); color:#0F1F3D; }
 
+
+  /* ---------- adesivos redondos ---------- */
+  #roundSheet{ display:flex; flex-direction:column; align-items:center; }
+  .rd-folha{ display:grid; grid-template-columns:repeat(var(--cols), auto); gap:6mm; justify-content:center; }
+  .rd{ width:340px; height:340px; border-radius:50%; border:1px dashed #9aa39d; padding:6px; box-sizing:border-box; background:#fff; }
+  .rd-copia{ display:none; }
+  .rd-in{ width:100%; height:100%; border-radius:50%; border:9px solid var(--pc); box-sizing:border-box; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; overflow:hidden; padding:13% 12% 9%; gap:4%; }
+  .rd-head{ background:var(--pc); color:#fff; font-family:'Barlow Condensed','Arial Narrow',sans-serif; font-weight:800; font-size:24px; line-height:1; padding:5px 14px; border-radius:8px; text-transform:uppercase; max-width:72%; }
+  .rd-grid{ display:grid; grid-template-columns:1fr 1fr; gap:6px 10px; width:84%; }
+  .rd-grid.rd-n1{ grid-template-columns:1fr; } .rd-grid.rd-n3 .rd-it:last-child{ grid-column:1/-1; }
+  .rd-it{ display:flex; flex-direction:column; align-items:center; gap:2px; font-weight:700; font-size:13px; line-height:1.1; color:#1b1b1b; }
+  .rd-img{ width:48px; height:48px; object-fit:contain; } .rd-emo{ font-size:38px; line-height:1; }
+  .rd-url{ font-size:11px; color:#5b6b61; font-weight:600; }
+  .rd-aqui{ background:var(--pc); color:#fff; } .rd-aqui .rd-url{ color:#d9efe2; }
+  .rd-sym{ font-size:64px; line-height:1; } .rd-big{ font-family:'Barlow Condensed','Arial Narrow',sans-serif; font-weight:800; font-size:44px; line-height:.95; }
+  .rd-sub{ font-size:15px; font-weight:600; }
+  .rd-aviso, .rd-vazio{ font-size:12px; color:#8a5a00; margin-top:10px; }
+  @media print{
+    #roundSheet{ display:block !important; }
+    .rd-folha{ gap:3mm; }
+    .rd{ width:var(--cm) !important; height:var(--cm) !important; break-inside:avoid; }
+    .rd-copia{ display:block !important; }
+    .rd-aviso{ display:none !important; }
+    .rd-in{ border-width:calc(var(--cm) * .035); }
+    .rd-head{ font-size:calc(var(--cm) * .072); } .rd-it{ font-size:calc(var(--cm) * .038); }
+    .rd-img{ width:calc(var(--cm) * .15); height:calc(var(--cm) * .15); } .rd-emo{ font-size:calc(var(--cm) * .12); }
+    .rd-url{ font-size:calc(var(--cm) * .032); } .rd-sym{ font-size:calc(var(--cm) * .19); } .rd-big{ font-size:calc(var(--cm) * .13); } .rd-sub{ font-size:calc(var(--cm) * .045); }
+  }
   @media print{
     *{ -webkit-print-color-adjust:exact !important; print-color-adjust:exact !important; color-adjust:exact !important; }
     @page{ margin:12mm; }
@@ -526,6 +554,8 @@ i.lp { font-style: normal; }
         <span>Para que é a placa?</span>
         <button type="button" data-f="20x30">Etiqueta da lixeira<small>Vai na própria lixeira, com poucos itens</small></button>
         <button type="button" data-f="portrait">Cartaz de parede<small>Fica na parede, acima das lixeiras</small></button>
+        <button type="button" data-f="r10">Adesivo redondo<small>Para a tampa da lixeira, até 4 itens</small></button>
+        <button type="button" data-f="aqui">"Aqui separamos"<small>Adesivo para porta, sala ou recepção</small></button>
       </div>
       <label class="field">
         <span>Formato</span>
@@ -533,6 +563,12 @@ i.lp { font-style: normal; }
           <optgroup label="Folha A4 (com margem)">
             <option value="portrait">A4 em pé (retrato)</option>
             <option value="landscape">A4 deitada (paisagem)</option>
+          </optgroup>
+          <optgroup label="Adesivo redondo (folha A4 para recortar)">
+            <option value="r10">Redondo 9 cm (6 por folha) — tampa pequena</option>
+            <option value="r13">Redondo 13 cm (2 por folha) — lixeira média</option>
+            <option value="r19">Redondo 19 cm (1 por folha) — contêiner</option>
+            <option value="aqui">"Aqui separamos" 9 cm (6 por folha)</option>
           </optgroup>
           <optgroup label="Tamanho exato da placa (cm)">
             <option value="15x20">15 × 20 cm — placa individual</option>
@@ -639,6 +675,7 @@ i.lp { font-style: normal; }
           </div>
         </div>
       </div>
+      <div id="roundSheet" hidden></div>
       <p class="stage-caption">pré-visualização — proporção real na impressão</p>
     </div>
   </section>
@@ -1019,6 +1056,7 @@ function render(){
 
   const plate = document.getElementById('plate');
   const fv = fFormato.value;
+  if(renderRound(fv, m, sel)) return;
   const cs = document.getElementById('customSize');
   cs.style.display = fv === 'custom' ? 'flex' : 'none';
   let pg = document.getElementById('pageStyle');
@@ -1067,6 +1105,35 @@ function render(){
     body.appendChild(item);
   });
   fitItems();
+}
+
+
+/* ---------- adesivos redondos (dez/2026) ---------- */
+const ROUND = { r10:{cm:9, n:6, cols:2}, r13:{cm:13, n:2, cols:1}, r19:{cm:19, n:1, cols:1}, aqui:{cm:9, n:6, cols:2} };
+function renderRound(fv, m, sel){
+  const rs = document.getElementById('roundSheet'), plate = document.getElementById('plate');
+  const mt = document.querySelector('.mount'); if(mt && rs.parentNode !== mt) mt.appendChild(rs);
+  const cap = document.querySelector('.stage-caption');
+  const cfg = ROUND[fv];
+  let pg = document.getElementById('pageStyle');
+  if(!pg){ pg = document.createElement('style'); pg.id = 'pageStyle'; document.head.appendChild(pg); }
+  if(!cfg){ rs.hidden = true; plate.style.display = ''; if(cap) cap.textContent = 'pré-visualização — proporção real na impressão'; return false; }
+  document.getElementById('customSize').style.display = 'none';
+  plate.style.display = 'none'; rs.hidden = false;
+  let um;
+  if(fv === 'aqui'){
+    um = `<div class="rd-in rd-aqui" style="--pc:#155E45"><div class="rd-sym">♻</div><div class="rd-big">AQUI<br>SEPARAMOS</div><div class="rd-sub">${esc(fLocal.value.trim()) || 'o lixo reciclável'}</div><div class="rd-url">desvia.eco.br</div></div>`;
+  } else {
+    const titulo = document.getElementById('pvTitle').textContent;
+    const itens = itemsOf(currentMode).filter(c=>sel.has(c.id)).slice(0,4);
+    const grade = itens.map(c=>`<div class="rd-it">${iconMarkup(c, (c.src || (c.img && IMG[c.img])) ? 'rd-img' : 'rd-emo')}<span>${nm(c)}</span></div>`).join('');
+    um = `<div class="rd-in" style="--pc:${m.color}"><div class="rd-head">${esc(titulo)}</div><div class="rd-grid rd-n${itens.length}">${grade || '<span class="rd-vazio">Escolha até 4 itens</span>'}</div><div class="rd-url">desvia.eco.br</div></div>`;
+  }
+  const extra = (fv !== 'aqui' && sel.size > 4) ? '<p class="rd-aviso">O adesivo redondo mostra só os 4 primeiros itens marcados.</p>' : '';
+  rs.innerHTML = `<div class="rd-folha" style="--cm:${cfg.cm}cm;--cols:${cfg.cols}">` + Array.from({length:cfg.n}, (_,i)=>`<div class="rd${i?' rd-copia':''}">${um}</div>`).join('') + `</div>` + extra;
+  if(cap) cap.textContent = `pré-visualização — na impressão saem ${cfg.n} adesivo${cfg.n>1?'s':''} de ${cfg.cm} cm por folha A4, com linha de corte`;
+  pg.textContent = '@page{ size:A4 portrait; margin:8mm; }';
+  return true;
 }
 
 /* ---------- janela "Adicionar outro item" ---------- */
