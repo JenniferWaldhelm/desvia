@@ -6,12 +6,12 @@
 <link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#155E45">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Coleta de lixo em Cambé: dia e horário na sua rua | Desvia</title>
-<meta name="description" content="Dia e horário da coleta comum e da seletiva na sua rua em Cambé, telefone do serviço e onde levar o que o caminhão não recolhe.">
+<meta name="description" content="Digite seu endereço e veja o dia e o turno da coleta comum e da seletiva em Cambé. Também: telefone e onde levar o que o caminhão não recolhe.">
 <link rel="canonical" href="https://desvia.eco.br/residuos/cambe/coleta-de-lixo/">
 <link rel="alternate" type="text/markdown" title="llms.txt" href="https://desvia.eco.br/llms.txt">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Coleta de lixo em Cambé: dia e horário na sua rua | Desvia">
-<meta property="og:description" content="Dia e horário da coleta comum e da seletiva na sua rua em Cambé, telefone do serviço e onde levar o que o caminhão não recolhe.">
+<meta property="og:description" content="Digite seu endereço e veja o dia e o turno da coleta comum e da seletiva em Cambé. Também: telefone e onde levar o que o caminhão não recolhe.">
 <meta property="og:url" content="https://desvia.eco.br/residuos/cambe/coleta-de-lixo/">
 <meta property="og:locale" content="pt_BR">
 
@@ -26,12 +26,21 @@
 <main class="artigo">
 <nav class="trilha" aria-label="Você está em"><a href="../../">Cidades</a> › <a href="../">Cambé</a> › Coleta de lixo</nav>
 <h1>Que dia passa o lixo na sua rua em Cambé?</h1>
-<p class="byline">Atualizado em 10/12/2026 · Leitura de 6 min</p>
+<p class="byline">Atualizado em 10/12/2026 · Leitura de 7 min</p>
 <p class="resposta">Os dias e horários da coleta comum e da coleta seletiva em Cambé são definidos pelo responsável pelo serviço: <b>Prefeitura de Cambé</b>. Consulte o seu bairro no mapa oficial da coleta:</p>
 <p><a class="pq-btn" href="https://mambiente.cambe.pr.gov.br/index.php/residuos-solidos-urbanos/reciclavel-coleta-seletiva/" target="_blank" rel="noopener">Ver dias e horários da coleta em Cambé ↗</a></p>
 
 <p class="regra">Os setores e dias de coleta podem mudar quando há novo contrato do serviço (licitação). Confira sempre a fonte oficial antes de colocar o lixo para fora.</p>
 
+<section class="dia-coleta" id="dia-coleta" data-setores="../setores.geojson" data-lat="-23.2766" data-lng="-51.2779">
+<h2>Em que dia passa a coleta na sua rua?</h2>
+<p>Use a localização do celular ou toque na sua casa no mapa. Mostramos os dias da coleta comum e da coleta seletiva do seu setor.</p>
+<p class="dc-botoes"><button type="button" id="dc-gps" class="principal">Usar minha localização</button><button type="button" id="dc-mapa-btn">Marcar no mapa</button></p>
+<div id="dc-mapa" class="dc-mapa" hidden></div>
+<div id="dc-res" class="dc-res" aria-live="polite" hidden></div>
+<p class="fonte">Fonte: Prefeitura de Cambé (mapas da coleta domiciliar 2025 e da coleta seletiva por cooperativa), vetorizados pelo Desvia e conferidos em 10/12/2026. Sua localização não é guardada.</p>
+<script src="../../dia-coleta.js" defer></script>
+</section>
 <h2>Como descobrir o dia da coleta na sua rua</h2>
 <ol class="lista-texto">
 <li>Abra o mapa oficial da coleta no botão acima.</li>
