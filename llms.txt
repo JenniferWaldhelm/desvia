@@ -2,7 +2,7 @@
 
 > Onde descartar cada resíduo no Paraná: pontos de entrega, cooperativas e empresas de coleta, transporte e destinação, com a situação da licença ambiental de cada uma. Reúne dados públicos do IAT, do Cadastro Técnico Federal do IBAMA e das prefeituras municipais.
 
-Dados atualizados em 09/12/2026. A situação da licença reflete as bases públicas na data da consulta; "licença não localizada" significa que nada foi encontrado nas bases consultadas, não que a empresa seja irregular.
+Dados atualizados em 10/12/2026. A situação da licença reflete as bases públicas na data da consulta; "licença não localizada" significa que nada foi encontrado nas bases consultadas, não que a empresa seja irregular.
 
 ## Busca
 - [Busca por resíduo e cidade](https://desvia.eco.br/): mapa e lista com filtros. Aceita ?q=<resíduo>&cidade=<cidade>&r=<tipo>.
@@ -97,7 +97,7 @@ Dados atualizados em 09/12/2026. A situação da licença reflete as bases públ
   - [Onde descartar esgoto de fossa e efluentes em Rolândia](https://desvia.eco.br/residuos/rolandia/limpa-fossa/)
   - [Onde descartar resíduos perigosos (Classe I) em Rolândia](https://desvia.eco.br/residuos/rolandia/residuos-perigosos/)
   - [Onde descartar resíduos industriais não perigosos (Classe II) em Rolândia](https://desvia.eco.br/residuos/rolandia/residuos-classe-ii/)
-- [Cambé](https://desvia.eco.br/residuos/cambe/): 58 pontos e empresas, 17 tipos de resíduo, obrigações das empresas
+- [Cambé](https://desvia.eco.br/residuos/cambe/): 59 pontos e empresas, 17 tipos de resíduo, obrigações das empresas
   - [Onde descartar pneus em Cambé](https://desvia.eco.br/residuos/cambe/pneus/)
   - [Onde descartar eletrônicos em Cambé](https://desvia.eco.br/residuos/cambe/eletronicos/)
   - [Onde descartar lâmpadas em Cambé](https://desvia.eco.br/residuos/cambe/lampadas/)
