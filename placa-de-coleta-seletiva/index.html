@@ -445,6 +445,10 @@
   .nao-chips button{ border:1px solid #d9d6ca; background:#fbfaf6; border-radius:999px; padding:4px 10px; font:inherit; font-size:12.5px; cursor:pointer; color:#2b2b2b; }
   .nao-chips button.on{ background:#9b1c1c; border-color:#9b1c1c; color:#fff; }
   .nao-chips button:disabled{ opacity:.45; cursor:not-allowed; }
+  .org-toggle{ display:flex; gap:8px; align-items:flex-start; margin:0 0 12px; font-size:13px; line-height:1.35; color:#2b2b2b; cursor:pointer; }
+  .org-toggle[hidden]{ display:none; }
+  .org-toggle input{ margin-top:3px; }
+  .grp-label{ grid-column:1 / -1; font-size:12px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; color:#8B5E34; padding:6px 2px 0; }
 </style>
 </head>
 <body>
@@ -553,6 +557,10 @@ i.lp { font-style: normal; }
       <button type="button" class="add-item" id="btnAddItem">+ Adicionar outro item</button>
       <p class="warn-many" id="warnMany">Muitos itens selecionados: a placa pode ficar apertada. Considere dividir em duas placas.</p>
       <p class="helptext" id="itemsHelptext"></p>
+      <label class="org-toggle" id="orgToggleWrap" hidden>
+        <input type="checkbox" id="orgToggle">
+        <span>Município sem coleta de orgânicos: restos de comida vão junto com o rejeito</span>
+      </label>
     </div>
 
     <div class="group">
@@ -811,7 +819,15 @@ try{
   if(raw){ const o = JSON.parse(raw); Object.keys(customByMode).forEach(k=>{ if(Array.isArray(o[k])) customByMode[k]=o[k]; }); }
 }catch(e){}
 function saveCustom(){ try{ localStorage.setItem(CUSTOM_KEY, JSON.stringify(customByMode)); return true; }catch(e){ return false; } }
-function itemsOf(key){ return modes[key].items.concat(customByMode[key]); }
+/* Municípios que só coletam reciclável e rejeito: os orgânicos entram na placa de não recicláveis */
+let orgOn = false;
+const ORG_EXTRA = aduboItems.filter(x=>['banana','orange','coffee','restos','cascaovo','ossos'].includes(x.id))
+  .map(x=>Object.assign({}, x, {id:'o_'+x.id, org:true}));
+function itemsOf(key){
+  let base = modes[key].items;
+  if(key === 'enterrado' && orgOn) base = base.concat(ORG_EXTRA);
+  return base.concat(customByMode[key]);
+}
 function esc(t){ return String(t==null?'':t).replace(/[&<>"']/g, ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch])); }
 function nm(c){ return c.custom ? esc(c.name) : c.name; }
 function ds(c){ return c.custom ? esc(c.desc) : c.desc; }
@@ -863,7 +879,15 @@ function buildCatGrid(){
   grid.innerHTML = '';
   grid.style.setProperty('--cardaccent', m.color);
   const sel = selectedByMode[currentMode];
+  const tw = document.getElementById('orgToggleWrap'); tw.hidden = currentMode !== 'enterrado';
+  document.getElementById('orgToggle').checked = orgOn;
+  let orgLabeled = false;
   itemsOf(currentMode).forEach(c=>{
+    if(c.org && !orgLabeled){
+      orgLabeled = true;
+      const gl = document.createElement('div'); gl.className = 'grp-label'; gl.textContent = 'Orgânicos (sem coleta separada neste município)';
+      grid.appendChild(gl);
+    }
     const card = document.createElement('div');
     card.className = 'cat-card' + (sel.has(c.id) ? ' on' : '');
     card.dataset.id = c.id;
@@ -899,6 +923,13 @@ function buildCatGrid(){
   if(typeof buildNaoChips === 'function'){ document.getElementById('fNao').value = ''; buildNaoChips(); }
 }
 buildCatGrid();
+document.getElementById('orgToggle').addEventListener('change', ev=>{
+  orgOn = ev.target.checked;
+  const sel = selectedByMode.enterrado;
+  if(orgOn){ ['o_restos','o_banana','o_cascaovo'].forEach(i=>sel.add(i)); }
+  else { ORG_EXTRA.forEach(x=>sel.delete(x.id)); }
+  buildCatGrid(); buildNaoChips(); render();
+});
 
 /* ---------- "Não coloque aqui": escolher entre os resíduos das outras placas ---------- */
 function naoList(){ return document.getElementById('fNao').value.split(',').map(x=>x.trim()).filter(Boolean); }
@@ -966,8 +997,9 @@ function render(){
       ? 'Separe cada resíduo na lixeira da cor certa'
       : '';
   } else {
-    document.getElementById('pvTitle').textContent = m.title;
-    document.getElementById('pvSubtitle').textContent = fPonto.value.trim() || m.plateSub || m.sub;
+    const lixoComum = currentMode === 'enterrado' && orgOn;
+    document.getElementById('pvTitle').textContent = lixoComum ? 'LIXO COMUM' : m.title;
+    document.getElementById('pvSubtitle').textContent = fPonto.value.trim() || (lixoComum ? 'Restos de comida e rejeitos vão para o aterro sanitário' : (m.plateSub || m.sub));
   }
 
   document.getElementById('pvNorm').innerHTML = currentMode === 'segregacao'
