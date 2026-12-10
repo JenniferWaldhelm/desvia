@@ -623,3 +623,9 @@ i.lp { font-style: normal; }
 .oferta .oferta-pgrs { font-size: .92rem; color: #3d4f44; }
 .oferta-btn { display: inline-block; background: var(--verde); color: #fff !important; font-weight: 700; padding: 12px 18px; border-radius: 8px; text-decoration: none; margin-top: 6px; }
 .oferta-btn:hover { background: #0f4a36; }
+
+.passos-separar .base { font-size: .9rem; color: #4a5a52; background: #f3f7f4; border-left: 3px solid var(--verde); padding: 8px 12px; margin: 8px 0 0; }
+.referencias { font-size: .85rem; color: #4a5a52; padding-left: 1.4em; }
+.referencias li { margin: 0 0 6px; }
+.referencias li:target { background: #fff6d6; }
+.tabela-quebra td:first-child { white-space: normal; }

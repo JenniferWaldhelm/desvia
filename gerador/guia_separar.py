@@ -80,7 +80,7 @@ LUGARES = [
 
 ERROS = [
     "Fazer só campanha de cartaz, sem mudar a lixeira de lugar.",
-    "Usar mensagem de medo sem dizer o que fazer. Quem sente que não pode resolver prefere ignorar.",
+    "Usar mensagem de medo sem dizer o que fazer. Quem sente que não pode resolver prefere ignorar.<sup><a href=\"#ref-1\">[1]</a></sup>",
     "Espalhar muitas lixeiras coloridas onde a coleta da cidade só separa reciclável e rejeito. Siga o que a sua cidade recolhe.",
     "Mudar a regra toda hora. Hábito precisa de rotina.",
     "Deixar a lixeira de recicláveis sem a lixeira de rejeito ao lado.",
@@ -96,23 +96,52 @@ FAQ = [
      "Converse com o síndico, descubra o dia da coleta seletiva, coloque os contêineres juntos com placa, peça compromisso aos moradores e divulgue o resultado do primeiro mês."),
     ("Isso funciona mesmo?",
      "As técnicas deste guia vêm do marketing social comunitário (Doug McKenzie-Mohr) e dos estudos de comportamento da OCDE. "
-     "Testadas em programas de reciclagem, elas costumam dar mais resultado que campanhas só de informação."),
+     "Testadas em programas de reciclagem, elas costumam dar mais resultado que campanhas só de informação. "
+     "Cada passo traz o que a pesquisa encontrou, e as referências completas estão no fim da página."),
+]
+
+
+def r(*n):
+    return "".join(f'<sup><a href="#ref-{i}">[{i}]</a></sup>' for i in n)
+
+# O que a pesquisa diz, por passo (aparece no fim de cada passo)
+BASE = {
+    "um": f"Escolher um comportamento concreto, que não se divide em partes e que dá para observar, é o primeiro passo do marketing social comunitário.{r(1)}",
+    "barreiras": f"Campanhas desenhadas a partir das barreiras reais do público dão mais resultado do que as baseadas em suposições.{r(1,2)} A inércia (\"sempre joguei tudo junto\") é um dos vieses que mais atrapalham.{r(3)}",
+    "facil": f"Quando a ação exige esforço, informação não basta: é preciso tirar o obstáculo do caminho.{r(1)} Mudar o ambiente físico é uma das alavancas de comportamento apontadas pela OCDE.{r(3)}",
+    "placa": f"Lembretes funcionam quando estão perto do lugar e da hora da ação, são autoexplicativos e pedem um comportamento positivo.{r(1)}",
+    "compromisso": f"Num estudo, grupos que assumiram compromisso separaram 47% mais papel. Em outro, 42% das famílias visitadas por escoteiros que pediram um compromisso assinado participaram da reciclagem, contra 11% no grupo de comparação. Compromisso escrito dura mais que o verbal, e o público mais que o privado.{r(1)} Na Nova Escócia (Canadá), moradores colaram na lixeira um adesivo dizendo \"nós também compostamos\", e o hábito, que ninguém via, ficou visível para os vizinhos.{r(1)}",
+    "exemplo": f"Num hotel, o pedido para reusar a toalha teve 37% de adesão com apelo ambiental, 44% citando o que os outros hóspedes faziam e 49% citando os hóspedes daquele quarto.{r(4)} Num parque, a placa que dizia que muita gente levava pedaços de madeira petrificada fez os furtos aumentarem.{r(5)} Juntar a norma com um sinal de aprovação evita esse efeito contrário.{r(6)}",
+    "resultado": f"Retorno sobre o resultado (feedback) e metas do grupo estão entre as alavancas de comportamento da OCDE.{r(3)} Cidades com metas claras de reciclagem costumam reciclar mais.{r(1)}",
+    "conversa": f"Vizinhos que já separavam e foram conversar com os outros dobraram a reciclagem em relação ao panfleto sozinho.{r(1)} Novos hábitos se espalham por conversas entre pessoas de confiança.{r(1,7)}",
+    "teste": f"Testar com um grupo pequeno antes de ampliar é a quarta etapa do método, e a avaliação compara antes e depois.{r(1,2)}",
+}
+
+REFS = [
+    "MCKENZIE-MOHR, Doug. <i>Fostering Sustainable Behavior: An Introduction to Community-Based Social Marketing</i>. 3. ed. Gabriola Island: New Society Publishers, 2011. Capítulos sobre compromisso (p. 80-89), normas sociais (p. 100-109), difusão social (p. 110-119), lembretes (p. 126-133) e comunicação (p. 134-155).",
+    "MCKENZIE-MOHR, Doug; LEE, Nancy R.; SCHULTZ, P. Wesley; KOTLER, Philip. <i>Social Marketing to Protect the Environment: What Works</i>. Thousand Oaks: SAGE, 2012.",
+    "OCDE. <i>Tackling Environmental Problems with the Help of Behavioural Insights</i>. Paris: OECD Publishing, 2017. Tradução: <i>Enfrentando problemas ambientais com insights comportamentais</i>.",
+    "GOLDSTEIN, Noah J.; CIALDINI, Robert B.; GRISKEVICIUS, Vladas. A room with a viewpoint: using social norms to motivate environmental conservation in hotels. <i>Journal of Consumer Research</i>, v. 35, n. 3, p. 472-482, 2008.",
+    "CIALDINI, Robert B. Crafting normative messages to protect the environment. <i>Current Directions in Psychological Science</i>, v. 12, n. 4, p. 105-109, 2003.",
+    "SCHULTZ, P. Wesley et al. The constructive, destructive, and reconstructive power of social norms. <i>Psychological Science</i>, v. 18, n. 5, p. 429-434, 2007.",
+    "ROGERS, Everett M. <i>Diffusion of Innovations</i>. 5. ed. New York: Free Press, 2003.",
 ]
 
 
 def corpo():
     import paginas
     OFERTA = paginas.oferta_implantacao("guia-separar")
-    passos = "".join(f'<li id="{i}"><h3>{esc(t)}</h3>{h}</li>' for i, t, h in PASSOS)
+    passos = "".join(f'<li id="{i}"><h3>{esc(t)}</h3>{h}<p class="base"><b>O que diz a pesquisa:</b> {BASE[i]}</p></li>' for i, t, h in PASSOS)
+    refs = "".join(f'<li id="ref-{n}">{x}</li>' for n, x in enumerate(REFS, 1))
     lugares = "".join(
         f"<h3>{esc(l)}</h3><ul>" + "".join(f"<li>{x}</li>" for x in itens) + "</ul>" for l, itens in LUGARES)
-    erros = "".join(f"<li>{esc(x)}</li>" for x in ERROS)
+    erros = "".join(f"<li>{x}</li>" for x in ERROS)
     faq = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(r)}</p></details>" for q, r in FAQ)
     return f"""<nav class="trilha" aria-label="Você está em"><a href="../../">Início</a> › <a href="../">Guias</a> › Como separar o lixo</nav>
 <article class="guia">
 <h1>{esc(H1)}</h1>
 <p class="resposta">{esc(INTRO)}</p>
-<nav class="sumario" aria-label="Neste guia"><a href="#passos">Passo a passo</a><a href="#lugares">Por lugar</a><a href="#erros">Erros comuns</a><a href="#duvidas">Dúvidas</a></nav>
+<nav class="sumario" aria-label="Neste guia"><a href="#passos">Passo a passo</a><a href="#lugares">Por lugar</a><a href="#erros">Erros comuns</a><a href="#duvidas">Dúvidas</a><a href="#referencias">Referências</a></nav>
 <h2 id="passos">Passo a passo</h2>
 <ol class="passos-3r passos-separar">{passos}</ol>
 <h2 id="lugares">Em cada lugar</h2>
@@ -122,7 +151,8 @@ def corpo():
 {OFERTA}
 <h2 id="duvidas">Perguntas frequentes</h2>
 <section class="faq">{faq}</section>
-<p class="fonte">Base: Doug McKenzie-Mohr, <i>Fostering Sustainable Behavior</i> (3ª ed.); OCDE (2017), <i>Enfrentando problemas ambientais com insights comportamentais</i>.</p>
+<h2 id="referencias">Referências</h2>
+<ol class="referencias">{refs}</ol>
 </article>"""
 
 
