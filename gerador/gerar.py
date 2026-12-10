@@ -739,6 +739,12 @@ JS_MENU = ('<script>(function(){var s=document.querySelector("[data-cid-sel]");i
            'document.addEventListener("click",function(e){document.querySelectorAll(".menu details[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})})})();</script>')
 
 
+OFERTA_CSS = (".oferta{background:#F3F8F4;border:1.5px solid #2E8B57;border-radius:12px;padding:20px 22px;margin:28px 0;font-family:inherit}"
+              ".oferta h2{margin:6px 0 8px}.oferta ol{padding-left:1.3em;margin:10px 0}.oferta li{margin:6px 0;line-height:1.5}"
+              ".oferta .oferta-pgrs{font-size:.92rem;color:#3d4f44}.oferta .pq-tag{font-size:.8rem;color:#2E6B4A;font-weight:700}"
+              ".oferta-btn{display:inline-block;background:#155E45;color:#fff !important;font-weight:700;padding:12px 18px;border-radius:8px;text-decoration:none;margin-top:6px}"
+              ".oferta-btn:hover{background:#0f4a36}.oferta-wrap{max-width:900px;margin:0 auto;padding:0 16px}")
+
 def atualizar_menu_placa():
     """A página de placas é feita à mão: troca só o cabeçalho pelo menu do site, com o CSS do menu junto."""
     arq = RAIZ / "placa-de-coleta-seletiva" / "index.html"
@@ -763,6 +769,11 @@ def atualizar_menu_placa():
     estilo = "\n".join(regras).replace("var(--verde-claro)", "#2E8B57").replace("var(--verde)", "#155E45")
     bloco_html = f'<!--menu-desvia--><style>{estilo}</style>{cabecalho("../", "")}{JS_MENU}<!--/menu-desvia-->'
     h = arq.read_text(encoding="utf-8")
+    oferta = f'<!--oferta-desvia--><style>{OFERTA_CSS}</style><div class="oferta-wrap">{site_desvia.oferta_implantacao("placa")}</div><!--/oferta-desvia-->'
+    if "<!--oferta-desvia-->" in h:
+        h = re.sub(r"<!--oferta-desvia-->.*?<!--/oferta-desvia-->", lambda m: oferta, h, count=1, flags=re.S)
+    else:
+        h = h.replace('<footer class="seo-footer">', oferta + '\n<footer class="seo-footer">', 1)
     if "<!--menu-desvia-->" in h:
         h = re.sub(r"<!--menu-desvia-->.*?<!--/menu-desvia-->", lambda m: bloco_html, h, count=1, flags=re.S)
     else:

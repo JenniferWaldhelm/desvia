@@ -1,3 +1,4 @@
+import urllib.parse
 """Página inicial (busca única, estilo agregador) e guias por tipo de resíduo."""
 import json
 from sinonimos import SINONIMOS
@@ -385,6 +386,23 @@ var DESVIA_CIDADES = {json.dumps(cidades, ensure_ascii=False)};
 MAILCHIMP_EMPRESAS = ""
 
 
+
+def oferta_implantacao(origem):
+    """Serviço de escopo fechado da Mawé: implantação de coleta seletiva (decisão da Jen, 10/12/2026)."""
+    msg = urllib.parse.quote("Olá! Vi no Desvia a implantação de coleta seletiva e quero um orçamento. Local (condomínio, escola ou empresa) e cidade: ")
+    itens = ["<b>Visita e diagnóstico:</b> o que vocês geram e onde o lixo nasce.",
+             "<b>Layout das lixeiras:</b> quantas, de que tipo e em que lugar.",
+             "<b>Placas com o seu logo e as suas cores</b>, prontas para a gráfica.",
+             "<b>Contato com a cooperativa</b> ou a coleta seletiva da cidade.",
+             "<b>Treinamento curto</b> com a equipe, os alunos ou os moradores.",
+             "<b>Retorno em 30 dias:</b> olhamos os coletores e ajustamos o que não funcionou."]
+    return (f'<section class="oferta" id="implantacao"><span class="pq-tag">Serviço da Mawé, que mantém o Desvia</span>'
+            f'<h2>Implantação de coleta seletiva</h2>'
+            f'<p>Para condomínios, escolas e empresas de Londrina e região. A gente monta a separação com vocês, do diagnóstico à rotina funcionando.</p>'
+            f'<ol>{"".join(f"<li>{i}</li>" for i in itens)}</ol>'
+            f'<p class="oferta-pgrs">Na empresa, a implantação pode fazer parte do PGRS, com MTR e Certificado de Destinação Final em dia.</p>'
+            f'<a class="oferta-btn" href="https://wa.me/{WHATSAPP}?text={msg}" target="_blank" rel="noopener" data-goatcounter-click="mawe-implantacao-{origem}">Pedir orçamento pelo WhatsApp</a></section>')
+
 def form_email(origem):
     """Captura de e-mail para empresas: boletim mensal. Sempre nas páginas para empresas (pedido da Jen, 07/12/2026)."""
     if not MAILCHIMP_EMPRESAS:
@@ -614,6 +632,7 @@ def empresas():
 <li><a href="../guias/residuos-classe-ii/"><b>Resíduos não perigosos (Classe II)</b><span>Quando a prefeitura não leva e como contratar.</span></a></li>
 </ul></section>
 {form_email("empresas")}
+{oferta_implantacao("empresas")}
 
 <section class="servicos" id="servicos">
 <div class="serv-box">

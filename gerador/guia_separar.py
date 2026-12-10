@@ -101,6 +101,8 @@ FAQ = [
 
 
 def corpo():
+    import paginas
+    OFERTA = paginas.oferta_implantacao("guia-separar")
     passos = "".join(f'<li id="{i}"><h3>{esc(t)}</h3>{h}</li>' for i, t, h in PASSOS)
     lugares = "".join(
         f"<h3>{esc(l)}</h3><ul>" + "".join(f"<li>{x}</li>" for x in itens) + "</ul>" for l, itens in LUGARES)
@@ -117,7 +119,7 @@ def corpo():
 {lugares}
 <h2 id="erros">Erros comuns</h2>
 <ul>{erros}</ul>
-<div class="cta-inline"><p><b>Quer treinar a equipe da sua empresa ou escola?</b> A Mawé, que mantém o Desvia, faz treinamentos práticos de separação de resíduos.</p><a href="https://wa.me/5543920024725?text=Ol%C3%A1!%20Vi%20o%20guia%20de%20separa%C3%A7%C3%A3o%20do%20Desvia%20e%20quero%20saber%20sobre%20treinamento." target="_blank" rel="noopener" data-goatcounter-click="mawe-guia-separar">Falar no WhatsApp</a></div>
+{OFERTA}
 <h2 id="duvidas">Perguntas frequentes</h2>
 <section class="faq">{faq}</section>
 <p class="fonte">Base: Doug McKenzie-Mohr, <i>Fostering Sustainable Behavior</i> (3ª ed.); OCDE (2017), <i>Enfrentando problemas ambientais com insights comportamentais</i>.</p>
