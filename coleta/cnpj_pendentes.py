@@ -192,17 +192,22 @@ def main():
 
     # ── 3. Licença no IAT pelos CNPJs achados com confiança alta ─────────
     altas = {re.sub(r"\D", "", l["CNPJ"]): l for l in linhas if l["Confiança"] == "alta"}
-    try:
-        _, grupos = buscar_iat_por_cnpj(list(altas))
-        for cnpj, g in (grupos or {}).items():
-            c = re.sub(r"\D", "", str(cnpj)).zfill(14)
-            lic = (g or {}).get("lic") or {}
-            if c in altas and lic:
-                altas[c].update({"IAT tipo": lic.get("sigla_modalidade") or "", "IAT nº": str(lic.get("num_documento") or ""),
-                                 "IAT validade": data_iat(lic.get("dt_validade")),
-                                 "IAT atividade": "; ".join(sorted(a for a in g.get("atividades", []) if a))[:150]})
-    except Exception as e:  # noqa: BLE001
-        IAT_DIAG.append(f"IAT por CNPJ: erro {e}")
+    # O IAT não devolve o campo cpf_cnpj na resposta: consultar um CNPJ por vez para saber de quem é cada licença.
+    erros = 0
+    for c, linha in altas.items():
+        try:
+            _, grupos = buscar_iat_por_cnpj([c])
+        except Exception:  # noqa: BLE001
+            erros += 1
+            continue
+        g = next(iter((grupos or {}).values()), None) or {}
+        lic = g.get("lic") or {}
+        if lic:
+            linha.update({"IAT tipo": lic.get("sigla_modalidade") or "", "IAT nº": str(lic.get("num_documento") or ""),
+                          "IAT validade": data_iat(lic.get("dt_validade")),
+                          "IAT atividade": "; ".join(sorted(a for a in g.get("atividades", []) if a))[:150]})
+    if erros:
+        IAT_DIAG.append(f"IAT por CNPJ: {erros} consultas com erro")
 
     campos = list(linhas[0].keys()) if linhas else ["ID"]
     ordem = sorted(linhas, key=lambda l: (l["Confiança"] != "alta", l["Tipo"] not in PRIORIDADE, l["Município"], l["ID"]))
