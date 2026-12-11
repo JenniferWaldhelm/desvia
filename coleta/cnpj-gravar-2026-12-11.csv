@@ -1,0 +1,238 @@
+linha,ID,CNPJ,Orgao,Tipo,Numero,Validade,Fonte,Data
+152,IBI-005,10.828.619/0009-08,IAT,DLAM,273016,48393,"Planilha Pontos de Coleta Unificados (pasta Ibiporã); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+153,IBI-006,76.430.438/0048-35,IAT,DLAM,306750,48855,"Planilha Pontos de Coleta Unificados (pasta Ibiporã); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+156,LDA-135,09.309.594/0001-91,,,,,"Reciclanip (pontos de coleta); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+157,LDA-136,08.570.849/0001-02,,,,,"Planilha Pontos de Coleta Unificados (pasta Ibiporã); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+159,LDA-138,00.538.703/0001-78,,,,,"Planilha Pontos de Coleta Unificados (pasta Ibiporã); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+163,LDA-143,33.041.260/1109-38,IAT,DLAM,305899,48843,"Planilha Pontos de Coleta Unificados (pasta Ibiporã); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+164,LDA-145,03.840.986/0028-16,,,,,"Planilha Pontos de Coleta Unificados (pasta Ibiporã); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+166,LDA-147,24.468.570/0001-79,,,,,"Planilha Pontos de Coleta Unificados (pasta Ibiporã); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+167,LDA-148,08.851.789/0001-04,,,,,"Planilha Pontos de Coleta Unificados (pasta Ibiporã); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+228,LDA-183,61.585.865/1046-07,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+229,LDA-184,61.585.865/0859-80,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+230,LDA-185,61.585.865/1297-82,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+232,LDA-187,61.585.865/0861-02,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+233,LDA-188,61.585.865/0895-43,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+234,LDA-189,61.585.865/0858-07,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+235,LDA-190,61.585.865/0860-13,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+236,LDA-191,61.585.865/1078-94,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+237,LDA-192,61.585.865/1724-40,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+240,LDA-195,61.585.865/2980-37,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+241,LDA-196,61.585.865/2338-49,IAT,DLAM,298257,48750,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+242,LDA-197,61.585.865/2628-65,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+246,LDA-201,61.412.110/1121-15,IAT,DLAM,266764,48304,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+250,LDA-205,00.199.004/0001-40,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+251,LDA-206,05.554.569/0001-12,IAT,DLAM,223011,47913,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+252,LDA-207,05.554.569/0003-84,IAT,DLAM,287907,48590,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+253,LDA-208,05.554.569/0005-46,IAT,DLAM,246547,48038,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+259,LDA-214,79.430.682/0072-16,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+260,LDA-215,79.430.682/0073-05,IAT,DLAM,290213,48626,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+261,LDA-216,79.430.682/0109-42,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+262,LDA-217,79.430.682/0071-35,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+263,LDA-218,79.430.682/0159-01,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+264,LDA-219,79.430.682/0162-07,IAT,DLAM,116932,44841,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+265,LDA-220,79.430.682/0156-69,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+266,LDA-221,79.430.682/0091-89,IAT,DLAM,337610,49284,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+267,LDA-222,79.430.682/0093-40,IAT,DLAM,118984,44900,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+268,LDA-223,79.430.682/0282-13,IAT,DLAM,126798,45075,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+269,LDA-224,79.430.682/0338-02,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+270,LDA-225,79.430.682/0375-57,IAT,DLAM,338105,49290,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+271,LDA-226,79.430.682/0351-80,IAT,DLAM,196979,47715,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+273,LDA-228,79.430.682/0074-88,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+274,LDA-229,79.430.682/0092-60,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+275,LDA-230,79.430.682/0425-50,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+276,LDA-231,79.430.682/0283-02,IAT,DLAM,126795,45075,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+277,LDA-232,79.430.682/0411-55,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+280,LDA-235,92.665.611/0411-08,IAT,DLAM,277339,48437,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+281,LDA-236,92.665.611/0395-45,IAT,DLAM,277336,48437,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+282,LDA-237,92.665.611/0382-20,IAT,DLAM,277231,48436,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+283,LDA-238,92.665.611/0383-01,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+284,LDA-239,92.665.611/0558-26,IAT,DLAM,277344,48437,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+285,LDA-240,92.665.611/0403-90,IAT,DLAM,277337,48437,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+286,LDA-241,92.665.611/0548-54,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+287,LDA-242,92.665.611/0580-94,IAT,DLAM,277366,48437,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+290,LDA-245,92.665.611/0581-75,IAT,DLAM,277368,48437,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+291,LDA-246,92.665.611/0586-80,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+292,LDA-247,92.665.611/0554-00,IAT,DLAM,277365,48437,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+293,LDA-248,92.665.611/0589-22,IAT,DLAM,277801,48442,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+294,LDA-249,84.683.481/0289-34,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+295,LDA-250,84.683.481/0180-33,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+296,LDA-251,84.683.481/0338-57,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+297,LDA-252,84.683.481/0336-95,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+298,LDA-253,84.683.481/0335-04,IAT,DLAM,127979,45097,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+302,LDA-258,84.683.481/0470-50,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+305,LDA-261,84.683.481/0659-70,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+306,LDA-262,84.683.481/0750-02,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+309,LDA-266,88.212.113/0884-30,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+310,LDA-267,88.212.113/1181-00,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+312,LDA-270,88.212.113/1062-77,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+313,LDA-271,88.212.113/1108-94,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+315,LDA-273,88.212.113/1034-13,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+317,LDA-275,88.212.113/1060-05,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+318,LDA-276,88.212.113/1157-72,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+320,LDA-278,88.212.113/1311-15,IAT,DLAM,311844,48927,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+324,LDA-282,88.212.113/1316-20,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+337,LDA-296,38.821.167/0001-96,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+349,LDA-308,78.935.400/0018-24,IAT,DLAM,294882,48702,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+350,LDA-309,78.935.400/0004-29,IAT,DLAM,331783,49212,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+351,LDA-310,78.935.400/0025-53,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+354,LDA-313,78.935.400/0031-00,IAT,DLAM,297081,48732,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+355,LDA-314,78.935.400/0010-77,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+356,LDA-315,78.935.400/0020-49,IAT,DLAM,144567,45465,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+358,LDA-317,78.935.400/0009-33,IAT,DLAM,292862,48667,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+359,LDA-318,78.935.400/0006-90,,,,,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+361,LDA-320,78.935.400/0012-39,IAT,DLAM,102137,44409,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+362,LDA-321,78.935.400/0003-48,IAT,DLAM,292255,48659,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+363,LDA-322,78.935.400/0016-62,IAT,DLAM,294846,48702,"Londrina Recicla (CMTU), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+375,MGA-012,75.260.273/0001-74,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+379,MGA-016,21.504.230/0001-68,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+380,MGA-017,80.898.828/0001-48,IAT,DLAM,138288,45332,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+381,MGA-018,20.632.140/0001-90,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+382,MGA-019,76.718.600/0001-51,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+383,MGA-020,46.077.256/0001-06,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+387,MGA-024,76.282.656/0001-06,IAT,DLAM,386218,49936,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+388,MGA-025,76.282.656/0018-54,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+423,MGA-060,01.125.487/0001-00,IAT,RLO,367289,47885,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+424,MGA-061,46.077.256/0001-06,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+430,MGA-068,76.282.656/0018-54,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+432,MGA-071,14.087.041/0001-71,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+436,MGA-075,76.430.438/0081-56,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+437,MGA-076,76.430.438/0065-36,IAT,DLAM,310625,48912,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+464,MGA-103,84.683.481/0349-00,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+468,MGA-108,11.217.620/0001-01,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+469,MGA-110,61.585.865/1525-04,IAT,DLAM,342182,49360,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+470,MGA-111,61.585.865/1524-15,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+471,MGA-112,61.585.865/1748-18,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+473,MGA-114,61.585.865/1908-56,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+474,MGA-115,61.585.865/1929-80,IAT,DLAM,334784,49247,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+477,MGA-118,18.980.977/0001-88,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+480,MGA-122,79.430.682/0194-94,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+481,MGA-123,79.430.682/0301-10,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+482,MGA-124,79.430.682/0299-61,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+483,MGA-125,79.430.682/0237-69,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+484,MGA-126,79.430.682/0332-17,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+485,MGA-127,61.412.110/1116-58,IAT,DLAM,341826,49354,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+487,MGA-129,79.430.682/0326-79,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+489,MGA-131,79.430.682/0247-30,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+490,MGA-132,79.430.682/0368-28,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+491,MGA-133,79.430.682/0287-28,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+492,MGA-134,61.412.110/1325-74,IAT,DLAM,345083,49402,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+495,MGA-138,09.067.530/0001-21,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+498,MGA-141,79.430.682/0269-46,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+499,MGA-142,79.430.682/0157-40,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+501,MGA-144,38.134.339/0001-53,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+502,MGA-145,18.381.929/0001-73,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+508,MGA-151,32.410.873/0001-69,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+509,MGA-152,11.164.398/0001-18,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+510,MGA-153,01.273.352/0001-83,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+515,MGA-158,07.262.122/0001-03,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+520,MGA-163,00.477.061/0028-64,IAT,DLAM,133101,45199,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+521,MGA-164,00.477.061/0011-16,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+523,MGA-166,00.477.061/0034-02,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+524,MGA-167,00.477.061/0013-88,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+525,MGA-168,00.477.061/0007-30,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+527,MGA-170,00.477.061/0031-60,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+528,MGA-171,00.477.061/0005-78,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+530,MGA-173,00.477.061/0002-25,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+531,MGA-174,24.952.719/0001-90,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+539,MGA-182,22.827.467/0001-42,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+540,MGA-183,00.477.061/0015-40,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+543,MGA-186,00.477.061/0025-11,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+544,MGA-187,00.477.061/0010-35,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+545,MGA-188,00.477.061/0021-98,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+546,MGA-189,15.506.860/0001-79,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+549,MGA-193,18.826.012/0001-35,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+551,MGA-195,01.568.711/0001-20,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+557,MGA-202,16.967.957/0001-41,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+558,MGA-203,92.665.611/0482-93,IAT,DLAM,315302,48996,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+563,MGA-208,17.071.653/0001-64,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+564,MGA-209,15.207.006/0001-01,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+567,MGA-212,61.585.865/0900-45,IAT,DLAM,328536,49172,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+568,MGA-213,61.585.865/0899-77,IAT,DLAM,334583,49245,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+569,MGA-214,61.585.865/0896-24,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+570,MGA-215,61.585.865/0898-96,IAT,DLAM,299182,48759,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+572,MGA-217,61.585.865/0897-05,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+575,MGA-220,12.162.110/0001-39,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+577,MGA-222,75.315.333/0042-87,IAT,LO,297052,47274,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+584,MGA-229,79.154.076/0042-08,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+585,MGA-230,79.154.076/0036-51,,,,,"Prefeitura de Maringá (IPPLAM, mapa Descarte Regular de Resíduos, 06/2025), via planilha unificada da Jen; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+645,CAM-036,01.649.989/0001-21,IAT,DLAM,9895,43752,"Planilha unificada (Jen); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+682,CAM-014,78.599.743/0001-17,IAT,DLAM,150762,45584,"Planilha unificada de resíduos (Jen); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+684,CAM-016,03.438.753/0001-71,IAT,DLAM,114698,44783,"Planilha unificada de resíduos (Jen); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+686,CAM-018,75.315.333/0258-70,IAT,DLAM,233002,47971,"Planilha unificada de resíduos (Jen); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+689,CAM-021,38.047.611/0001-68,,,,,"Planilha unificada de resíduos (Jen); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+707,APU-006,47.960.950/0077-20,IAT,DLAM,297404,48737,"ABREE (pontos de recebimento); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+709,APU-009,33.041.260/1872-13,,,,,"Green Eletron (pontos de entrega); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+710,APU-010,61.099.834/0035-30,,,,,"Green Eletron (pontos de entrega); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+713,APU-013,34.028.316/4432-85,,,,,"ABREE (pontos de recebimento); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+717,APU-018,20.654.202/0012-17,,,,,"ABREE (pontos de recebimento); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+731,LDA-339,08.759.846/0001-11,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+732,LDA-340,47.960.950/0093-40,IAT,DLAM,300919,48780,"ABREE (localizador); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+734,LDA-342,33.041.260/1462-90,IAT,DLAM,305908,48843,"Green Eletron (localizador); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+739,LDA-347,04.518.051/0001-60,,,,,"Green Eletron (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+742,LDA-350,47.050.720/0001-25,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+747,LDA-355,73.350.183/0001-49,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+749,LDA-357,46.484.785/0001-16,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+752,LDA-360,56.177.732/0001-06,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+753,LDA-361,17.450.425/0001-03,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+754,LDA-362,61.810.599/0001-13,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+756,LDA-364,34.028.316/6330-68,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+758,LDA-366,67.196.348/0001-77,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+761,LDA-369,72.052.780/0001-24,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+762,LDA-370,01.988.065/0001-50,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+768,LDA-376,41.443.871/0001-67,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+772,LDA-380,81.214.819/0006-68,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+774,LDA-382,20.654.202/0011-36,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+777,IBI-040,34.028.316/4484-06,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+779,MGI-019,34.028.316/4587-11,,,,,"ABREE (localizador); telefone informado pela Jen (27/11/2026); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+780,MGI-020,20.654.202/0015-60,,,,,"ABREE (localizador); nome e telefone informados pela Jen (27/11/2026); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+782,ROL-038,47.960.950/0690-83,IAT,DLAM,301854,48792,"ABREE (localizador); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+783,ROL-039,34.028.316/4551-00,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+784,ROL-040,85.522.159/0001-29,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+785,ROL-041,20.654.202/0014-89,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+786,MGA-315,47.960.950/0094-20,IAT,DLAM,296602,48728,"ABREE (localizador); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+795,MGA-324,80.290.240/0001-07,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+798,MGA-327,47.960.950/0655-09,IAT,DLAM,301347,48786,"ABREE (localizador); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+799,MGA-328,33.041.260/0891-22,IAT,DLAM,306002,48844,"Green Eletron (localizador); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+800,MGA-329,33.041.260/0258-25,IAT,DLAM,305877,48843,"Green Eletron (localizador); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+802,MGA-331,11.667.271/0001-11,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+803,MGA-332,32.415.999/0001-26,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+805,MGA-334,40.685.493/0001-65,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+808,MGA-337,36.414.790/0001-07,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+810,MGA-339,63.520.435/0001-87,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+812,MGA-341,21.689.536/0001-36,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+815,MGA-344,65.297.236/0001-87,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+816,MGA-345,40.357.021/0001-83,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+819,MGA-348,07.807.546/0001-06,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+820,MGA-349,34.028.316/4513-85,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+826,MGA-355,42.570.270/0005-01,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+827,MGA-356,42.570.270/0003-40,,,,,"ABREE (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+829,LDA-384,33.797.504/0001-33,,,,,"Green Eletron (descarte via Correios/Jadlog); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+831,LDA-386,04.661.201/0001-90,,,,,"Green Eletron (descarte via Correios/Jadlog); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+832,CAM-029,34.028.316/1087-37,,,,,"Green Eletron (descarte via Correios/Jadlog); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+836,CAM-033,13.522.355/0001-92,IAT,DLAM,253801,48108,"Green Eletron (descarte via Correios/Jadlog); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+841,MGA-357,28.308.010/0004-50,,,,,"Green Eletron (descarte via Correios/Jadlog); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+855,SAR-005,47.960.950/0661-49,IAT,DLAM,302818,48805,"ABREE (pontos de recebimento); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+858,SAR-008,45.823.678/0001-02,,,,,"ABREE (pontos de recebimento); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+859,SAR-009,33.041.260/1696-65,,,,,"Green Eletron (pontos de entrega); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+860,SAR-010,07.149.614/0001-89,,,,,"ABREE (pontos de recebimento); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+861,SAR-011,24.205.360/0001-98,,,,,"ABREE (pontos de recebimento); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+864,SAR-014,47.023.165/0001-42,,,,,"ABREE (pontos de recebimento); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+869,SAR-019,79.430.682/0248-11,,,,,"EcoMed (mapa de pontos); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+870,SAR-020,79.430.682/0094-21,,,,,"EcoMed (mapa de pontos); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+871,SAR-021,61.585.865/3529-37,,,,,"EcoMed (mapa de pontos) e Green Eletron (pontos de entrega); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+872,SAR-022,05.550.451/0001-16,,,,,"EcoMed (mapa de pontos); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+883,SAR-033,11.517.841/0026-45,IAT,DLAM,212377,47818,"Reciclus (pontos de entrega) e Green Eletron (pontos de entrega); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+888,SAR-038,03.459.850/0091-05,,,,,"Green Eletron (pontos de entrega); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+889,SAR-039,03.459.850/0013-84,,,,,"Green Eletron (pontos de entrega); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+890,SAR-040,03.459.850/0003-02,,,,,"Green Eletron (pontos de entrega); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+914,CAM-041,61.585.865/1664-75,IAT,DLAM,386741,49942,"PMGIRS de Cambé (Fundamentação, 2023, p. 32); telefone e localização informados pela Jen (11/12/2026); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+915,CAM-042,05.582.619/0009-22,,,,,"PMGIRS de Cambé (Fundamentação, 2023, p. 32); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+1308,JDS-013,30.693.981/0001-60,,,,,"Reciclus (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+1309,JDS-014,47.960.950/0605-31,IAT,DLAM,301083,48784,"ABREE (localizador); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+1311,JDS-016,06.174.009/0002-86,,,,,"Green Eletron (localizador); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+1345,LDA-480,75.315.333/0171-84,IAT,LO,319289,46494,"Mapa Interativo Londrina Recicla (CMTU); Green Eletron; localização e telefone informados pela Jen (27/11/2026); CNPJ pela Receita (nome e endereço) e licença pelo CNPJ no IAT, 11/12/2026",46367
+1346,LDA-481,76.430.438/0083-18,,,,,"Mapa Interativo Londrina Recicla (CMTU); Reciclus; localização e telefone informados pela Jen (27/11/2026); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+1347,LDA-482,53.153.938/0066-53,,,,,"Mapa Interativo Londrina Recicla (CMTU); Programa Descarte Legal; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+1348,LDA-483,53.153.938/0068-15,,,,,"Mapa Interativo Londrina Recicla (CMTU); Programa Descarte Legal; CNPJ pela Receita (nome e endereço), 11/12/2026",46367
+1354,MGA-462,21.500.254/0001-49,,,,,"Informado pela Jen (09/12/2026); CNPJ pela Receita (nome e endereço), 11/12/2026",46367
