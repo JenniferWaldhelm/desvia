@@ -1,11 +1,11 @@
 # Qualidade da base
 
 - Possível CPF na planilha: 0
-- Fonte vaga (lista em coleta/qualidade-fontes.csv): 25
+- Fonte vaga (lista em coleta/qualidade-fontes.csv): 24
 - Município fora da Fila de cidades: 13
 - Coordenadas achadas nesta rodada: 0 (já aparecem no mapa)
 - Endereços que o OpenStreetMap não achou: 50
-- Possíveis duplicados: 6
+- Possíveis duplicados: 7
 
 ## Sem coordenada (pegar no Google Maps)
 
@@ -78,6 +78,7 @@
 
 ## Possíveis duplicados (decidir qual fica; marcar 'duplicado' na coluna Situação)
 
+- Mesmo CNPJ: MGA-025, MGA-068
 - Mesmo CNPJ: MGA-226, MGA-305
 - Mesmo CNPJ: APU-020, APU-063
 - Nome parecido a 0 m: MGA-319 Loja Vivo Maringá Park Shopping Center / MGA-323 Loja TIM Maringá Park Shopping Center
