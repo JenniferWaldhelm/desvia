@@ -1,11 +1,11 @@
 # Qualidade da base
 
 - Possível CPF na planilha: 0
-- Fonte vaga (lista em coleta/qualidade-fontes.csv): 26
+- Fonte vaga (lista em coleta/qualidade-fontes.csv): 25
 - Município fora da Fila de cidades: 13
 - Coordenadas achadas nesta rodada: 0 (já aparecem no mapa)
 - Endereços que o OpenStreetMap não achou: 50
-- Possíveis duplicados: 4
+- Possíveis duplicados: 6
 
 ## Sem coordenada (pegar no Google Maps)
 
@@ -78,6 +78,8 @@
 
 ## Possíveis duplicados (decidir qual fica; marcar 'duplicado' na coluna Situação)
 
+- Mesmo CNPJ: MGA-226, MGA-305
+- Mesmo CNPJ: APU-020, APU-063
 - Nome parecido a 0 m: MGA-319 Loja Vivo Maringá Park Shopping Center / MGA-323 Loja TIM Maringá Park Shopping Center
 - Nome parecido a 0 m: LDA-475 Vergoti Comercio de Metais Ltda / LDA-476 Vergoti Comercio de Metais Ltda
 - Nome parecido a 0 m: MGA-387 Coopercentral (Cooperativa Central do Complexo de Transformacao e Comercializacao de Materiais Reciclaveis) / MGA-388 Coopercentral (Cooperativa Central do Complexo de Transformacao e Comercializacao de Materiais Reciclaveis)
