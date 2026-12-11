@@ -632,3 +632,10 @@ i.lp { font-style: normal; }
 
 .aviso-feriado { background: #fff6d6; border: 2px solid #F2C14E; border-radius: 10px; padding: 12px 14px; margin: 12px 0 16px; font-size: 1.02rem; }
 .aviso-feriado a { display: inline-block; margin-left: 4px; font-size: .9rem; }
+
+.link-oficial { font-size: .95rem; margin: 4px 0 12px; }
+.perfis { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 18px 0 8px; padding: 12px 14px; border: 1px solid var(--cinza-claro); border-radius: 10px; }
+.perfis p { flex-basis: 100%; margin: 0 0 4px; font-weight: 600; }
+.perfis a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1.5px solid var(--verde); border-radius: 999px; text-decoration: none; font-weight: 600; }
+.perfis a:hover, .perfis a:focus-visible { background: var(--verde); color: #fff; }
+.caixa-predio { margin: 28px 0 0; }
