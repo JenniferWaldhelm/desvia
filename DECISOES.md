@@ -128,3 +128,7 @@ Registro das decisões que valem para o projeto inteiro e das decisões sobre po
 - Guias de resíduos perigosos, de saúde e Classe II aprofundados (exemplos, transporte licenciado, responsabilidade do gerador, grupos A a E, empresas com licença válida por cidade), com título e descrição voltados às buscas de empresa que já aparecem no Search Console.
 - Novas páginas /empresas/pgrs/ (quem precisa, conteúdo, limite de grande gerador por cidade com a lei, empresas de coleta por cidade) e /empresas/mtr-e-cdf/. Conteúdo em gerador/guias_empresa.py.
 - Regra da Jen: toda página nova para empresas leva o formulário de e-mail (função form_email em gerador/paginas.py). Ele só aparece quando MAILCHIMP_EMPRESAS tiver o endereço do formulário do Mailchimp.
+
+## 11/12/2026 — CNPJ dos pontos e selo de licença em loja
+- Busca de CNPJ na Receita (nome + endereço) para os pontos sem CNPJ: 237 casos claros gravados direto na aba Pontos (67 com licença do IAT achada pelo CNPJ); 255 casos duvidosos foram para a aba Revisão. Empresário individual sempre vai para a Revisão.
+- Ponto de entrega em loja (PEV privado): o mapa só mostra o selo quando a licença está válida. Vencida ou vencendo aparece como ponto de entrega comum; a planilha guarda a licença. Empresas de resíduo continuam com o selo completo.
