@@ -1,0 +1,30 @@
+name: "CNPJ dos pontos sem CNPJ"
+
+# Manual. Baixa os dados abertos do CNPJ do mês, guarda todas as empresas das cidades do Desvia,
+# cruza com os pontos sem CNPJ (endereço e nome) e confere a licença no IAT pelos CNPJs achados.
+# Só consulta: grava coleta/cnpj-pendentes.csv e coleta/cnpj-pendentes-resumo.md. Não muda a planilha.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Buscar CNPJ e licença
+        run: |
+          set -o pipefail
+          python3 coleta/cnpj_pendentes.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Gravar
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add coleta/cnpj-pendentes.csv coleta/cnpj-pendentes-resumo.md
+          git commit -m "CNPJ dos pontos sem CNPJ" || exit 0
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
