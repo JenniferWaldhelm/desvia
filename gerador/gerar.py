@@ -546,6 +546,11 @@ def categorias_do_ponto(p):
 def status_licenca(p):
     tipo_ponto = p["Tipo de ponto"]
     validade = data_br(p["Validade licença"])
+    # Ponto de entrega em loja (farmácia, mercado): só mostra a licença quando está válida.
+    # Vencida ou vencendo aparece como ponto de entrega comum (decisão da Jen, 11/12/2026);
+    # a licença de balcão (quase sempre DLAM) não diz se o ponto recebe o resíduo.
+    if tipo_ponto == "PEV privado" and (not validade or (validade - HOJE).days < 60):
+        return "entrega", None
     if validade:
         if validade < HOJE:
             return "vencida", validade
