@@ -17,6 +17,7 @@ import csv
 import gzip
 import re
 import sys
+import time
 import unicodedata
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
@@ -106,10 +107,19 @@ def razoes(url, basicos):
     res = {}
 
     def um(i):
-        arq = baixar(f"{url}Empresas{i}.zip", TMP / f"Empresas{i}.zip")
-        d = {l[0]: (l[1].strip(), l[2]) for l in ler_zip_csv(arq) if len(l) > 2 and l[0] in basicos}
-        arq.unlink(missing_ok=True)
-        return d
+        for tentativa in range(5):  # o servidor da Receita às vezes corta o download no meio
+            arq = baixar(f"{url}Empresas{i}.zip", TMP / f"Empresas{i}.zip")
+            try:
+                d = {l[0]: (l[1].strip(), l[2]) for l in ler_zip_csv(arq) if len(l) > 2 and l[0] in basicos}
+                arq.unlink(missing_ok=True)
+                print(f"  Empresas{i}: {len(d)}", file=sys.stderr)
+                return d
+            except Exception as e:  # noqa: BLE001
+                print(f"  Empresas{i}: erro {e}, baixando de novo ({tentativa + 1})", file=sys.stderr)
+                arq.unlink(missing_ok=True)
+                time.sleep(30 * (tentativa + 1))
+        print(f"  Empresas{i}: desisti; razão social fica em branco para esse lote", file=sys.stderr)
+        return {}
 
     with ThreadPoolExecutor(max_workers=3) as ex:
         for f in as_completed([ex.submit(um, i) for i in range(10)]):
