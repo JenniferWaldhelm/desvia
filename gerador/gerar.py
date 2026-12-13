@@ -754,7 +754,7 @@ def menu_guias(raiz, classe, rotulo, extra=False):
     itens = "".join(f'<a href="{raiz}guias/{s}/">{esc(nm)}</a>' for s, nm in guias_topo())
     itens = f'<a class="m-dest" href="{raiz}guias/como-separar-o-lixo/">Como separar o lixo</a>' + itens
     total = len([s for s, _, _, _ in CATEGORIAS])
-    mais = (f'<a class="m-sep" href="{raiz}#resultados">Buscar</a><a href="{raiz}residuos/">Cidades</a>'
+    mais = (f'<a class="m-sep" href="{raiz}residuos/">Cidades</a>'
             f'<a href="{raiz}empresas/">Para empresas</a><a href="{site_desvia.CADASTRO}" target="_blank" rel="noopener">Cadastre sua empresa</a>') if extra else ""
     aria = ' aria-label="Menu"' if extra else ""
     tit = '<span class="m-tit">Guias mais procurados</span>' if extra else ""
@@ -773,7 +773,7 @@ def menu_cidade(url):
 
 def cabecalho(raiz, url):
     return (f'<header><nav><a class="logo" href="{raiz or "./"}">♻ <i class="lp">Projeto </i><span>Desvia</span></a><div class="menu">'
-            f'{menu_cidade(url)}<a class="m-l" href="{raiz}#resultados">Buscar</a>{menu_guias(raiz, "m-guias", "Guias")}'
+            f'{menu_cidade(url)}{menu_guias(raiz, "m-guias", "Guias")}'
             f'<a class="menu-emp" href="{raiz}empresas/"><i class="lp">Para </i>empresas</a>{menu_guias(raiz, "m-mob", "☰", extra=True)}</div></nav></header>')
 
 
@@ -906,7 +906,7 @@ FONTES_V2 = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
 
 def cabecalho_v2(raiz, url):
     return (f'<header><nav><a class="logo" href="{raiz or "./"}" aria-label="desvia, página inicial"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="#CFF36B" stroke="#0D2A21" stroke-width="3"/><path d="M8 26C14 10 22 30 32 14" fill="none" stroke="#0D2A21" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="1 6"/></svg>desvia</a><div class="menu">'
-            f'{menu_cidade(url)}<a class="m-l" href="{raiz}#resultados">Buscar</a>{menu_guias(raiz, "m-guias", "Guias")}'
+            f'{menu_cidade(url)}{menu_guias(raiz, "m-guias", "Guias")}'
             f'<a class="menu-emp" href="{raiz}empresas/"><i class="lp">Para </i>empresas</a>{menu_guias(raiz, "m-mob", "☰", extra=True)}</div></nav></header>')
 
 ICONE_TEL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>'
