@@ -66,7 +66,7 @@ L = [f"# Auditoria da base ({HOJE:%d/%m/%Y})", "", "Gerado por `coleta/auditar.p
      f"- Validade sem número da licença: {len(sem_num)}",
      f"- CNPJ ativo em mais de uma linha: {len(rep)} CNPJs", ""]
 L += ["## Anomalias (IDs para consulta pontual)", "",
-      "### Natureza da licença: dispensa exibida como licença válida", ""] + [f"- {p['ID']} {p['Nome'][:50]} ({p['Tipo licença']} até {p['Validade licença']})" for p in disp[:200]]
+      "### Dispensas exibidas com nome de licença (ajuste de redação)", ""] + [f"- {p['ID']} {p['Nome'][:50]} ({p['Tipo licença']} até {p['Validade licença']})" for p in disp[:200]]
 L += ["", "### Licença prévia ou de instalação com validade futura", ""] + [f"- {p['ID']} {p['Nome'][:50]} ({p['Tipo licença']})" for p in previa] + ["", "### Status da planilha diferente da validade", ""]
 L += [f"- {i}: validade {v}, planilha \"{a}\", calculado \"{c}\"" for i, v, a, c in diverge]
 L += ["", "### CNPJ ativo em mais de uma linha", ""] + [f"- {k}: " + "; ".join(f"{x['ID']} {x['Nome'][:30]}" for x in v) for k, v in rep.items()]

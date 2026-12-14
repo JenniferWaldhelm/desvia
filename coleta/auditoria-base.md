@@ -19,7 +19,7 @@ Gerado por `coleta/auditar.py`. Só leitura; não usa IA nem altera dados.
 
 ## Anomalias (IDs para consulta pontual)
 
-### Natureza da licença: dispensa exibida como licença válida
+### Dispensas exibidas com nome de licença (ajuste de redação)
 
 - LDA-008 GRV Organização de Eventos Ltda (DLAM até 08/06/2034)
 - LDA-022 J.V.S. Ferro Velho - ME (DLAE até 14/10/2030)
