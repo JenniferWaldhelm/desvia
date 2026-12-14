@@ -305,6 +305,9 @@
   .plate-foot .norm{ font-family:'JetBrains Mono', monospace; font-size:8.5px; color:#8c8c7f; line-height:1.5; }
   .plate-foot .resp{ font-size:9.5px; color:#55564c; text-align:right; line-height:1.4; }
 
+  .foot-logo{ display:block; max-width:42%; object-fit:contain; margin-right:auto; }
+  .foot-logo[hidden]{ display:none; }
+  .logo-row{ display:flex; gap:8px; margin-top:8px; }
   .stage-caption{ text-align:center; color:var(--muted); font-size:11px; font-family:'JetBrains Mono', monospace; margin-top:18px; }
 
   .seo-footer{
@@ -587,6 +590,21 @@ i.lp { font-style: normal; }
       </label>
     </div>
 
+    <div class="group">
+      <p class="group-title">Logo da empresa (opcional)</p>
+      <label class="field">
+        <span>Imagem da logo (PNG, JPG ou SVG)</span>
+        <input type="file" id="fLogo" accept="image/*">
+      </label>
+      <div class="logo-row" id="logoRow" hidden>
+        <label class="field" style="margin:0;flex:1"><span>Tamanho da logo</span>
+          <select id="fLogoTam"><option value="22">Pequena</option><option value="32" selected>Média</option><option value="46">Grande</option></select>
+        </label>
+        <button type="button" class="add-item" id="logoRemove" style="width:auto;margin:0;align-self:flex-end">Remover logo</button>
+      </div>
+      <p class="helptext" style="margin-top:6px">A logo aparece no rodapé da placa. A imagem fica só no seu navegador e não é enviada nem salva.</p>
+    </div>
+
     <button class="generate-btn" id="generateBtn">Gerar PDF da placa</button>
     <p class="helptext">Abre a janela de impressão do navegador — escolha "Salvar como PDF" no destino. O PDF sai no tamanho escolhido. Nas opções, deixe "Margens: Nenhuma" e "Gráficos de segundo plano" marcado. O arquivo é gerado em RGB; para impressão em CMYK, a gráfica faz a conversão (veja a dica abaixo).</p>
 
@@ -634,6 +652,7 @@ i.lp { font-style: normal; }
           </div>
           </div>
           <div class="plate-foot">
+            <img id="pvLogo" class="foot-logo" alt="Logo da empresa" hidden>
             <div class="norm" id="pvNorm">CONAMA 275/2001<br>Padrão de cores p/ coleta seletiva</div>
             <div class="resp" id="pvResp"></div>
           </div>
@@ -997,6 +1016,37 @@ const fLocal = document.getElementById('fLocal');
 const fPonto = document.getElementById('fPonto');
 const fFormato = document.getElementById('fFormato');
 const fResp = document.getElementById('fResp');
+/* logo da empresa: fica só no navegador */
+const fLogo = document.getElementById('fLogo'), fLogoTam = document.getElementById('fLogoTam');
+const pvLogo = document.getElementById('pvLogo'), logoRow = document.getElementById('logoRow');
+function setLogo(uri){
+  if(uri){ pvLogo.onload = ()=>render(); pvLogo.src = uri; pvLogo.hidden = false; logoRow.hidden = false; }
+  else { pvLogo.removeAttribute('src'); pvLogo.hidden = true; logoRow.hidden = true; fLogo.value = ''; render(); }
+}
+fLogo.addEventListener('change', ()=>{
+  const f = fLogo.files && fLogo.files[0]; if(!f) return;
+  if(!/^image\//.test(f.type)){ alert('Escolha um arquivo de imagem.'); fLogo.value=''; return; }
+  if(f.size > 8*1024*1024){ alert('Imagem muito grande (máximo 8 MB).'); fLogo.value=''; return; }
+  const rd = new FileReader();
+  rd.onload = ()=>{
+    const raw = rd.result, im = new Image();
+    im.onload = ()=>{
+      try{
+        const k = Math.min(1, 800 / Math.max(im.naturalWidth || 800, im.naturalHeight || 800));
+        const c = document.createElement('canvas');
+        c.width = Math.max(1, Math.round((im.naturalWidth||800)*k)); c.height = Math.max(1, Math.round((im.naturalHeight||800)*k));
+        c.getContext('2d').drawImage(im, 0, 0, c.width, c.height);
+        setLogo(c.toDataURL('image/png'));
+      }catch(e){ setLogo(raw); }
+    };
+    im.onerror = ()=>{ alert('Não consegui abrir essa imagem.'); fLogo.value=''; };
+    im.src = raw;
+  };
+  rd.readAsDataURL(f);
+});
+fLogoTam.addEventListener('change', ()=>{ pvLogo.style.height = fLogoTam.value + 'px'; render(); });
+document.getElementById('logoRemove').addEventListener('click', ()=>setLogo(null));
+pvLogo.style.height = fLogoTam.value + 'px';
 const fW = document.getElementById('fW'), fH = document.getElementById('fH');
 [fLocal, fPonto, fFormato, fResp, fW, fH, document.getElementById('fNao'), document.getElementById('fComo')].forEach(el => el.addEventListener('input', render));
 fFormato.addEventListener('change', render);
