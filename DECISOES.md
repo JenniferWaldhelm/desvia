@@ -132,3 +132,9 @@ Registro das decisões que valem para o projeto inteiro e das decisões sobre po
 ## 11/12/2026 — CNPJ dos pontos e selo de licença em loja
 - Busca de CNPJ na Receita (nome + endereço) para os pontos sem CNPJ: 237 casos claros gravados direto na aba Pontos (67 com licença do IAT achada pelo CNPJ); 255 casos duvidosos foram para a aba Revisão. Empresário individual sempre vai para a Revisão.
 - Ponto de entrega em loja (PEV privado): o mapa só mostra o selo quando a licença está válida. Vencida ou vencendo aparece como ponto de entrega comum; a planilha guarda a licença. Empresas de resíduo continuam com o selo completo.
+
+## 14/12/2026 — Coordenadas pelo endereço (IBGE/CNEFE)
+- Empresas de resíduos sem Lat/Lng ganham coordenada pelo endereço da Receita (ou da base) no CNEFE do IBGE, Censo 2022 (versão padronizada pelo Ipea, ação "Coordenadas pelo endereço"). Nada do Google.
+- Só entra direto quando acha rua e número; número aproximado, só a rua ou endereço sem número vão para a aba Revisão. Cache em coleta/coordenadas-cache.csv.
+- Empresário individual e MEI com "endereço não publicado" não ganham coordenada (mostraria a casa).
+- 14/12/2026: 208 gravadas, 107 na Revisão.
