@@ -81,8 +81,14 @@ def codigos(url):
 
 
 def filtrar(url, i, mun):
-    for tentativa in range(4):
-        arq = baixar(f"{url}Estabelecimentos{i}.zip", TMP / f"Estabelecimentos{i}.zip")
+    for tentativa in range(6):
+        if tentativa:
+            time.sleep(120 * tentativa)  # o servidor da Receita fica instável por alguns minutos
+        try:
+            arq = baixar(f"{url}Estabelecimentos{i}.zip", TMP / f"Estabelecimentos{i}.zip")
+        except Exception as e:  # noqa: BLE001
+            print(f"  Estabelecimentos{i}: download falhou ({e}), tentando de novo ({tentativa + 1})", file=sys.stderr)
+            continue
         try:
             out = []
             for l in ler_zip_csv(arq):
@@ -99,7 +105,7 @@ def filtrar(url, i, mun):
         except Exception as e:  # noqa: BLE001  zip cortado no meio
             print(f"  Estabelecimentos{i}: erro {e}, baixando de novo ({tentativa + 1})", file=sys.stderr)
             arq.unlink(missing_ok=True)
-    raise RuntimeError(f"Estabelecimentos{i} falhou 4 vezes")
+    raise RuntimeError(f"Estabelecimentos{i} falhou 6 vezes")
 
 
 def razoes(url, basicos):
