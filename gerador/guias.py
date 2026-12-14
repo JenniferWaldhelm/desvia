@@ -104,11 +104,13 @@ GUIAS = {
         "faq": [("Remédio de animal vai para o mesmo lugar?", "Nem sempre. Há programas próprios, como o Descarte Legal, para medicamentos veterinários.")],
     },
     "residuos-de-saude": {
-        "intro": "Resíduos de serviços de saúde (clínicas, consultórios, laboratórios, farmácias, clínicas veterinárias e estúdios de tatuagem) podem ser infectantes ou perigosos.",
-        "casa": ["Seringas e agulhas de uso em casa: recipiente rígido fechado, entregue na unidade de saúde ou Vigilância Sanitária."],
-        "empresa": "Todo serviço de saúde precisa de Plano de Gerenciamento de Resíduos de Serviços de Saúde (PGRSS), separação por grupo (A, B, C, D e E), coleta por empresa licenciada, tratamento (autoclave ou incineração), o Manifesto de Transporte de Resíduos (MTR) e o Certificado de Destinação Final (CDF).",
-        "lei": ["RDC ANVISA 222/2018: gerenciamento de resíduos de serviços de saúde.", "Resolução CONAMA 358/2005."],
-        "faq": [("Consultório pequeno também precisa de PGRSS?", "Sim, todo gerador de resíduo de serviço de saúde precisa, independente do tamanho.")],
+        "intro": "Resíduos de serviços de saúde vêm de clínicas, consultórios, laboratórios, farmácias, clínicas veterinárias e estúdios de tatuagem. Podem transmitir doença ou ter produto químico perigoso.",
+        "casa": ["Agulhas e seringas usadas em casa, como as de insulina: guarde em recipiente rígido com tampa, como uma garrafa PET grossa, e entregue na unidade de saúde. Pergunte antes se ela recebe.",
+                 "Remédios vencidos têm guia próprio: veja o guia de medicamentos."],
+        "empresa": "Todo serviço de saúde precisa de Plano de Gerenciamento de Resíduos de Serviços de Saúde (PGRSS). Os resíduos são separados por grupo (A, B, C, D e E) e coletados por empresa licenciada, que faz o tratamento (autoclave ou incineração). Cada coleta sai com o Manifesto de Transporte de Resíduos (MTR), e o serviço guarda o Certificado de Destinação Final (CDF).",
+        "lei": ["RDC ANVISA 222/2018: regras para o gerenciamento dos resíduos de serviços de saúde.",
+                "Resolução CONAMA 358/2005: tratamento e disposição final dos resíduos de serviços de saúde."],
+        "faq": [("Consultório pequeno também precisa de PGRSS?", "Sim. Todo gerador de resíduo de serviço de saúde precisa, de qualquer tamanho.")],
     },
     "reciclaveis": {
         "intro": "Papel, papelão, plástico, metal e vidro limpos voltam para a indústria e geram renda para cooperativas de catadores.",

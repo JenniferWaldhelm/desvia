@@ -117,7 +117,7 @@ HIERARQUIA = {
         "reusar": None,
         "consertar": None,
         "reciclar": None,
-        "final": "Resíduo de saúde vai para coleta especial licenciada, conforme o grupo (A a E). Em casa, agulhas e seringas vão em garrafa PET fechada para a farmácia ou a unidade de saúde.",
+        "final": "Resíduo de saúde vai para coleta especial licenciada, conforme o grupo (A a E). Em casa, agulhas e seringas vão em recipiente rígido fechado para a unidade de saúde.",
     },
     "residuos-perigosos": {
         "reusar": "Antes de descartar, veja se o produto pode ser usado até o fim ou devolvido ao fornecedor.",
@@ -211,7 +211,7 @@ ACONDICIONAR = {
                                  "Fure o fundo da embalagem para que ninguém a reutilize.",
                                  "Guarde com a tampa, separada da tampa de outras embalagens, em local coberto e trancado.",
                                  "Embalagens que não podem ser lavadas ficam fechadas, em saco plástico próprio."],
-    "residuos-de-saude": ["Separe por grupo, como manda a RDC ANVISA 222/2018: infectante (A), químico (B), comum (D) e perfurocortante (E).",
+    "residuos-de-saude": ["Separe por grupo, como manda a Agência Nacional de Vigilância Sanitária (Anvisa, RDC 222/2018): infectante (A), químico (B), comum (D) e perfurocortante (E).",
                           "Perfurocortantes vão em caixa rígida própria, cheia só até a linha indicada.",
                           "Infectantes vão em saco branco leitoso com o símbolo de risco biológico.",
                           "Guarde em abrigo fechado e identificado até a coleta licenciada."],
