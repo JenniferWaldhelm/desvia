@@ -29,5 +29,10 @@ L = ["# Conferência entre IAT/planilha e RAPP/IBAMA", "",
      "## Revisar: aparece no RAPP, licença vencida ou não localizada", ""]
 L += [f"- {n} ({m}): {s}; RAPP: {p}" for n, m, s, p in venc] or ["- nenhuma"]
 L += ["", "## Confirmadas nas duas fontes", ""] + [f"- {n} ({m}): {p}" for n, m, s, p in sorted(ok)]
+with open(R / "dados/ibama-rapp-selo.csv", "w", encoding="utf-8", newline="") as f:
+    w = csv.writer(f); w.writerow(["CNPJ", "Papel", "Ano"])
+    for c in sorted(rapp):
+        for k, v in sorted(rapp[c].items()):
+            w.writerow([c, k, max(v)])
 (R / "coleta/ibama-conferencia.md").write_text("\n".join(L) + "\n", encoding="utf-8")
 print(len(ok), len(venc), len(sem_rapp))

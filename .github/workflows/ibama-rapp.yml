@@ -31,10 +31,11 @@ jobs:
           set -o pipefail
           python3 coleta/ibama_rapp.py /tmp/ibama-rapp | tee -a "$GITHUB_STEP_SUMMARY"
           cat coleta/ibama-rapp-resumo.md >> "$GITHUB_STEP_SUMMARY"
+          python3 coleta/conferir_rapp.py
       - name: Salvar resultado
         run: |
           git config user.name "Desvia (automático)"
           git config user.email "actions@users.noreply.github.com"
-          git add coleta/ibama-rapp-pr.csv coleta/ibama-residuos-empresas.csv coleta/ibama-rapp-resumo.md
+          git add coleta/ibama-rapp-pr.csv coleta/ibama-residuos-empresas.csv coleta/ibama-rapp-resumo.md coleta/ibama-conferencia.md dados/ibama-rapp-selo.csv
           git diff --cached --quiet || git commit -m "IBAMA: resíduos declarados no RAPP (PR)"
           git pull --rebase -q && git push
