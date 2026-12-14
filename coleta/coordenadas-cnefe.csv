@@ -1,0 +1,408 @@
+ID,Nome,Município,Endereço usado,Origem do endereço,CEP,Lat,Lng,Precisão,Rua no CNEFE,Nº no CNEFE,Registros
+APU-020,V. Farias,Apucarana,"Rua Uruguai, 190, Jardim Diamantina",Receita,86804050,-23.5399,-51.456718,número,RUA URUGUAI,190,1
+APU-028,Ambiental Reciclagem Ltda,Apucarana,"Avenida Contorno Sul, S/N, Vila Rural Nova Ukrania",Receita,86810465,-23.581507,-51.440552,sem número,AVENIDA CONTORNO SUL,,5
+APU-030,Aoucarana Reciclagem (Apucarana Metais e Reciclagem Ltda),Apucarana,"Rua José Maria Pinto, 440, Vila Shangri-La",Receita,86812000,-23.55747,-51.431644,número aproximado,RUA JOSE MARIA PINTO,445,1
+APU-032,Bioverde Reciclagem Ltda,Apucarana,"Rua Alumínio, 168, Parque Industrial Zona Norte",Receita,86806310,-23.524252,-51.436447,número,RUA ALUMINIO,168,1
+APU-034,Celso Cacambas (Cacambas Cidade Alta Ltda),Apucarana,"Rua Guarantã, 290, Núcleo Habitacional Afonso Alves De Camargo",Receita,86803450,-23.525482,-51.458065,número,RUA GUARANTA,290,1
+APU-035,Coletudo Cacambas (Wlk Ltda),Apucarana,"Rua Ubilar Guerra Lobo, 527, Núcleo Habitacional Parigot De Souza",Receita,86802595,-23.580727,-51.450001,número,RUA UBILAR GUERRA LOBO,527,1
+APU-037,Ferro Velho Formigao (Formigao Ferragens Ltda),Apucarana,"Rua Jose Maria Pinto, 217, Vila Shangri-La",Receita,86812000,-23.559013,-51.432171,número aproximado,RUA JOSE MARIA PINTO,222,1
+APU-038,Iberica Embalagens (Iberica Polimeros Ltda),Apucarana,"Rodovia Br 376, 7163, Pq Industrial Zona Sul",Receita,86800970,-23.567748,-51.522001,rua,AVENIDA BR-376,,28
+APU-039,Iron Comercio de Sucatas e Ferragens (Iron Comercio de Sucatas e Ferragens Ltda),Apucarana,"Rua Caviuna, 718, Nucleo Habitacional Afonso Alves De Camargo",Receita,86803380,-23.528128,-51.454002,número,RUA CAVIUNA,718,1
+APU-040,J D Reciclaveis Ltda,Apucarana,"Rua Rua Alfredo Galvao Alpes, Sn, Pq Industrial Galan",Receita,86802630,,,não achado,,,
+APU-042,Jbf Metais (F M de Oliveira Metais Ltda),Apucarana,"Rua Hermes Da Fonseca, 333, Jardim Trabalhista",Receita,86807090,-23.554193,-51.443195,número,RUA HERMES DA FONSECA,333,1
+APU-044,Jvm Eco Solutions (Jvm Nascimento Ind e com Plasticos Ltda),Apucarana,"Rua Plutônio, 349, Zona Norte",Receita,86806450,,,não achado,,,
+APU-045,Lsk Coletas e Transportes,Apucarana,"Rua Diva Nadir, 390, Vila Formosa",Receita,86802180,-23.562702,-51.462593,número,RUA DIVA NADIR,390,1
+APU-046,M S Carvalho Prestadora de Servicos e Reciclagem Ltda,Apucarana,"Rua Nelson Bisso, 115, Parque Industrial Zona Oeste Ii",Receita,86800766,-23.565351,-51.491924,número,RUA NELSON BISSO,115,1
+APU-047,Mv Plast Reciclagem Ltda,Apucarana,"Rodovia Br-369, Km 204, Parque Industrial Zona Norte",Receita,86806000,,,não achado,,,
+APU-048,Nathan Reciclagem (Nathan Recicladora Ltda),Apucarana,"Avenida Pinho Araucaria, 600, Nucleo Habitacional Afonso Alves De Camargo",Receita,86803370,-23.529663,-51.457752,número,AVENIDA PINHO ARAUCARIA,600,1
+APU-051,Peninsula Reciclaveis,Apucarana,"Rodovia Br-376, 374, Vila Sao Francisco",Receita,86813240,-23.567808,-51.522001,rua,AVENIDA BR-376,,14
+APU-052,Pinheiro Fertilizantes,Apucarana,"Estrada Velha Do Pirapó, 2500, Área Rural De Apucarana",Receita,86815899,,,não achado,,,
+APU-054,Reciclar e Transformar (Freitas e Coutinho Reciclaveis Ltda),Apucarana,"Rua Alumínio, 186, Parque Industrial Zona Norte I",Receita,86806310,-23.524252,-51.436447,número aproximado,RUA ALUMINIO,168,1
+APU-055,Rosi Metais Ltda,Apucarana,"Rua Doutor Oswaldo Cruz, 2039, Vila Vitoria",Receita,86802260,-23.564632,-51.459133,número,RUA DOUTOR OSWALDO CRUZ,2039,1
+APU-057,Samplast Reciclagens (Apucaplast Reciclagens Ltda),Apucarana,"Rua Cuiaba, 89, Jardim Ponta Grossa",Receita,86804180,-23.538727,-51.450542,número aproximado,RUA CUIABA,90,1
+APU-058,Sul Brazil Sucatas e Baterias Ltda.,Apucarana,"Rua Adelia Visioli Barreto, 10, Parque Industrial Zona Norte",Receita,86806420,-23.517311,-51.430893,rua,RUA ADELIA VISIOLI BARRETO,,9
+APU-060,Trans Apostolo Cacambas Ltda,Apucarana,"Rua Gastao Vidigal, 1111, Centro",Receita,86800050,-23.554661,-51.458012,número,RUA GASTAO VIDIGAL,1111,1
+APU-061,Transcaben Transporte de Cacambas e Entulhos Ltda,Apucarana,"Rua Aluminio, 42, Parque Industrial Zona Norte",Receita,86806310,-23.52457,-51.436356,número,RUA ALUMINIO,42,1
+APU-062,Uniao Fertilizantes,Apucarana,"Avenida Milton Geraldo Lampe, 220, Cidade Industrial De Apucarana",Receita,86813640,,,não achado,,,
+APU-063,V. Farias Reciclados,Apucarana,"Rua Uruguai, 190, Jardim Diamantina",Receita,86804050,-23.5399,-51.456718,número,RUA URUGUAI,190,1
+APU-064,"W.R. Comercio de Pneus, Reciclagem e Borracharia Ltda",Apucarana,"Rua Dival Ceranto, 353, Parque Industrial Galan",Receita,86802805,-23.595778,-51.482185,número,RUA DIVAL CERANTO,353,1
+ARA-006,Agaponi Hidro Ambiental,Arapongas,"Rua Saira Opala, 247, Jardim Monaco",Receita,86702782,-23.394077,-51.455379,número,RUA SAIRA OPALA,247,1
+ARA-007,Ams Reciclagem,Arapongas,"Rua Dançador, 541, Jardim Bandeirantes",Receita,86703180,-23.39587,-51.432491,número,RUA DANCADOR,541,1
+ARA-008,Araplastico (Jessica Suelly Licoski Aghetoni),Arapongas,"Rodovia Pr-444, Sn, Jardim Petropolis",Receita,86702625,-23.440068,-51.555824,sem número,ESTRADA PR-444,,4
+ARA-009,Arapongas Kcamba (Arapongas Locacao de Cacambas Ltda),Arapongas,"Rua Cacatua, 395, Vila Aparecida",Receita,86707580,-23.430742,-51.426655,número,RUA CACATUA,395,1
+ARA-010,Armazen Industria Nlds Platfer Plasticos Ortin,Arapongas,"Rua Condor, 01, Centro",Receita,86700135,-23.413542,-51.435768,rua,RUA CONDOR,,57
+ARA-011,Atn Comercio de Sucatas Metalicas (Atn Comercio de Sucatas e Metais Ltda),Arapongas,"Rodovia Rodovia Pr218, 0, Rc Novo Aeroporto",Receita,86700970,-23.38938,-51.44986,sem número,RODOVIA PR-218,,13
+ARA-012,Batalha Pneus Comercio de Pneus Usados Ltda,Arapongas,"Rua Batuquira, 260, Vila Bernardes",Receita,86705030,-23.416412,-51.424175,número,RUA BATUQUIRA,260,1
+ARA-013,Bio Residuos de Arapongas Ltda,Arapongas,"Rua Ariramba-Pardo, 511, Jardim San Rafael Iv",Receita,86703832,-23.394184,-51.408184,número,RUA ARIRAMBA PARDO,511,1
+ARA-014,Biore9 Sucatas Ltda,Arapongas,"Rua Urutau, 272, Vila Cascata",Receita,86701450,-23.403881,-51.436443,número,RUA URUTAU,272,1
+ARA-015,Biosul Reciclagem de Oleos Ltda,Arapongas,"Rua Guaratinga, 4155, Parque Industrial Ii",Receita,86703010,-23.393431,-51.424545,rua,RUA GUARATINGA,,47
+ARA-016,C&c Cacambas e Cia,Arapongas,"Rua Rouxinol, 2882-A, Vila Aparecida",Receita,86706190,-23.436287,-51.425079,número,RUA ROUXINOL,2882,1
+ARA-017,Cacambao (Msl Transportes e Servicos de Cacamba Ltda),Arapongas,"Rua Tico-Tico, 305, Centro",Receita,86701180,-23.414831,-51.43211,número aproximado,RUA TICO TICO,306,1
+ARA-018,Cooperativa dos Recicladores da Cidade dos Passaros,Arapongas,"Rua Anu-Coroca, 80, Parque Industrial Iv",Receita,86706415,-23.45616,-51.426167,número,RUA ANU COROCA,80,1
+ARA-019,Cooperativa dos Recicladores da Zona Sul,Arapongas,"Rua Rouxinol, Sn, Conjunto Palmares",Receita,86706328,-23.455354,-51.426298,sem número,RUA ROUXINOL,,32
+ARA-021,Ecoplan Terraplanagem e Reciclagem Ltda,Arapongas,"Rodovia Br-369 Saida Para Apucarana, Sn, Parque Industrial Iv",Receita,86706430,,,não achado,,,
+ARA-023,Fasolli Ambiental Ltda,Arapongas,"Rua Tico Tico Do Bico Amarelo, 967, Jardim Universitário",Receita,86702690,-23.393736,-51.45834,número,RUA TICO TICO DO BICO AMARELO,967,1
+ARA-024,Fenix Transporte e Comercio de Sucata Ltda,Arapongas,"Rua Arapaçu Listrado, 227, Parque Industrial Ii",Receita,86703295,-23.392088,-51.42952,número,RUA ARAPACU LISTRADO,227,1
+ARA-025,Ferro Velho Estrela,Arapongas,"Rua Pega, 320, Vila Industrial",Receita,86706173,-23.423401,-51.421822,número,RUA PEGA,320,1
+ARA-026,Fert Tech Industria e Comercio de Fertilizantes Ltda,Arapongas,"Rua Capitão De Coroa, 121, Parque Industrial Ii",Receita,86703296,-23.388227,-51.426556,número,RUA CAPITAO DE COROA,121,1
+ARA-027,Figueiredo Disk Terra (Figueiredo Servicos de Terraplanagem Ltda),Arapongas,"Rua Irauna, 109, Parque Veneza",Receita,86701630,-23.400183,-51.445782,número,RUA IRAUNA,109,1
+ARA-028,G. D. Benevenuto Reciclagem,Arapongas,"Rua Fruxu Serrano, 23, Jardim Alto Da Boa Vista",Receita,86706761,-23.455399,-51.42857,número,RUA FRUXU SERRANO,23,1
+ARA-029,Gabriel Zanona Felizardo,Arapongas,"Rua Pavao, 2011, Centro",Receita,86700245,-23.393154,-51.426483,número,RUA PAVAO,2011,1
+ARA-030,Galuch Servicos Ltda,Arapongas,"Rua Guaratinga, 3815, Parque Industrial Ii",Receita,86703010,-23.393431,-51.424545,rua,RUA GUARATINGA,,47
+ARA-032,J Andrade de Souza Sucatas Ltda,Arapongas,"Rodovia Pr-218 Saida Para Astorga, S/N, Jardim Universitario",Receita,86702670,,,não achado,,,
+ARA-033,J N de Jesus Comercio de Reciclagens Ltda,Arapongas,"Rua Juriti, 1050, Vila Industrial",Receita,86706010,-23.423656,-51.424469,número,RUA JURITI,1050,1
+ARA-034,J a Q Teixeira Fidencio Arapongas,Arapongas,"Rua Batara, 43, Vila Bernardes",Receita,86705005,-23.414276,-51.426662,número,RUA BATARA,43,1
+ARA-035,L. a Coletas e Transportes (L . a Coletas e Transportes Ltda),Arapongas,"Rua Benterere, 541, Jardim Panorama",Receita,86708060,-23.409903,-51.449944,número aproximado,RUA BENTERERE,542,1
+ARA-036,Leplast Embalagens e Acessorios Ltda,Arapongas,"Rua Rouxinol, 6901, Parque Industrial Iv",Receita,86706418,-23.427946,-51.425941,rua,RUA ROUXINOL,,99
+ARA-037,M Galuch Servicos,Arapongas,"Rua Viuvinha Da Mata, 35, Vila Triangulo",Receita,86702598,-23.401161,-51.453934,número aproximado,RUA VIUVINHA DA MATA,29,1
+ARA-038,Mbm Comercio de Metais Ltda,Arapongas,"Rua Tangara, 960, Jardim Petropolis",Receita,86709045,-23.405699,-51.457603,número,AVENIDA TANGARA,960,1
+ARA-039,Metais Arapongas,Arapongas,"Rua Jurutau, 1285, Parque Industrial Ii",Receita,86703070,-23.392723,-51.427711,número,RUA JURUTAU,1285,1
+ARA-040,Multicoletas,Arapongas,"Rua Iratauá, 465, Vila Sampaio",Receita,86705542,-23.408514,-51.42276,número,RUA IRATAUA,465,1
+ARA-041,Natanael Bernardes de Almeida,Arapongas,"Rua Rouxinol, 2100, Jardim Do Cafe",Receita,86706198,-23.429432,-51.426064,número,RUA ROUXINOL,2100,1
+ARA-042,Ncm Residuos de Madeira e Maquinas (Ncm Residuos de Madeira e Comercio de Maquinas Ltda),Arapongas,"Rua Japu-Verde, 216, Jardim Petropolis",Receita,86709080,-23.408875,-51.459572,número,RUA JAPU VERDE,216,1
+ARA-044,Paulo Cesar de Faria & Cia Ltda,Arapongas,"Rua Saíra Militar, 1160, Jardim Paraná",Receita,86702859,-23.37715,-51.445465,número,RUA SAIRA MILITAR,1160,1
+ARA-046,Reciclamais Sucatas Comercio de Metais Ltda,Arapongas,"Distrito Campinho - Chacara Estoril, S/N, Campinho",Receita,86700970,,,não achado,,,
+ARA-048,Renovaplast Comercio de Artigos Plasticos Ltda,Arapongas,"Rua Uirapuru, 409, Centro",Receita,86701010,-23.413366,-51.434643,número,RUA UIRAPURU,409,1
+ARA-049,Rj Comercio de Sucatas Ltda,Arapongas,"Rua Gaturamo, 353, Jardim Primavera",Receita,86702001,-23.400766,-51.446861,número,AVENIDA GATURAMO,353,1
+ARA-050,Rmm Gestao Ambiental de Residuos Ltda,Arapongas,"Rua Urutau, 272, Vila Cascata",Receita,86701450,-23.403881,-51.436443,número,RUA URUTAU,272,1
+ARA-051,So Cacamba Jumbo,Arapongas,"Rua Drongo, 2034, Vila Sao Joao",Receita,86708300,-23.417196,-51.440319,número,RUA DRONGO,2034,1
+ARA-052,Sucanorte Comercio e Transporte de Reciclagem de Residuos Industriais Ltda,Arapongas,"Rua Biguatinga, 90, Jardim Primavera",Receita,86702430,-23.395208,-51.449459,número,RUA BIGUATINGA,90,2
+ARA-053,Tba Embalagens Industriais Ltda,Arapongas,"Rua Capitao De Coroa, 121, Parque Industrial Ii",Receita,86703296,-23.388227,-51.426556,número,RUA CAPITAO DE COROA,121,1
+ARA-054,Terra Verde Solucoes,Arapongas,"Sitio Sitio Santa Ana - Estrada Ponte Seca, Sn, Gleba Pirapo",Receita,86700970,,,não achado,,,
+ARA-056,"Zechel Metais, Transportes e Servicos Ltda",Arapongas,"Rua Jurutau, 2140, Parque Industrial Ii",Receita,86703070,-23.384935,-51.4235,número,RUA JURUTAU,2140,1
+ARA-057,Zechelrecicla Comercio de Metais Ltda,Arapongas,"Rua Tinguacu Parda, 420, Parque Industrial Araucaria",Receita,86703786,-23.370453,-51.418282,número,RUA TINGUACU PARDA,420,1
+CBR-001,Recicla Mais Sucatas Ltda,Cambira,"Avenida Italia, 140, Loteamento Sao Sebastiao",Receita,86890000,,,não achado,,,
+CBR-004,Ferro Velho Mundial,Cambira,"Rua B Populares, 12, Sete De Maio",Receita,86890000,,,não achado,,,
+CAM-006,Ipê Ambiental Ltda (Petifler),Cambé,"Rodovia Celso Garcia Cid, 1, Gleba Cacadores",Receita,86185520,-23.292786,-51.234699,rua,RODOVIA CELSO GARCIA CID,,45
+CAM-007,Prefeitura de Cambé: aterro sanitário,Cambé,"Estrada da Prata, km 6, zona rural",base,,-23.20129,-51.290379,sem número,ESTRADA DA PRATA,,9
+CAM-044,Agiliza Transportes de Cacambas (C Archanjo Transportes de Cacambas Ltda),Cambé,"Rua Andre Di Pietro, 195, Conjunto Residencial Roberto Conceicao",Receita,86183360,-23.273964,-51.260914,número,RUA ANDRE DI PIETRO,195,1
+CAM-045,Ambiental Comercio e Coleta de Residuos Ltda,Cambé,"Rua Rolandia, 355, Jardim Ana Eliza",Receita,86188310,-23.303585,-51.225822,número,RUA ROLANDIA,355,1
+CAM-046,C P Comercio de Vasilhames e Sucatas (Cezar Pizaia Ltda),Cambé,"Rua Jose Carlos Mufatto, 2990, Jardim Riviera",Receita,86187025,-23.310688,-51.218147,rua,RUA JOSE CARLOS MUFATTO,,7
+CAM-047,C.A.M. Sucatas Ltda,Cambé,"Avenida Brasil, 1821, Vila Salome",Receita,86192000,-23.294716,-51.277176,número aproximado,AVENIDA BRASIL,1818,1
+CAM-048,Cacamba Legal,Cambé,"Avenida Fabiano Dias Vector, 393, Chácara Santa Maria",Receita,86189000,-23.305666,-51.252483,rua,AVENIDA FABIANO DIAS VECTOR,,33
+CAM-051,Coopermarli,Cambé,"Rua Da Esperanca, 3122, Jardim Do Cafe 2",Receita,86186351,-23.300245,-51.251575,número aproximado,ESTRADA DA ESPERANCA,3120,1
+CAM-053,Dedique Cacambas (Dedique Locacao de Cacambas Ltda),Cambé,"Rua Rio Parana, 168, Jardim Do Cafe",Receita,86185300,-23.291502,-51.240875,número,RUA RIO PARANA,168,1
+CAM-054,F. J. F. Solucoes Ambientais,Cambé,"Rua Jose Carlos Mufatto, 3282, Jardim Riviera",Receita,86187025,-23.310688,-51.218147,rua,RUA JOSE CARLOS MUFATTO,,7
+CAM-055,Ferro Velho Daniel,Cambé,"Rua Roberto Romanelli, 3595, Jardim Riviera",Receita,86187015,-23.311226,-51.216793,número,RUA ROBERTO ROMANELLI,3595,1
+CAM-056,Lp Viva Melhor (Cooperativa de Reciclagem Viva Melhor),Cambé,"Avenida Pedro Viriato Parigot De Souza, 2270, Jardim Bella Vida",Receita,86186020,-23.298613,-51.237511,rua,AVENIDA PEDRO VIRIATO PARIGOT DE SOUZA,,53
+CAM-057,Mccplast (Fujii Plast Industria e Comercio de Plasticos Ltda),Cambé,"Rua Roberto Romanelli, 405, Jardim Riviera",Receita,86187015,-23.308327,-51.219791,rua,RUA ROBERTO ROMANELLI,,65
+CAM-058,Mfplast Industria e Comercio de Plasticos Ltda,Cambé,"Rua Dezenove De Novembro, 23, Jardim Uniao",Receita,86185610,-23.282347,-51.240704,número,RUA DEZENOVE DE NOVEMBRO,23,1
+CAM-060,Robson Fernandes Locacao de Maquinas e Equipamentos,Cambé,"Avenida Roberto Conceicao, 1072-A, Lotes E Chacaras",Receita,86192550,-23.281624,-51.262051,número,AVENIDA ROBERTO CONCEICAO,1072,1
+CAM-062,So Cacambas,Cambé,"Rua Rio Parana, 168, Jardim Do Cafe",Receita,86185300,-23.291502,-51.240875,número,RUA RIO PARANA,168,1
+CAM-063,Xavantes Aluminios (Metais Xavantes Ltda),Cambé,"Rua Edesio Zerbeto, 85, Jardim Tupi",Receita,86181337,-23.275665,-51.263523,número aproximado,RUA EDESIO ZERBETO,95,1
+IBI-001,Adalberto Kazuo Godoi (MEI),Ibiporã,,base,,,,sem endereço,,,
+IBI-015,Simone Teixeira de Oliveira Batista,Ibiporã,"Rua Rua Primavera, 15, Res Do Lago I",Receita,86200000,-23.27947,-51.056175,número aproximado,RUA PRIMAVERA,18,1
+IBI-017,Rafael Cadimo Marques de Lima,Ibiporã,"Rua Joao Marques De Nobrega, 217, Parque Industrial Iv",Receita,86200000,-23.28684,-51.082108,número,RUA JOAO MARQUES NOBREGA,217,1
+IBI-018,Sergio Lopes Pereira (MEI),Ibiporã,"Rua Estevan Gomes Ribeiro, 80, Setor 5",Receita,86200740,-23.264553,-51.042778,número,RUA ESTEVAM GOMES RIBEIRO,80,1
+IBI-042,Associacao de Trabalho dos Catadores de Materiais Reciclaveis e Reutilizaveis de Ibipora,Ibiporã,"Rua Monjolinho, 55, Conj. Lourenco Bacarin",Receita,86200000,-23.271717,-51.038029,número,RUA MONJOLINHO,55,1
+IBI-043,Brasil Sustentabilidade & Gestao de Residuos Ltda,Ibiporã,"Avenida Parana, 1401, Jardim Zanoni",Receita,86200000,-23.264023,-51.034851,número,AVENIDA PARANA,1401,1
+IBI-044,E M Teixeira Ltda,Ibiporã,"Rua Ronat Walter Sodre, 1530, Parque Industrial Ii",Receita,86200000,-23.280312,-51.068996,número,RUA RONAT WALTER SODRE,1530,1
+IBI-045,Guna Industria de Materiais Plasticos,Ibiporã,"Rua Luiz Carlos Zani, 299, Parque Industrial C",Receita,86200000,-23.275665,-51.058765,número,RUA LUIZ CARLOS ZANI,299,1
+IBI-046,Jakob Industria e Comercio de Metais Ltda,Ibiporã,"Rua Jose Ademir Zago Filho, 153, Pq. Industrial V",Receita,86200000,-23.294182,-51.091335,número,RUA JOSE ADEMIR ZAGO FILHO,153,1
+IBI-047,Lapaza Empreendimentos Ltda,Ibiporã,"Rua 19 De Dezembro, 2.335, Saida Para Sertanopolis",Receita,86200000,,,não achado,,,
+IBI-049,Nor Materiais e Embalagens Plasticas,Ibiporã,"Rua Luiz Carlos Zani, 299, Parque Industrial Castelo Branco",Receita,86200000,-23.275665,-51.058765,número,RUA LUIZ CARLOS ZANI,299,1
+IBI-050,Ps Recuperadora de Plasticos,Ibiporã,"Rua Santa Ana, 77, Jardim Santa Paula",Receita,86200000,-23.288099,-51.07613,número,AVENIDA SANTA ANA,77,1
+IBI-051,Reciclo Produtos Plasticos (Reciclo Industria de Produtos Plasticos Ltda),Ibiporã,"Rua Luiz Carlos Zani, 299, Pq Industrial Castelo Branco",Receita,86200000,-23.275665,-51.058765,número,RUA LUIZ CARLOS ZANI,299,1
+IBI-052,Rr Brasil Materiais Plasticos Ltda,Ibiporã,"Rua Luis Carlos Zani, 3579, Parque Industrial V",Receita,86200000,-23.286287,-51.074581,rua,RUA LUIZ CARLOS ZANI,,55
+IBI-053,Shelley Candido dos Santos,Ibiporã,"Rua Ilha Do Governador, Sn, Setor 2",Receita,86204156,-23.29283,-51.063568,sem número,RUA ILHA DO GOVERNADOR,,3
+IBI-054,Zanoni Industria e Comercio de Materiais Plasticos Ltda,Ibiporã,"Rua Luiz Carlos Zani, 299, Pq Industrial C",Receita,86200000,-23.275665,-51.058765,número,RUA LUIZ CARLOS ZANI,299,1
+JDS-001,Antonino Deposito de Materiais Reciclaveis,Jandaia do Sul,"Rua Guerino Barbieri, 51, Domingos Massa",Receita,86900000,,,não achado,,,
+JDS-002,Ascamar (Associacao dos Agentes Ambientais Catadores de Materiais Reciclaveis de Jandaia do Sul Pr),Jandaia do Sul,"Estrada Caminho Das Uvas - Km 2,5, Sn, Km - 25",Receita,86900000,,,não achado,,,
+JDS-003,Gl Metais (Silva Industria e Comercio de Metais Ltda),Jandaia do Sul,"Rodovia Br 376, 203, Vila Paiao",Receita,86900000,,,não achado,,,
+JDS-004,Lavimetais,Jandaia do Sul,"Rodovia Br 376, 203, Vila Paião",Receita,86900000,,,não achado,,,
+JDS-005,M. D. Metais,Jandaia do Sul,"Rodovia Br 376, 201, Vila Paiao",Receita,86900000,,,não achado,,,
+JDS-006,Mgc Servicos e Recuperacao de Plasticos Ltda,Jandaia do Sul,"Rodovia Br 376, 205, Vila Paiao",Receita,86900000,,,não achado,,,
+JDS-007,Nino Sucatas,Jandaia do Sul,"Rodovia Br 376, Sn, Gleba Dourados, Chacara Nino",Receita,86900000,,,não achado,,,
+JDS-008,Nino Sucatas (Aj Industria e Comercio de Plasticos Ltda),Jandaia do Sul,"Rodovia Br 376 Km 217, 380, Parque Industrial",Receita,86900000,,,não achado,,,
+JDS-009,Nino Sucatas e Papelao Ltda,Jandaia do Sul,"Rua Ildefonso Maioli, 54, Parque Industrial Domingos Massa",Receita,86900000,,,não achado,,,
+JDS-010,Parana Recicla (Ls Metais Nobres Ltda),Jandaia do Sul,"Avenida Tancredo Neves, 700, Centro",Receita,86900000,-23.162767,-49.98679,rua,AVENIDA TANCREDO NEVES,,13
+JDS-011,Wp Logistica Reversa (C.G.R.S. Centro de Gerenciamento de Residuos Solidos Ltda),Jandaia do Sul,"Rua Guerino Barbieri, 35, Parque Industrial Domingos Massa",Receita,86901406,,,não achado,,,
+LDA-135,AM Usinas Londrina (Aranda de Matos Tratamento de Resíduos e Geração de Energia),Londrina,"Rua Alabastro, 63, CEP 86030-160",base,,-23.293961,-51.136112,rua,RUA ALABASTRO,,19
+LDA-325,Willian Mello (MEI),Londrina,,base,,,,sem endereço,,,
+LDA-388,100 Entulhos Londrina (Scaramal & Bertoncelli Ltda),Londrina,"Travessa Belém, 106, Centro",Receita,86026460,-23.30356,-51.163952,número,RUA BELEM,106,1
+LDA-389,Daniel Arlindo,Londrina,"Rua Erenilda Maria De Jesus, 135, Franciscato",Receita,86043220,-23.372005,-51.134651,número,RUA ERENILDA MARIA DE JESUS,135,1
+LDA-390,Luis Carlos Marques de Souza,Londrina,"Rua Izidio Frederico Brito, 815, Conjunto Habitacional Maria Cecilia Serrano De Oli",Receita,86085010,-23.248425,-51.147038,número,RUA IZIDIO FREDERICO BRITO,815,1
+LDA-391,A Impecavel Desentupidora,Londrina,"Rua Luiz Betti, 70, Jardim Marissol",Receita,86030490,-23.293877,-51.123142,número aproximado,RUA LUIZ BETTI,60,1
+LDA-393,A Perez Comercio de Papeis Usados (Perez Comercio de Papeis Usados Ltda),Londrina,"Rua Jose Da Silva, 80, Jardim Taroba",Receita,86042300,-23.363514,-51.146221,número,RUA JOSE DA SILVA,80,1
+LDA-394,A.L.B. Fernandes Reciclagem Ltda,Londrina,"Rua Vicente Poletti, 650, Gleba Lindoia (Rui Barbosa)",Receita,86031740,-23.281193,-51.10759,número,RUA VICENTE POLETTI,650,1
+LDA-395,Adriana Maria Andrade dos Santos,Londrina,"Avenida Guilherme De Almeida, 1.427, Pq. Ouro Branco",Receita,86042001,-23.35763,-51.149906,número aproximado,AVENIDA GUILHERME DE ALMEIDA,15,1
+LDA-396,Alianca Metais,Londrina,"Avenida Saul Elkind, 4573, Jardim Continental",Receita,86082000,-23.261084,-51.179424,número,AVENIDA SAUL ELKIND,4573,1
+LDA-397,All Ecology Ambiental Ltda,Londrina,"Rodovia Celso Garcia, Pr 323, Distrito Da Warta",Receita,86105000,-23.182388,-51.18281,sem número,RODOVIA CELSO GARCIA,,2
+LDA-398,Arena Metais,Londrina,"Rodovia Carlos Joao Strass, 451, Parque Industrial Alicante",Receita,86087350,-23.289906,-51.148121,número,RODOVIA CARLOS JOAO STRASS,451,1
+LDA-399,Aterrando Terraplenagem (E Basilio de Oliveira e Oliveira Ltda),Londrina,"Rua Maria Lucia Da Paz, 333, Gleba Fazenda Palhano",Receita,86050470,-23.333672,-51.181179,número,RUA MARIA LUCIA DA PAZ,333,1
+LDA-400,Auto Ferro Velho Brasilia Ltda,Londrina,"Avenida Brasilia, 1912, Rodocentro",Receita,86070020,-23.292915,-51.181808,rua,AVENIDA BRASILIA,,95
+LDA-401,Avs Coleta de Oleo (A.V.S Coleta de Oleo Vegetal Usado Ltda),Londrina,"Rua Maria Irene Vicentini Theodoro, 65, Santa Mônica",Receita,86079350,-23.288713,-51.157677,número,RUA MARIA IRENE VICENTINI THEODORO,65,1
+LDA-402,Band Metais e Ferro Velho Ltda,Londrina,"Rua Andre Buck, 890, Jardim Padovani",Receita,86081585,-23.269352,-51.19838,número,RUA ANDRE BUCK,890,1
+LDA-403,Betel Ambiental Comercio de Sucatas,Londrina,"Rua Antonio Piovesan, 215, Parque Industrial Betel",Receita,86075142,-23.291088,-51.171207,número aproximado,RUA ANTONIO PIOVESAN,220,1
+LDA-404,Bl Terraplanagem e Transportes de Residuos,Londrina,"Rua Ida Postalli Victorelli, 506, Conjunto Cafezal 1",Receita,86049060,-23.373066,-51.152042,número,RUA IDA POSTALLI VICTORELLI,506,1
+LDA-405,C.B. Werneck & Cia Ltda,Londrina,"Rodovia Joao Costa Melchiades, S/N, Selva",Receita,86108000,-23.420082,-51.122044,sem número,RODOVIA JOAO COSTA MELCHIADES,,15
+LDA-406,Cobrao Comercio de Sucata de Metais Ltda,Londrina,"Rua Tefe, 287, Vila Nova",Receita,86025360,-23.300774,-51.163654,número,RUA TEFE,287,1
+LDA-407,Comercio de Sucatas Wj Ltda,Londrina,"Rua Santa Terezinha, 415, Vila Santa Terezinha",Receita,86027620,-23.307276,-51.142433,número,RUA SANTA TEREZINHA,415,1
+LDA-408,Construrban Logistica Ambiental Ltda,Londrina,"Rodovia Joao Alves Da Rocha Loures, S/N, Distrito Maravilha",Receita,86110000,-23.355801,-51.134117,sem número,RODOVIA JOAO ALVES DA ROCHA LOURES,,52
+LDA-412,Coopersucata,Londrina,"Rua Ney Jose De Oliveira Machado, 400, Parque Industrial Buena Vista",Receita,86032010,-23.289486,-51.096409,número aproximado,RUA NEY JOSE DE OLIVEIRA MACHADO,420,1
+LDA-413,D.C. Pereira Transportes (Trans Entulho Ltda),Londrina,"Rua Fermino Da Silva, 79, Jardim Do Leste",Receita,86037815,-23.319561,-51.117371,número,RUA FERMINO DA SILVA,79,1
+LDA-414,Desentupidora Barateira (Rrsantos Limpeza Tecnica Ltda),Londrina,"Avenida Presidente Castelo Branco, 570, Jardim Presidente",Receita,86061335,-23.316166,-51.18293,número,AVENIDA PRESIDENTE CASTELO BRANCO,570,1
+LDA-415,Desentupidora Kairos (Kairos Desentupidora Ltda),Londrina,"Rua Ernesto Serra, 451, Jardim Tropical",Receita,86087645,-23.275028,-51.148495,número aproximado,RUA ERNESTO SERRA,455,1
+LDA-418,Ecosul Londrina Ltda,Londrina,"Rodovia Carlos Joao Strass, 775, Parque Industrial Alicante",Receita,86087350,-23.286861,-51.147812,número aproximado,RODOVIA CARLOS JOAO STRASS,780,1
+LDA-419,Equilibrio Ambiental,Londrina,"Rua Quata, 698, Jd Champagnat",Receita,86062580,-23.313871,-51.187641,número aproximado,RUA QUATA,695,1
+LDA-420,Estrella Dedetizacao e Desentupidora Ltda,Londrina,"Rua Nicolina Sarmento De Paula, 383, Jardim Athenas",Receita,86082007,,,não achado,,,
+LDA-421,Ferro Velho Batista Ltda em Recuperacao Judicial,Londrina,"Avenida Brasilia, 8655, Lindoia",Receita,86031770,-23.293322,-51.111324,número,AVENIDA BRASILIA,8655,1
+LDA-422,Ferro Velho Gralha Azul (Silvano Aparecido de Angelo Ltda),Londrina,"Rua Eurico Hummig, 405, Gleba Fazenda Palhano",Receita,86050464,-23.331242,-51.179596,número,RUA EURICO HUMMIG,405,1
+LDA-423,Filipe Lourenco Bentlin Transporte,Londrina,"Avenida Nassim Jabur, 145, Paulista",Receita,86079050,-23.292555,-51.162964,número,AVENIDA NASSIM JABUR,145,1
+LDA-424,"G&s Transporte, Logistica e Locação de Máquinas e Equipamentos Ltda",Londrina,"Avenida Doutor Francisco Xavier Toda, 725, Cilo 3",Receita,86072410,-23.281199,-51.209476,número,AVENIDA DOUTOR FRANCISCO XAVIER TODA,725,1
+LDA-425,Gd 7 Sucatas (Gd 7 Comercio de Artigos Usados Ltda),Londrina,"Avenida Alexandre Santoro, 590, Alto Da Boa Vista",Receita,86083295,-23.262506,-51.169384,número,AVENIDA ALEXANDRE SANTORO,590,1
+LDA-426,Gladiador Cacambas Ltda,Londrina,"Avenida Bento Amaral Monteiro, 1691, Jardim Strass",Receita,86084830,-23.248014,-51.149292,número,AVENIDA BENTO AMARAL MONTEIRO,1691,1
+LDA-427,Gransteel Comercio de Metais Ltda,Londrina,"Rua Anibal Domingos Pires, 457, Jardim Sao Tomas",Receita,86073620,-23.287067,-51.185169,número,RUA ANIBAL DOMINGOS PIRES,457,1
+LDA-428,Hidrex Desentupidora Ltda,Londrina,"Rua Francisco Marques De Oliveira, 1474, Joao Paz",Receita,86087030,-23.271568,-51.142353,número,RUA FRANCISCO MARQUES DE OLIVEIRA,1474,1
+LDA-429,Hidrotech Desentupimento e Soluções Ambientais Ltda,Londrina,"Rua Érico Brehmer, 156, Heimtal",Receita,86084080,-23.249983,-51.15773,número,RUA ERICO BREHMER,156,1
+LDA-431,Imperio Ambiental,Londrina,"Avenida Giocondo Maturi, 945, Jardim Maria Celina",Receita,86081542,-23.266932,-51.200058,número,AVENIDA GIOCONDO MATURI,945,1
+LDA-432,Isa Ambiental,Londrina,"Avenida Odilon Borges De Carvalho, 355, Shangri-Lá",Receita,86070090,-23.296715,-51.176762,número,AVENIDA ODILON BORGES DE CARVALHO,355,1
+LDA-435,Joao Leonardo dos Santos,Londrina,"Avenida Guilherme De Almeida, 1.415, Pq. Ouro Branco",Receita,86042001,-23.35763,-51.149906,número aproximado,AVENIDA GUILHERME DE ALMEIDA,15,1
+LDA-436,Js Metais,Londrina,"Rua Cristovao Cardoso De Barros, 575, Jardim Novo Sabara",Receita,86066040,-23.312742,-51.209724,número aproximado,RUA CRISTOVAO CARDOSO DE BARROS,577,1
+LDA-437,Jv Paletes e Reciclagem Ltda,Londrina,"Avenida Serra Da Esperança, 887, Bandeirantes",Receita,86065090,-23.303797,-51.200958,número aproximado,AVENIDA SERRA DA ESPERANCA,882,1
+LDA-440,Lig Cacambas (V.C. Cacambas Ltda),Londrina,"Rua Capitao Jacy Da Silva Pinheiros, 1405, Cilo 3",Receita,86073050,-23.280873,-51.210135,rua,RUA CAPITAO JACY DA SILVA PINHEIROS,,8
+LDA-441,Lira Eps Reciclagem,Londrina,"Rua Eurico Hummig, 280, Gleba Fazenda Palhano",Receita,86050464,-23.333199,-51.179108,número,RUA EURICO HUMMIG,280,1
+LDA-442,Londri Verde Ambiental,Londrina,"Rua Cláudia Rizzi, 165, Coliseu",Receita,86076030,-23.287218,-51.175034,número,RUA CLAUDIA RIZZI,165,1
+LDA-443,Londrimetais,Londrina,"Rua Dolores Peralta, 116, Waldemar Hauer",Receita,86030270,-23.2934,-51.137573,número,RUA DOLORES PERALTA,116,1
+LDA-444,Londrimetais Sucatas Ltda,Londrina,"Rua Dolores Peralta, 116, Waldemar Hauer",Receita,86030270,-23.2934,-51.137573,número,RUA DOLORES PERALTA,116,1
+LDA-446,Maxflux Desentupidora Ltda,Londrina,"Rua Diamante, 239, Ideal",Receita,86030030,-23.301104,-51.137512,número,RUA DIAMANTE,239,1
+LDA-447,Maxiligas Industria e Comercio de Metais Ltda,Londrina,"Rua Fernando De Noronha, 956, Centro",Receita,86060410,-23.307655,-51.171963,número,RUA FERNANDO DE NORONHA,956,1
+LDA-448,Metalvale Comercio de Residuos e Servicos Ambientais Ltda,Londrina,"Avenida Brasilia, 8455, Lindoia",Receita,86031770,-23.293928,-51.114349,número aproximado,AVENIDA BRASILIA,8452,1
+LDA-449,Monteiro Aparas Ltda,Londrina,"Rua Deputado Nilson Ribas, 691, Bancários",Receita,86062090,-23.305956,-51.184803,número,RUA DEPUTADO NILSON RIBAS,691,1
+LDA-450,Msplast Industria e Comercio de Polimeros Reciclados Ltda,Londrina,"Rua Dalva Passi Silvério, 175, Estância Dlaville",Receita,86068228,,,não achado,,,
+LDA-451,Neriah Dedetizadora e Desentupidora Ltda,Londrina,"Avenida Rubiacea, 1511, Conjunto Cafe",Receita,86081280,,,não achado,,,
+LDA-452,Nortesul Comercio de Sucatas Ltda,Londrina,"Avenida Antônio Capello, 727, Conjunto Santa Rita 6",Receita,86072390,-23.283831,-51.206779,número,AVENIDA ANTONIO CAPELLO,727,1
+LDA-453,Paulo Pereira Reciclagem Ltda,Londrina,"Rua Rio Grande Do Norte, 818, Centro",Receita,86026490,-23.306549,-51.157078,número,RUA RIO GRANDE DO NORTE,818,1
+LDA-454,Pblon Reciclagem e Metais,Londrina,"Rua Araçatuba, 580, Amaro",Receita,86062340,-23.304529,-51.191013,número,RUA ARACATUBA,580,1
+LDA-456,Pl Transportes de Residuos e Terraplanagem,Londrina,"Rua João Dale Vedove, 87, Cafezal",Receita,86045510,-23.370975,-51.160007,número,RUA JOAO DALE VEDOVE,87,1
+LDA-457,Plasticos Brasilon (Lombarde & Cia Ltda),Londrina,"Estrada Da Pedreira Pavilon//Urbalon, Km 1.6, 02, Gleba Primavera",Receita,86010980,,,não achado,,,
+LDA-458,Plastini Recuperadora de Materiais Plasticos Ltda,Londrina,"Rua Luiz Betti, 188, Jardim Marissol",Receita,86030490,-23.294817,-51.122856,número,RUA LUIZ BETTI,188,1
+LDA-459,Plastini Recuperadora de Materiais Plasticos Ltda,Londrina,"Rua Antonio Ruivo Duarte, 217, Jardim Marissol",Receita,86030497,-23.294973,-51.120831,número,RUA ANTONIO RUIVO DUARTE,217,1
+LDA-460,Polako Metais (Ede Carlos da Silva & Cia Ltda),Londrina,"Rua Wladimir Revenski, 44, Monte Belo",Receita,86041410,-23.354824,-51.141949,número,RUA WLADIMIR REVENSKI,44,1
+LDA-461,R Lombarde Plasticos Ltda,Londrina,"Rua Josefina Padovan, 320, Parque Industrial Buena Vista",Receita,86032040,-23.28746,-51.097443,número,RUA JOSEFINA PADOVAN,320,1
+LDA-462,Recicla Eletronicos,Londrina,"Rua João Rezende Filho, 32, Jardim Europa",Receita,86043720,-23.372534,-51.125908,número,RUA JOAO REZENDE FILHO,32,1
+LDA-463,Recimag Industria e Comercio de Embalagens Ltda,Londrina,"Rua Caetano Vicentini, 630, Jardim Italia",Receita,86079340,-23.283272,-51.155796,número,RUA CAETANO VICENTINI,630,1
+LDA-464,Republica da Sucata Comercio de Sucatas Ltda,Londrina,"Avenida Brasilia, 1401, Jd Shangri-La - B",Receita,86070020,-23.292582,-51.181854,número,AVENIDA BRASILIA,1401,1
+LDA-465,Revita Engenharia S.A.,Londrina,"Rodovia Pr 218 Km 176, S/N, Distrito Maravilha",Receita,86110000,,,não achado,,,
+LDA-466,Rodrigo Jose Fiuza,Londrina,"Avenida Mario Roberto Gneco, 360, Jardim Tropical",Receita,86087647,-23.276514,-51.145592,número,AVENIDA MARIO ROBERTO GNECO,360,1
+LDA-467,Rr Sucatas Ltda,Londrina,"Rua Alcino Carneiro Ribas, 90, Jardim Burle Marx",Receita,86047720,-23.348499,-51.164993,número,RUA ALCINO CARNEIRO RIBAS,90,1
+LDA-468,S.C. Reciclagem (Cleiton Carlos Leite),Londrina,"Rua Andre Gallo, 110, Vale Dos Tucanos",Receita,86046540,-23.351891,-51.149925,número,RUA ANDRE GALLO,110,1
+LDA-469,Sallve Ambiental Ltda,Londrina,"Avenida Saul Elkind, 4573, Conjunto Vivi Xavier",Receita,86082000,-23.261084,-51.179424,número,AVENIDA SAUL ELKIND,4573,1
+LDA-470,Soares Cacamba e Terraplenagem Ltda,Londrina,"Rua Jose Daniel Kiellander, 290, Parque Presidente Vargas",Receita,86083620,-23.270939,-51.166569,número aproximado,RUA JOSE DANIEL KIELLANDER,280,1
+LDA-471,Sos Cacambas,Londrina,"Rua Fermino Da Silva, 79, Jardim Do Leste",Receita,86037815,-23.319561,-51.117371,número,RUA FERMINO DA SILVA,79,1
+LDA-472,Sos Moreira Desentupidora e Oficina Mecanica Ltda,Londrina,"Avenida Jules Verne, 1420, Parque Industrial Cacique",Receita,86072405,-23.284693,-51.211578,número aproximado,AVENIDA JULES VERNE,1390,1
+LDA-473,Tem Tem Pneus,Londrina,"Avenida Laranjeiras, 276, Marumbi",Receita,86035090,-23.313961,-51.137054,número,AVENIDA LARANJEIRAS,276,1
+LDA-474,Tubarao Cacambas (R F Quilis Ltda),Londrina,"Rua Pedra Verde, 231, Jardim Ideal",Receita,86030040,-23.300762,-51.136662,número aproximado,RUA PEDRA VERDE,232,1
+LDA-475,Vergoti Comercio de Metais Ltda,Londrina,"Rua Ivai, 521, Vila Paraizo",Receita,86025270,-23.297064,-51.166401,número,RUA IVAI,521,1
+LDA-476,Vergoti Comercio de Metais Ltda,Londrina,"Rua Ivai, 565, Vila Paraiso",Receita,86025440,-23.296703,-51.166283,número aproximado,RUA IVAI,564,1
+LDA-477,Vigor Sucatas Ltda,Londrina,"Rua Gralha-Azul, 485, Waldemar Hauer",Receita,86030450,-23.290499,-51.12545,número,RUA GRALHA AZUL,485,1
+LDA-478,Volpe Ambiental,Londrina,"Avenida Antonio Capello, 827, Conjunto Santa Rita 6",Receita,86072390,-23.283169,-51.206627,número,AVENIDA ANTONIO CAPELLO,827,1
+LDA-479,Zandona Cacambas Ltda,Londrina,"Avenida Antonio Capello, 623 B, Conjunto Santa Rita 6",Receita,86072390,-23.284906,-51.207012,número,AVENIDA ANTONIO CAPELLO,623,1
+MGI-024,A T Martins Sucatas Ltda,Mandaguari,"Rua Santos Dumont, 1015, Jardim Esplanada",Receita,86975000,-23.519533,-51.684479,número,RUA SANTOS DUMONT,1015,1
+MGI-025,Ademir Zachia & Cia Ltda,Mandaguari,"Rua Tadaske Utiume, 97, Pq Indl I",Receita,86975000,,,não achado,,,
+MGI-026,Cacambas Mandaguari,Mandaguari,"Rua Vicente Ribeiro Chagas, 427, Jardim Boa Vista",Receita,86975000,,,não achado,,,
+MGI-027,Edu Borrachas (A e Rodrigues Borrachas Ltda),Mandaguari,"Rua Pedro Alves Madeira, 140, Parque Industrial I",Receita,86975000,-23.514555,-51.690903,número aproximado,RUA PEDRO ALVES MADEIRA,142,1
+MGI-028,Kavuco Tyres (R M da Silva Comercio de Pneus Ltda),Mandaguari,"Rua Avenida Das Industrias, 292, Parque Industrial I - Abilio Pereira Nunes",Receita,86975000,-23.515842,-51.69075,número aproximado,AVENIDA DAS INDUSTRIAS,290,1
+MGI-029,Limpida Ambiental,Mandaguari,"Rua Amabile Vasques Rodrigues, 3993, Vila Dizolina",Receita,86975000,,,não achado,,,
+MGI-030,Ll Reciclagem de Pneus e Transporte (Irmaos Silva Reciclagem e Art. de Borracha Ltda),Mandaguari,"Avenida Das Industrias, 920, Parque Industrial I - Abilio Pereira Nunes",Receita,86975000,-23.514975,-51.695683,número,AVENIDA DAS INDUSTRIAS,920,1
+MGI-031,M M J Transportes e Servicos (M M J Transportes e Prestacao de Servicos Ltda),Mandaguari,"Rua Zacarias De Vasconcelos, 2615, Parque Industrial I - Abilio Pereira Nunes",Receita,86975000,-23.519005,-51.676682,rua,RUA ZACARIAS DE VASCONCELOS,,245
+MGI-032,Mbp Borrachas e Pneu (Oliveira Borrachas Ltda),Mandaguari,"Rua Jarmes Estacio Dutra, 204, Parque Industrial Iii",Receita,86975000,,,não achado,,,
+MGI-033,Sbr Borrachas (Sbr Comercio de Borrachas e Residuos Industriais Ltda),Mandaguari,"Rua Joao Do Pulo, 141, Parque Indl I - Abilio Pereira Nunes",Receita,86975000,-23.514418,-51.686546,número,RUA JOAO DO PULO,141,1
+MGI-034,Silvati Gomes & Giannini Compostagem e Fertilizantes (Silvati e Gomes Compostagem e Fertilizantes Ltda),Mandaguari,"Estrada Estrada Dourados Km 02, Sn, Gleba Ribeirao Do Dourado",Receita,86975000,,,não achado,,,
+MGI-035,Tikin Pneus (Tj Alves Borrachas Ltda),Mandaguari,"Rua Antonio Domingues Freire, 670, Gleba Patrimonio Mandaguari",Receita,86975000,-23.522491,-51.693981,número,RUA ANTONIO DOMINGUES FREIRE,670,1
+MGI-036,Transk (K. R Transportes Ltda),Mandaguari,"Rua Pedro Alves Madeira, 140, Parque Industrial I",Receita,86975000,-23.514555,-51.690903,número aproximado,RUA PEDRO ALVES MADEIRA,142,1
+MGI-037,Visual (Frank Comercio de Sucata de Pneus Ltda),Mandaguari,"Rua Jose Zanardo, 66, Jardim Nova America",Receita,86975000,-23.52306,-51.694263,número,RUA JOSE ZANARDO,66,1
+MRV-004,Auto Fossa Hidrojato Marialva (Cpb Servicos Ltda),Marialva,"Rua Presidente Nereu Ramos, 580, Centro",Receita,86990000,-23.489531,-51.792805,número,RUA PRESIDENTE NEREU RAMOS,580,1
+MRV-005,Elias Pereira dos Santos Metais EPP,Marialva,"Rua Local, S/N, Patrimonio Alto Cafezal",Receita,86990000,,,não achado,,,
+MRV-006,Erlich Filho Recuperacao de Materiais Plasticos Ltda,Marialva,"Avenida Dr Eurico Dornelas De Barros, 592, Centro",Receita,86990000,,,não achado,,,
+MRV-008,Etiplasticos Ltda,Marialva,"Rua Honorato Severino, 148 A, Industrial Polessi",Receita,86990000,,,não achado,,,
+MRV-009,Ferro Velho Pulinopolis Ltda,Marialva,"Gleba Ribeirao Sarandi, S/N, Zona Rural",Receita,86990000,,,não achado,,,
+MRV-010,Inga Transportes (S. Altoe Transportes Ltda),Marialva,"Rua A, 270, Parque Industrial Jaloto",Receita,86990000,,,não achado,,,
+MRV-011,M.C. Comercio de Metais,Marialva,"Rua Anselmo M. T.  Mandadori, 82, Conjunto Joao Olimpio Da Rocha",Receita,86990000,,,não achado,,,
+MRV-012,Ps Silva Coletas Ltda,Marialva,"Rua Carlindo Abilio De Britto, 423, Lot. Luzia Megiato Silvestre",Receita,86990000,-23.481693,-51.815048,número,RUA CARLINDO ABILIO DE BRITTO,423,1
+MRV-013,R. Coleta Transportes,Marialva,"Rua Tieko Hamada, 621, Jardim Hamada",Receita,86990000,-23.491806,-51.807526,número,RUA TIEKO HAMADA,621,1
+MRV-014,Reciclaveis Zeferino Ltda,Marialva,"Rua B, 366, Parque Industrial Jaloto",Receita,86990000,,,não achado,,,
+MRV-016,Solução Locação e Remoção Ltda,Marialva,"Rua Carlindo Abilio De Britto, 471, Centro",Receita,86990000,-23.482145,-51.815067,número,RUA CARLINDO ABILIO DE BRITTO,471,1
+MRV-017,Ss Metais Ltda,Marialva,"Avenida Br 376, Km 113, S/N, Zona Rural",Receita,86990000,-23.467199,-51.827351,sem número,AVENIDA BR-376,,23
+MGA-257,Servioeste Soluções Ambientais Ltda,Maringá,"Estrada Pinguim, 814, Gleba Ribeirao Pinguim",Receita,87065573,-23.522783,-52.052334,número aproximado,AVENIDA PINGUIM,800,1
+MGA-258,Rodoviário Matsuda Ltda,Maringá,"Rodovia Pr 317, Km 02, Lote 326/339-A, S/N, Gleba Patr. Maringa",Receita,87065000,-23.436896,-51.977596,sem número,RODOVIA PR-317,,76
+MGA-259,Luvitec Comércio de Recicláveis e Serviços Eireli (Luvitec Comércio de Aparas),Maringá,"Avenida Pioneiro Victorio Marcon, 543, Parque Industrial",Receita,87065120,-23.459124,-52.00034,número aproximado,RUA PIONEIRO VICTORIO MARCON,564,1
+MGA-260,Transportadora Equador Ltda,Maringá,"Avenida Prefeito Sincler Sambatti, 8821, Jardim Universo",Receita,87060460,-23.450188,-51.90535,número,AVENIDA PREFEITO SINCLER SAMBATTI,8821,1
+MGA-261,MGR - Maringá Gerenciamento de Resíduos Ltda,Maringá,"Estrada Progresso, 710, Parque Industrial Bandeirantes",Receita,87070035,-23.430445,-51.990765,número,ESTRADA PROGRESSO,710,1
+MGA-262,Recicláveis Cidade Verde Ltda ME,Maringá,"Rua Dinerolli Labatut, 95, Jardim Nilza",Receita,87065170,-23.447845,-51.995583,número,RUA DINEROLLI LABATUT,95,1
+MGA-263,Hércules Transportes Rodoviário Ltda,Maringá,"Avenida Prefeito Sincler Sambatti, 7268, Jardim Ipanema",Receita,87053105,-23.453718,-51.908634,rua,AVENIDA PREFEITO SINCLER SAMBATTI,,145
+MGA-264,Transremar Coleta e Remoção de Resíduos Ltda - EPP,Maringá,"Avenida Joaquim Duarte Moleirinho, 5190, Jardim Cidade Moncoes",Receita,87060350,-23.468784,-51.941063,número,AVENIDA JOAQUIM DUARTE MOLEIRINHO,5190,1
+MGA-266,Simão & Feijó Ltda (Exclusiva Transportes),Maringá,"Rua Guarino Augusto Basseto, 586, Jd Alvorada",Receita,87035370,-23.386528,-51.909332,número,RUA PIONEIRO GUARINO AUGUSTO BASSETO,586,1
+MGA-267,Servioeste Paraná Tratamento Resíduos Ltda,Maringá,"Estrada Pinguim, 189, Gleba Ribeirao Pinguim",Receita,87065675,-23.467617,-51.988899,número aproximado,AVENIDA PINGUIM,199,1
+MGA-268,Reciclagem Santa Rosa Ltda,Maringá,"Avenida Julieta Dos Santos Pardini, 397, Parque Industrial",Receita,87069013,,,não achado,,,
+MGA-269,Transporte Rodoviário 1500 Ltda,Maringá,"Anel Viario Sincler Sambatti,Prefeito, 9170, Gleba Patrimonio Maringa",Receita,87055405,,,não achado,,,
+MGA-271,Echo Orgânica Ltda,Maringá,"Estrada Hiller, 128, Zona Rural",Receita,87001970,,,não achado,,,
+MGA-272,GV Loquetti Desentupidora Ltda (Desentupidora Hidrajato),Maringá,"Rua Pioneiro Salvador Kessa, 824, Jardim Reboucas",Receita,87083580,-23.380125,-51.966228,número aproximado,RUA PIONEIRO SALVADOR KESSA,833,1
+MGA-273,M.R.P. Bravo - Ambiental - ME,Maringá,"Rua Castro Alves, 889, Zona 06",Receita,87015440,-23.425106,-51.968822,número,RUA CASTRO ALVES,889,1
+MGA-276,Ecoimpacto Ambiental Ltda - EPP,Maringá,"Avenida Vereador Joao Batista Sanches, 696, Parque Industrial",Receita,87065130,-23.450636,-51.994705,número,AVENIDA VEREADOR JOAO BATISTA SANCHES,696,1
+MGA-277,GXS Ferro e Aço Ltda.,Maringá,"Avenida Marcelo Messias Busiquia, 768, Gleba Ribeirao Pinguim",Receita,87065006,-23.459613,-51.993826,rua,AVENIDA MARCELO MESSIAS BUSIQUIA,,4
+MGA-279,G3S Comércio e Indústria de Ferro e Aço Ltda,Maringá,"Rua Pioneiro Carlos Burian, 324, Parque Industrial",Receita,87065190,-23.453291,-51.992332,número aproximado,RUA PIONEIRO CARLOS BURIAN,309,1
+MGA-280,G3S Comércio e Indústria de Ferro e Aço Ltda,Maringá,"Rua Severo De Faria Franco, 70, Gleba Ribeirao Pinguim",base,,-23.46102,-51.914158,número,RUA SEVERO DE FARIA FRANCO,70,1
+MGA-282,Ideal Caçambas Ltda (Limpa Tudo),Maringá,"Rua Santa Edwiges, 305, Gleba Patrimonio Maringa",Receita,87065600,-23.441456,-51.986141,número,RUA SANTA EDWIRGES,305,1
+MGA-283,Renovace Brasil Tratamento de Resíduos Ltda,Maringá,"Estrada Guaiapo, 9172, Gleba Ribeirao Sarandi",Receita,87047774,-23.374357,-51.858727,número,AVENIDA GUAIAPO,9172,1
+MGA-284,Pires Limpeza Ambiental Eireli (Pires Ambiental),Maringá,"Rua Angelo Favaretto, 133, Jardim Paris",Receita,87083420,-23.384233,-51.950085,número,RUA ANGELO FAVARETTO,133,1
+MGA-285,Reciclagem Guaiapó Ltda,Maringá,"Avenida Guaiapo, 7949, Jardim Colina Verde",Receita,87043702,-23.401385,-51.87709,rua,AVENIDA GUAIAPO,,10
+MGA-286,Select Metais Eireli,Maringá,"Rua Rozina Daros Braido, 1500, Cidade Industrial Felizardo Meneguetti, Parque",Receita,87069004,,,não achado,,,
+MGA-287,Baesso - Transportes Ltda (Baesso Transportes),Maringá,"Avenida Prefeito Sincler Sambatti, 10089, Jardim Universo",Receita,87060460,-23.442904,-51.897732,número,AVENIDA PREFEITO SINCLER SAMBATTI,10089,1
+MGA-288,Alo Caçambas Ltda,Maringá,"Rua Pioneiro Olivar Freitas De Paiva, 122, Jardim Catedral",Receita,87053375,-23.458292,-51.915447,número,RUA PIONEIRO OLIVAR FREITAS DE PAIVA,122,1
+MGA-289,Destinare Gerenciamento de Resíduos Ltda,Maringá,"Rua Izaura Gamba Vitorino, 345, Parque Industrial",Receita,87065140,-23.452927,-52.001305,número,RUA IZAURA GAMBA VITORINO,345,1
+MGA-290,Gomes & Souza Alumínios Ltda (SM Alumínios),Maringá,"Rua Rozina Daros Braido, 1500, Cidade Industrial Felizardo Meneguetti, Parque",Receita,87069004,,,não achado,,,
+MGA-291,M.A.S.R. Comércio Atacadista de Produtos Recicláveis Ltda,Maringá,"Rua Joao Cardoso De Lima, 119, Jardim Nilza",Receita,87065150,-23.449253,-51.999638,número,RUA JOAO CARDOSO DE LIMA,119,1
+MGA-292,Centro de Reciclagem Eletrônica Ltda,Maringá,"Rua Gertrude Heck Fritzen,Pioneira, 7115, Gleba Ribeirao Pinguim",Receita,87055342,-23.455074,-51.908909,sem número,RUA PIONEIRA GERTRUDE HECK FRITZEN,,19
+MGA-293,Moro Soluções Ambientais Ltda,Maringá,"Rua Adalberto Sobrinho, 483, Subdivisao De Lote",Receita,87065100,,,não achado,,,
+MGA-295,Disk Entulho Cidade Verde Ltda,Maringá,"Avenida Francisco Sebrian Madrid, 117, Loteamento Madrid",Receita,87053515,-23.463884,-51.914684,número,AVENIDA FRANCISCO SEBRIAN MADRID,117,1
+MGA-296,Confiança Soluções e Logística Integrada Ltda,Maringá,"Rua Dinerolli Labatut, 126, Jardim Nilza",Receita,87065170,-23.448533,-51.997517,rua,RUA DINEROLLI LABATUT,,2
+MGA-297,Rubber Clean Reciclagem Ltda,Maringá,"Estrada Progresso, 934, Gleba Patrimônio Maringá",Receita,87070035,-23.430708,-51.990974,rua,ESTRADA PROGRESSO,,9
+MGA-298,Reino Caçambas Ltda,Maringá,"Rua Deodoro,Marechal, 530, Zona  07",Receita,87030020,-23.416103,-51.929661,sem número,RUA MARECHAL DEODORO,,103
+MGA-299,Transportadora Batista Duarte Ltda,Maringá,"Avenida Advogado Horacio Raccanello Filho, 5570, Zona 01",Receita,87020035,-23.418072,-51.935589,número,AVENIDA ADVOGADO HORACIO RACCANELLO FILHO,5570,1
+MGA-304,Ambipar Environmental Glass Cullet Recycling,Maringá,"Anel Viario Sincler Sambatti,Prefeito, 5128, Gleba Ribeirao Pinguim",Receita,87060460,,,não achado,,,
+MGA-307,Kopp Comercial de Ferro Velho,Maringá,"Rodovia Br-376, 11699, Km 130",Receita,87070610,-23.409231,-51.988979,número,AVENIDA BR-376,11699,1
+MGA-361,Ivo Prado,Maringá,"Rua Pioneiro Targino Pereira Da Silva, 60, Jardim Porto Seguro",Receita,87055390,-23.450205,-51.903282,número,RUA PIONEIRO TARGINO PEREIRA DA SILVA,60,1
+MGA-362,A Coleta (Borges & Roman Ltda -me),Maringá,"Contorno Major Abelardo Jose Da Cruz, 3035, Conjunto Habitacional Requiao",Receita,87047426,-23.383854,-51.906868,rua,AVENIDA MAJOR ABELARDO JOSE DA CRUZ,,117
+MGA-363,A-ws Ambiental e Sustentabilidade Ltda,Maringá,"Rua Gertrude Heck Fritzen,Pioneira, 4273, Jardim Universo",Receita,87060465,-23.458319,-51.938034,sem número,RUA PIONEIRA GERTRUDE HECK FRITZEN,,33
+MGA-364,Acoleta,Maringá,"Rua Manoel Prudencio De Brito, 161, Gleba Patrimonio Maringa",Receita,87070050,-23.422791,-51.977165,número aproximado,RUA MANOEL PRUDENCIO DE BRITO,170,1
+MGA-365,Aero Auto Fossa e Desentupidora (Auto Fossa e Desentupidora Ltda),Maringá,"Rua Antonio Octavio Scramim, 1482, Zona 06",Receita,87015490,-23.42358,-51.961002,número,RUA ANTONIO OCTAVIO SCRAMIM,1482,1
+MGA-366,Agiliza Rua Limpa,Maringá,"Avenida Tiradentes, 84, Zona 01",Receita,87013260,-23.425625,-51.933895,número,AVENIDA TIRADENTES,84,1
+MGA-367,Aguia Azul- Nogarotto Cacambas Ltda,Maringá,"Rua Rodolfo Cremm, 5134, Jardim Colina Verde",Receita,87043700,-23.391832,-51.891457,número,RUA RODOLFO CREMM,5134,1
+MGA-369,Alltech Engenharia Ambiental e Ocupacional (Alltech Ocupacional Seg. do Trabalho e Meio Ambiente Ltda),Maringá,"Rua Maria Cleusa Milleo Romano,Professora, 66, Gleba Ribeirao Pinguim",Receita,87060025,,,não achado,,,
+MGA-370,Aluminios Maringa (Germojeschi Comercio de Metais Ltda),Maringá,"Rua Rio Jacutinga, 472, Jardim Santa Alice",Receita,87043060,-23.405634,-51.903366,número aproximado,RUA RIO JACUTINGA,477,1
+MGA-372,Auto Fossa e Desentupidora Everest,Maringá,"Rua Bem-Te-Vi, 1208, Jardim Everest",Receita,87075808,-23.403328,-51.976669,número,RUA BEM TE VI,1208,1
+MGA-374,Brasil Metais,Maringá,"Rua Almerinda Silveira Coelho, 10243, Parque Grevileas Ii Parte",Receita,87025021,-23.382238,-51.92366,rua,RUA ALMERINDA SILVEIRA COELHO,,137
+MGA-375,C L Metais (C. da Silva Lomes Ltda),Maringá,"Avenida Lucilio De Held, 961, Jardim Alvorada",Receita,87033230,-23.400692,-51.912865,número,AVENIDA LUCILIO DE HELD,961,1
+MGA-377,Cacambas Operaria (Disk Entulho Operaria Ltda.),Maringá,"Avenida Riachuelo, 526, Zona 03",Receita,87050220,-23.428051,-51.922485,número,AVENIDA RIACHUELO,526,1
+MGA-378,Cacambas Sp Ltda,Maringá,"Rua Antônia Do Prado Moreno, 310, Jardim Rebouças",Receita,87083615,-23.379519,-51.968018,número aproximado,RUA ANTONIA DO PRADO MORENO,307,1
+MGA-379,Cacambas Uniao,Maringá,"Rua Pioneiro José Perego, 64, Jardim Colina Verde",Receita,87043732,-23.393211,-51.88747,número,RUA PIONEIRO JOSE PEREGO,64,1
+MGA-381,Coletas de Entulhos Real Eireli (Coletas de Entulhos Real Ltda),Maringá,"Avenida Guaiapo, 1150, Gleba Ribeirao Morangueiro",Receita,87040583,-23.405718,-51.884426,número,AVENIDA GUAIAPO,1150,1
+MGA-382,Colombo Desentupimento e Hidrojateamento Ltda,Maringá,"Rua Ademir Favoretto, 292, Conjunto Habitacional Joao De Barro Thais",Receita,87075490,-23.399326,-51.981152,número,RUA ADEMIR FAVORETTO,292,1
+MGA-383,Constroeste,Maringá,"Rua Severo De Faria Franco, 34, Conjunto Joao De Barro Cidade Cancao",Receita,87053370,-23.460911,-51.914528,número,RUA SEVERO DE FARIA FRANCO,34,1
+MGA-384,Contorno Sul Resibox Disk Entulhos (Resibox Disk Entulhos Ltda),Maringá,"Rua Izaura Gamba Vitorino, 746, Parque Industrial",Receita,87065140,-23.450342,-51.996838,número,RUA IZAURA GAMBA VITORINO,746,1
+MGA-385,"Cooperativa de Trabalho, Cultura e Educacao de Reciclagem Criativa de Maringa Recria Inga",Maringá,"Avenida Humaita, 520, Zona 04",Receita,87014200,-23.432434,-51.949745,número,AVENIDA HUMAITA,520,1
+MGA-387,Coopercentral (Cooperativa Central do Complexo de Transformacao e Comercializacao de Materiais Reciclaveis),Maringá,"Avenida Vereador Joao Batista Sanches, 1234, Parque Industrial",Receita,87065130,-23.453253,-51.999084,número,AVENIDA VEREADOR JOAO BATISTA SANCHES,1234,1
+MGA-388,Coopercentral (Cooperativa Central do Complexo de Transformacao e Comercializacao de Materiais Reciclaveis),Maringá,"Avenida Vereador Joao Batista Sanches, 1359, Parque Industrial",Receita,87065130,-23.454262,-51.999771,número,AVENIDA VEREADOR JOAO BATISTA SANCHES,1359,1
+MGA-391,Copasul Metais (Copasul Residuos Metalicos Ltda),Maringá,"Rua Almerinda Silveira Coelho, 9623, Jardim Dias Ii",Receita,87035510,-23.372257,-51.925018,número aproximado,RUA ALMERINDA SILVEIRA COELHO,9647,1
+MGA-392,Covidro Comercio de Sucatas de Vidro (Gg Sucatas de Vidro Ltda),Maringá,"Rua Pioneiro João Rufato, 76, Parque Industrial 200",Receita,87035540,-23.355694,-51.898994,número aproximado,RUA PIONEIRO JOAO RUFATO,85,1
+MGA-393,Covidros Comercio de Sucatas de Vidro,Maringá,"Rua João Rufato,Pioneiro, 76, Parque Industrial 200",Receita,87035540,-23.355728,-51.898312,sem número,RUA PIONEIRO JOAO RUFATO,,5
+MGA-395,Desentupidora Avanci Ltda,Maringá,"Rua Guido Antonio Germani,Pioneiro, 489, Jardim Dias Ii",Receita,87025755,-23.377298,-51.918346,sem número,RUA PIONEIRO GUIDO ANTONIO GERMANI,,11
+MGA-396,Desentupidora Maringa,Maringá,"Rua Rio Itajai, 352, Parque Residencial Tuiuti",Receita,87043170,-23.405359,-51.889999,número,RUA RIO ITAJAI,352,1
+MGA-397,Destak Comercio Atacadista de Produtos Reciclaveis Ltda,Maringá,"Estrada Araca, 2313, Gleba Patrimonio Maringa",Receita,87070125,-23.414173,-51.983368,número,ESTRADA ARACA,2313,1
+MGA-398,Digital Telecon (Ferro Velho do Souza Ltda.),Maringá,"Avenida Guedner, 2566, Parque Da Gavea",Receita,87050390,-23.451612,-51.920174,número,AVENIDA GUEDNER,2566,1
+MGA-399,Disk Entulho Cancao,Maringá,"Avenida Sophia Rasgulaeff, 1.461, Jardim Alvorada",Receita,87033400,-23.397317,-51.914682,rua,AVENIDA DONA SOPHIA RASGULAEFF,,126
+MGA-400,Disk Entulho Trabuco (Luzia Lopes de Souza & Cia Ltda),Maringá,"Avenida Colombo, 6695, Zona 07",Receita,87030120,-23.413052,-51.94463,número,AVENIDA COLOMBO,6695,1
+MGA-401,Eco Parana Comercio de Sucatas Ltda,Maringá,"Avenida Carlos Correia Borges, 1593, Gleba Patrimônio Maringá",Receita,87060000,-23.450808,-51.954121,número aproximado,AVENIDA CARLOS CORREA BORGES,1600,1
+MGA-402,Eco Vidros Ltda,Maringá,"Rodovia Pr 317 Km 11, Sn, Floriano",Receita,87065000,,,não achado,,,
+MGA-403,Entul Servicos de Locacao de Cacambas Ltda,Maringá,"Avenida Maua, 1308, Zona Armazem",Receita,87050020,-23.424109,-51.915813,número,AVENIDA MAUA,1308,1
+MGA-404,Entul Servicos de Locacao de Cacambas Ltda,Maringá,"Rua Almerinda Silveira Coelho, 19945, Jardim Dos Passaros",Receita,87075201,-23.399279,-51.97744,número,RUA ALMERINDA SILVEIRA COELHO,19945,1
+MGA-405,Ferro Velho Bill,Maringá,"Rua Rodolfo Cremm, 2954, Jardim Reboucas",Receita,87083576,-23.385853,-51.943386,rua,RUA RODOLFO CREMM,,212
+MGA-406,Ferro Velho Maringa (Germojeschi Materiais Ferrosos e Nao Ferrosos Ltda),Maringá,"Rua Almerinda Silveira Coelho, 861, Jardim Nova America",Receita,87047061,-23.382238,-51.92366,rua,RUA ALMERINDA SILVEIRA COELHO,,137
+MGA-407,Ferro Velho do Pedrinho,Maringá,"Rua Pioneiro Joao Jose Queiroz, 398, Jardim Ipanema",Receita,87053130,-23.457712,-51.929111,número,RUA PIONEIRO JOAO JOSE QUEIROZ,398,1
+MGA-408,Ferro Velho do Polaco Ltda,Maringá,"Avenida Maua, 1548, Zona 09",Receita,87050020,-23.423769,-51.91819,número aproximado,AVENIDA MAUA,1551,1
+MGA-410,G L Costa Prestadora de Servicos Ltda,Maringá,"Rua Antonio Jose Perez Correa, 1406, Jardim Botanico",Receita,87060535,,,não achado,,,
+MGA-411,"G&s Transporte, Logistica e Locação de Maquinas e Equipamentos Ltda",Maringá,"Rua Pioneiro Carlos Burian, 324, Parque Industrial",Receita,87065190,-23.453291,-51.992332,número aproximado,RUA PIONEIRO CARLOS BURIAN,309,1
+MGA-413,Hidrotec Desentupidora Ltda,Maringá,"Rua Ilha Solteira, 139, Parque Grevileas 3ª Parte",Receita,87025300,-23.382053,-51.929352,número,RUA ILHA SOLTEIRA,139,1
+MGA-414,Higieclean,Maringá,"Rua Almerinda Silveira Coelho, 9369, Jardim Dias Ii",Receita,87035510,-23.372889,-51.922501,número aproximado,RUA ALMERINDA SILVEIRA COELHO,9385,1
+MGA-415,Imperium Materiais Reciclados,Maringá,"Avenida Morangueira, 2331, Gleba Ribeirão Maringá",Receita,87035060,-23.393534,-51.923611,número,AVENIDA MORANGUEIRA,2331,1
+MGA-416,Isa Verde Ambiental (Isa Madureira Transportes Ltda),Maringá,"Rua Rodolfo Cremm, 11096, Gleba Ribeirao Maringa",Receita,87023401,-23.375605,-51.938965,número,RUA RODOLFO CREMM,11096,1
+MGA-417,Itaipu Disk Entulhos (Itaipu Transportes e Locacoes Ltda),Maringá,"Rua Magnolia, 525, Jardim Pinheiros",Receita,87043635,-23.408464,-51.897968,número,RUA MAGNOLIA,525,1
+MGA-419,J3f Reciclagem (Fabiane Cristina Luna de Lima Reciclagem Ltda),Maringá,"Rua Santa Edwirges, 137, Parque Industrial",Receita,87065600,-23.442205,-51.984573,número,RUA SANTA EDWIRGES,137,1
+MGA-420,Lanali Ambiental (Labsam Servicos Ambientais Lab. Tec. Ltda),Maringá,"Rua Joao Alfredo, 355, Zona 04",Receita,87014220,-23.434069,-51.950699,número,RUA JOAO ALFREDO,355,1
+MGA-421,Leonardo da Silva Zbronski Sucatas Ltda.,Maringá,"Avenida Morangueira, 1898, Jardim Alvorada",Receita,87035060,-23.397173,-51.926018,número,AVENIDA MORANGUEIRA,1898,1
+MGA-422,M.S. Barbosa Recicláveis ME (Reciclagem do Rei),Maringá,"Rodovia Br-376, 11508, Gleba Patrimonio Maringa",Receita,87070610,-23.409155,-51.98912,número,AVENIDA BR-376,11508,1
+MGA-424,Mam Sucatas e Transportes,Maringá,"Rua Geraldo De Souza, 51, Jardim Paulista Ii",Receita,87047545,-23.402271,-51.876831,número,RUA GERALDO DE SOUZA,51,1
+MGA-426,Maringa-comercio de Aparas de Papeis Ltda,Maringá,"Avenida Fernao Dias, 680, Zona 01",Receita,87014000,-23.418947,-51.949997,número,RUA FERNAO DIAS,680,1
+MGA-427,Milton Comercio de Metais (Silva & Silveira Ltda),Maringá,"Margem B, 20273, Jardim Everest",Receita,87075791,,,não achado,,,
+MGA-428,Moreira Sucatas,Maringá,"Rua Rodolfo Cremm, 5256, Jardim Colina Verde",Receita,87043700,-23.39123,-51.89233,número,RUA RODOLFO CREMM,5256,1
+MGA-429,Ms Plasticos,Maringá,"Avenida Carneiro Leao, 294, Zona Armazem",Receita,87014010,-23.41976,-51.946213,número,AVENIDA CARNEIRO LEAO,294,1
+MGA-430,N'ativa Ambiental (Nativa Ambiental Ltda),Maringá,"Rua Lafaiete Tourinho,Doutor, 281, Zona 05",Receita,87015550,-23.423447,-51.957729,sem número,RUA LAFAYETE TOURINHO,,21
+MGA-431,Nativa Reciclagem e Gestao Ambiental Ltda,Maringá,"Rua Pioneiro Osvino Silvestre Pauli, 583, Cidade Industrial Felizardo Meneguetti, Parque",Receita,87069036,,,não achado,,,
+MGA-433,New Plastic,Maringá,"Avenida Torres, 5793, Jardim Oriental",Receita,87024190,-23.37282,-51.947388,número,AVENIDA DAS TORRES,5793,1
+MGA-434,Original Clean Desentupidora e Auto Fossa (Original Clean Servicos de Auto Fossa Ltda),Maringá,"Avenida Brasil, 1721, Zona 03",Receita,87050000,-23.424402,-51.919384,número,AVENIDA BRASIL,1721,1
+MGA-435,Parana Metais (Maringa Comercio de Metais Ltda),Maringá,"Avenida Das Palmeiras, 1.825, Jardim Paris",Receita,87083350,-23.382633,-51.939453,número aproximado,AVENIDA DAS PALMEIRAS,22,1
+MGA-436,Parana Metais 2,Maringá,"Rodovia Pr 317, 6022, Gleba Ribeirão Morangueiro",Receita,87035510,-23.367081,-51.902794,número aproximado,RODOVIA PR-317,6023,1
+MGA-437,Petrolmarques,Maringá,"Estrada 200, 541, Parque Industrial 200",Receita,87035520,-23.344177,-51.902763,rua,ESTRADA 200,,1
+MGA-438,Pinheiro & Drigo Ltda ME,Maringá,"Rua Castro Alves, 551, Zona 06",Receita,87015440,-23.423166,-51.966377,número,RUA CASTRO ALVES,551,1
+MGA-439,Plush Comercio de Papeis Ltda,Maringá,"Avenida Brasil, 6943, Zona 05",Receita,87015280,-23.428379,-51.968594,número,AVENIDA BRASIL,6943,1
+MGA-440,Polixpan Reciclagem Ltda,Maringá,"Estrada Guaiapo, S/N, Gleba Ribeiro Morangueiro",Receita,87001970,-23.410576,-51.892574,sem número,AVENIDA GUAIAPO,,227
+MGA-441,R a Choma Locações ME,Maringá,"Rua La Paz, 1093, Vila Morangueira",Receita,87040260,-23.413912,-51.9058,número,RUA LA PAZ,1093,1
+MGA-442,R. Gardim Locaçoes ME,Maringá,"Rua Pioneiro Alfredo Jose Da Costa, 467, Jardim Alvorada",Receita,87035270,-23.388372,-51.907745,número aproximado,RUA PIONEIRO ALFREDO JOSE DA COSTA,472,1
+MGA-443,Rcr Gestao de Residuos Ltda,Maringá,"Estrada Pinguim, 814, Gleba Ribeirao Pinguim",Receita,87065573,-23.522783,-52.052334,número aproximado,AVENIDA PINGUIM,800,1
+MGA-445,Reciclagem Santa Rosa Ltda,Maringá,"Rodovia Pr-317, 6022, Gleba Ribeirao Morangueiro",Receita,87065005,-23.367081,-51.902794,número aproximado,RODOVIA PR-317,6023,1
+MGA-446,Reciclar (Bandeirantes Comercio de Papeis Ltda),Maringá,"Rua Paulo Sergio De Lima Marasca, 229, Zona 42",Receita,87070060,-23.420652,-51.980961,número,RUA PAULO SERGIO DE LIMA MARASCA,229,1
+MGA-448,Rj Metais (Rosivani Jose Cardoso Metais e Sucatas Ltda),Maringá,"Avenida Advogado Horacio Raccanello Filho, 6326, Zona 01",Receita,87020035,-23.41803,-51.9426,número,AVENIDA ADVOGADO HORACIO RACCANELLO FILHO,6326,1
+MGA-449,Silva e Maia Manutencao (Silva Manutencao Ltda),Maringá,"Avenida Sophia Rasgulaeff,Dona, 1461, Jardim Alvorada 2ª Parte",Receita,87033400,-23.397317,-51.914682,sem número,AVENIDA DONA SOPHIA RASGULAEFF,,126
+MGA-451,Sp4 Participações Ltda,Maringá,"Rua Nassib Haddad, 322, Zona 05",Receita,87015270,-23.425377,-51.954144,número aproximado,RUA NASSIB HADDAD,308,1
+MGA-452,Suprematec Desentupidora Ltda,Maringá,"Rua Yoshinori Kubota, 304, Grevileas, Parque Das",Receita,87025130,-23.378201,-51.932121,número,RUA YOSHINORI KUBOTA,304,1
+MGA-453,Teruel Disk Entulhos Ltda,Maringá,"Avenida Tiradentes, 116, Zona 01",Receita,87013260,-23.425537,-51.934322,número,AVENIDA TIRADENTES,116,1
+MGA-454,Tp Pecas e Pneus (Transpanorama Transportes S.A.),Maringá,"Avenida Morangueira, 3607, Jardim Dias I",Receita,87035690,-23.384211,-51.916317,número,AVENIDA MORANGUEIRA,3607,1
+MGA-458,Versa Engenharia Ambiental,Maringá,"Avenida Valdecir De Britto, 725, Jardim Sao Clemente",Receita,87062000,,,não achado,,,
+MGA-459,Voidelo Comercio de Aparas Ltda,Maringá,"Rua Santa Edwirges, 113, Parque Industrial",Receita,87065600,-23.442314,-51.984406,número,RUA SANTA EDWIRGES,113,1
+MGA-460,Walter Gimenes (Deposito de Areia Colombo),Maringá,"Avenida Colombo, 6787, Zona 07",Receita,87020000,-23.413492,-51.945801,número,AVENIDA COLOMBO,6787,1
+MGA-461,Wl Desentupidora,Maringá,"Rua Vitória, 1203, Vila Esperança Iii Parte",Receita,87050070,-23.401489,-51.940941,número,RUA VITORIA,1203,1
+ROL-018,Fabiano Roberto de Souza e Cia Ltda (Hidrolog Ambiental),Rolândia,"Rua Estilac Leal, 21-A, Centro",Receita,86600107,-23.30876,-51.367374,número,RUA ESTILAC LEAL,21,1
+ROL-019,CRC Comércio de Resíduos Têxteis Ltda,Rolândia,"Avenida Itamaraty, 3180, Pq Industrial",Receita,86600001,-23.31101,-51.338669,número,AVENIDA ITAMARATY,3180,1
+ROL-021,PR Sucata do Gaúcho Ltda (Paraná Recicladora),Rolândia,"Avenida Esplanada, 1355, Parque Industrial Cafezal",Receita,86600595,-23.313969,-51.339287,número,AVENIDA ESPLANADA,1355,1
+ROL-022,Bianchini Recuperação de Materiais Plásticos Ltda,Rolândia,"Rodovia Br 369, S/N, Jardim Caviuna",Receita,86605310,-23.326678,-51.369295,sem número,RODOVIA BR-369,,2
+ROL-025,Lcah Comércio e Transformação de Materiais Plásticos Ltda (Quality Pet),Rolândia,"Rodovia Pr 170 Km 07 Sao Martinho, 0, Zona Rural",Receita,86607000,,,não achado,,,
+ROL-028,Fernanda da Silva Raboni (MEI),Rolândia,,base,,,,sem endereço,,,
+ROL-029,Município de Rolândia: aterro sanitário,Rolândia,,base,,,,sem endereço,,,
+ROL-044,A.R.R.R. Org (Ambiental Residuos Reciclaveis Rolandia. Org),Rolândia,"Rua Antenor Ferri, 178, Centro",Receita,86600175,-23.306568,-51.360352,número,RUA ANTENOR FERRI,178,1
+ROL-045,Adevece Reciclagem Ltda,Rolândia,"Avenida Esplanada, 689, Parque Industrial Cafezal",Receita,86600585,-23.309889,-51.33725,número,AVENIDA ESPLANADA,689,1
+ROL-046,Ahs Industria e Serviços Ltda,Rolândia,"Avenida Itamarati, 3532, Parque Industrial Cafezal",Receita,86600580,,,não achado,,,
+ROL-047,Biomix Industria e Comercio de Residuo de Madeira e Locacao de Maquinas Agricolas Ltda,Rolândia,"Estrada Ceboleiro Gleba Bandeirantes, Sn, Zona Rural",Receita,86600970,,,não achado,,,
+ROL-048,Cpx Oleo Ambiental Aditivos Industriais,Rolândia,"Rua Fabiano Brunozi, 25, Jardim Nobre",Receita,86602592,-23.305277,-51.398335,número,RUA FABIANO BRUNOZI,25,1
+ROL-049,Dallon Plasticos Ltda,Rolândia,"Rua Shoshishi Sasaki, 700, Pq. Industrial Roland",Receita,86602336,-23.298641,-51.389175,rua,AVENIDA SHOSHISHI SASSAKI,,9
+ROL-050,Dallon Transporte e Logistica,Rolândia,"Rua Jose Nicola Caliento, 110, Jardim Rosangelo",Receita,86602342,-23.301407,-51.386936,número,RUA JOSE NICOLA CALIENTO,110,1
+ROL-051,Desentupidora Paranoa Ltda,Rolândia,"Rua Lago Paranoá, 240, Conjunto Habitacional Santiago",Receita,86606640,-23.335182,-51.397503,número aproximado,RUA LAGO PARANOA,244,1
+ROL-052,Dgo Comercio de Sucatas (Campos e Zorzella Ltda),Rolândia,"Rua José Nicola Caliento, 705, Jardim Rosângelo",Receita,86602342,-23.29628,-51.388126,número,RUA JOSE NICOLA CALIENTO,705,1
+ROL-053,Disk Cacamba Rolandia (M W Faria Disk Cacamba),Rolândia,"Rua Professora Laura Garcia, 181, Jardim Alto Da Boa Vista",Receita,86600294,-23.317245,-51.353672,número,RUA PROFESSORA LAURA GARCIA,181,1
+ROL-054,Ef&ev Leonardi Ambiental Ltda,Rolândia,"Sitio Sitio Sao Joao, Lote 56-A, Estrada Do Km 14, Rodovia Rolandi, Sn, Distrito De Sao Martinho",Receita,86609000,,,não achado,,,
+ROL-055,Eireli Plasticos (Angela Maria Leandro Comercio de Sucatas e Papeis Ltda),Rolândia,"Rua Jose Nicola Caliento, 580, Jardim Rosangelo",Receita,86602342,-23.298248,-51.387691,rua,RUA JOSE NICOLA CALIENTO,,23
+ROL-056,Elis de Oliveira Calixto Mei,Rolândia,"Area Rural, S/N, Area Rural De Rolandia",Receita,86609899,,,não achado,,,
+ROL-057,Gamplast Extrusao e Injecao de Aces.plasticos P/moveis (Gamplast Industria e Comercio de Plasticos Ltda.),Rolândia,"Rua Joao Garcia De Andrade, 115, Parque Industrial Manoel Estrada Goncalves",Receita,86606702,,,não achado,,,
+ROL-058,Giani Cristina Marques Reciclagem (Rigo Pet),Rolândia,"Avenida Brasilia, 600, Parque Industrial Cafezal",Receita,86600469,-23.304218,-51.341564,número aproximado,AVENIDA BRASILIA,605,1
+ROL-059,Gr Residuos e Reciclagem Ltda,Rolândia,"Avenida Esplanada, 551, Parque Industrial Cafezal",Receita,86600585,-23.308809,-51.336765,número,AVENIDA ESPLANADA,551,1
+ROL-060,Granplast (Acg Comercio de Plasticos Ltda),Rolândia,"Rodovia Pr-218 - Saida P/ Sabaudia, 10, Lotes Da Rodovia Herminio Antonio Pennacchi",Receita,86606870,,,não achado,,,
+ROL-061,J R R Industria e Comercio de Residuos de Madeira Ltda,Rolândia,"Rua Shoshishi Sasaki, 390 A, Parque Indl. Bandeirantes",Receita,86600001,-23.297293,-51.389469,número,AVENIDA SHOSHISHI SASSAKI,390,1
+ROL-063,Kazuko Comercio e Reciclagem de Sucatas Ltda,Rolândia,"Rua Perola, 38, Vila Oliveira",Receita,86604040,-23.318205,-51.382568,número,RUA PEROLA,38,1
+ROL-065,Lea Papeis Ltda,Rolândia,"Rua Jose Nicola Caliento, 620, Jardim Rosangelo",Receita,86602342,-23.298248,-51.387691,rua,RUA JOSE NICOLA CALIENTO,,23
+ROL-066,Ludwig e Ludwig Ltda.,Rolândia,"Avenida Presidente Vargas, 1725, Centro",Receita,86600001,,,não achado,,,
+ROL-067,Mabene Ambiental,Rolândia,"Rodovia Br 369, S/N, Jardim Caviúna",Receita,86605310,-23.326678,-51.369295,sem número,RODOVIA BR-369,,2
+ROL-068,Mr Sucatas,Rolândia,"Avenida Esplanada, 900, Parque Industrial Cafezal",Receita,86600595,-23.311729,-51.338295,número,AVENIDA ESPLANADA,900,1
+ROL-070,P. C. dos Santos Comercio de Sucatas,Rolândia,"Rua Alfredo Moreira Filho, 855, Centro",Receita,86600025,-23.312105,-51.373684,número aproximado,RUA ALFREDO MOREIRA FILHO,852,1
+ROL-071,Polijac Industria e Processamento de Materiais Plasticos Ltda,Rolândia,"Rua Olivaldo Moreno Pereira, 55, Jardim Rosangelo",Receita,86602339,-23.303263,-51.38781,número,RUA OLIVALDO MORENO PEREIRA,55,1
+ROL-072,R. G. Reciclagem e Sucatas do Paraguai (Raiter Comercio de Sucatas Ltda),Rolândia,"Avenida Brasil, 164, Conjunto Habitacional San Fernando",Receita,86605776,-23.338083,-51.382664,número,AVENIDA BRASIL,164,1
+ROL-073,Rolampel Comercio de Papelao e Plasticos Ltda,Rolândia,"Avenida Esplanada, 525, Parque Industrial Cafezal",Receita,86600585,-23.308489,-51.336582,número,AVENIDA ESPLANADA,525,1
+ROL-074,"Roland Estopas (Luis Antonio Mendes Junior Comercio Atacadista de Residuos e Sucatas Nao Metalicos, Exceto de Papel e Papelao)",Rolândia,"Avenida Interventor Manoel Ribas, 225, Centro",Receita,86600137,-23.306093,-51.361736,número,AVENIDA INTERVENTOR MANOEL RIBAS,225,1
+ROL-075,Sucatao Rolandia Ltda,Rolândia,"Avenida Ailton Rodrigues Alves, 719, Jardim Rosangelo",Receita,86602052,-23.312601,-51.382389,número,AVENIDA AYLTON RODRIGUES ALVES,719,1
+ROL-076,Transmarin (Transportes Casado Ltda.),Rolândia,"Rua Ivai, 555, Jardim Nobre",Receita,86602518,-23.30267,-51.39164,número,RUA IVAI,555,1
+ROL-078,Zenda Agronegocios (Zenda Industria e Comercio de Plasticos Ltda),Rolândia,"Avenida Brasilia, 580, Parque Industrial Cafezal",Receita,86600469,-23.304218,-51.341564,número aproximado,AVENIDA BRASILIA,605,1
+SAR-018,JJ Eletron Reciclagem de Eletrônicos,Sarandi,"Rua Vereador José Fernandes, 535, Jardim Panorama",base,,-23.433689,-51.881725,número,RUA VEREADOR JOSE FERNANDES,535,1
+SAR-041,Locamar Disk Entulho,Sarandi,"Rua Alfredo Schwarz, Sarandi",base,,-23.44729,-51.883116,sem número,RUA ALFREDO SCHWARZ,,26
+SAR-042,Disk Entulho Silva Ltda,Sarandi,"Avenida Belo Horizonte, 2164, Jardim Tropical",Receita,87113828,-23.418461,-51.868271,número,AVENIDA BELO HORIZONTE,2164,1
+SAR-045,Almeida & Coleta Transportes Ltda,Sarandi,"Rua José De Alencar, 1160, Jardim Panorama",Receita,87113212,-23.42914,-51.874901,número,AVENIDA JOSE DE ALENCAR,1160,1
+SAR-046,Alumix Metais Brasil (Alumix Brasil Metais Ltda.),Sarandi,"Rua Rio Grande Do Sul, 250, Remanescente Chacaras Aeroporto",Receita,87115035,-23.49107,-51.901325,número aproximado,RUA RIO GRANDE DO SUL,273,1
+SAR-047,Amaro Reciclagem Ltda,Sarandi,"Rua Projetada F, 819, Jardim Sao Paulo Ii",Receita,87114466,,,não achado,,,
+SAR-048,Aparas de Papeis Aparecida (Martins & Pinzan Ltda),Sarandi,"Rua Vereador Jose Fernandes De Araujo, 1.474, Perimetro Industrial",Receita,87113010,-23.438568,-51.874466,número aproximado,AVENIDA VEREADOR JOSE FERNANDES DE ARAUJO,18,1
+SAR-049,Auto Fossa Cancao,Sarandi,"Avenida Joao Marangoni, 259, Jardim Novo Panorama",Receita,87113310,-23.422613,-51.879234,número,AVENIDA JOAO MARANGONI,259,1
+SAR-050,Avante (Futuro Metais Ltda),Sarandi,"Rua Rio Grande Do Sul, 274, Chacaras Aeroporto",Receita,87115035,-23.491316,-51.90144,número,RUA RIO GRANDE DO SUL,274,1
+SAR-051,Brasil Insumos,Sarandi,"Rua Vinte E Cinco De Dezembro, 407A, Parque Industrial",Receita,87111700,-23.455112,-51.857147,sem número,RUA VINTE E CINCO DE DEZEMBRO,,19
+SAR-052,C. G. Containers Ltda,Sarandi,"Avenida Henrique Augusto Da Silva, 1483, Jardim Novo Bertioga",Receita,87118305,-23.450342,-51.894127,número aproximado,AVENIDA HENRIQUE AUGUSTO DA SILVA,1472,1
+SAR-053,Cooperativa Futuro Metais,Sarandi,"Rua Rio Grande Do Sul, 274, Chacaras Aeroporto",Receita,87115035,-23.491316,-51.90144,número,RUA RIO GRANDE DO SUL,274,1
+SAR-054,J. Ferrari Pneus (J Ferrari Pneus Ltda),Sarandi,"Avenida Barcelona, 17, Jardim Panorama",Receita,87113230,-23.432779,-51.882568,número,AVENIDA BARCELONA,17,1
+SAR-055,Jks Gerenciamentos de Residuos (J.A. Costa Gerenciamento de Residuos Ltda),Sarandi,"Avenida Anchieta, 2176, Residencial São José Ii",Receita,87114595,-23.420504,-51.865887,número,AVENIDA ANCHIETA,2176,1
+SAR-056,"Mar Azul Reciclagem, Industria e Comercio",Sarandi,"Rua Papa João Paulo I, 3968, Parque Industrial",Receita,87111660,-23.453644,-51.853649,rua,RUA PAPA JOAO PAULO I,,7
+SAR-057,Mil Reciclagem Ltda,Sarandi,"Rua Quinze De Novembro, 585, Parque Industrial Iv",Receita,87111707,-23.456545,-51.856388,número,RUA QUINZE DE NOVEMBRO,585,1
+SAR-058,Multi Aco Comercio de Metais (Rosse & Rosse Ltda),Sarandi,"Avenida Antonio Volpato, 726, J Europa",Receita,87111010,-23.436592,-51.879951,número,AVENIDA ANTONIO VOLPATO,726,1
+SAR-059,Multiaco Comercio de Metais (Grc Comercio de Metais Ltda),Sarandi,"Rua Vinte E Um De Abril, 340, Parque Industrial Iv",Receita,87111705,-23.45531,-51.854654,rua,RUA VINTE E UM DE ABRIL,,4
+SAR-060,Nova Fenix Reciclagem Ltda,Sarandi,"Avenida Maringa, 2666, Jardim Nova Paulista",Receita,87111001,-23.454256,-51.867722,número,AVENIDA MARINGA,2666,1
+SAR-061,R J Desentupidora,Sarandi,"Rua Jose Machado, 129, Jardim Ouro Verde Ii",Receita,87114146,-23.438318,-51.859917,número,RUA JOSE MACHADO,129,1
+SAR-062,Recicla Sarandi,Sarandi,"Rua Pioneiro Jose Chiarato, 187, Jardim Oriental",Receita,87112836,-23.443813,-51.889088,número,RUA PIONEIRO JOSE CHIARATO,187,1
+SAR-063,Sanches Metais Ltda,Sarandi,"Rua Joao De Magalhaes Moço Filho, 661, Jd. Nova Independencia 1 E 2 Parte",Receita,87114660,-23.430311,-51.863583,número,RUA JOAO DE MAGALHAES MOCO FILHO,661,1
+SAR-064,Sarandi Solucoes Ambientais,Sarandi,"Avenida Belo Horizonte, 423, Jardim Independencia",Receita,87113240,-23.430872,-51.878822,número,AVENIDA BELO HORIZONTE,423,1
+SAR-065,Sucata dos Irmaos Ltda,Sarandi,"Rua Aquidauana, 68, Jardim Esplanada",Receita,87112380,-23.456692,-51.878689,número aproximado,RUA AQUIDAUANA,66,1
+SAR-066,Sucatas Zillo (Pina & Cia. Ltda),Sarandi,"Rua Joao Marangoni, 1371, Residencial Sao Jose",Receita,87113310,-23.429783,-51.872025,número,AVENIDA JOAO MARANGONI,1371,1
+SAR-067,Vf Residuos (V F Residuos Ltda),Sarandi,"Rua Vinte E Cinco De Dezembro, 433, Parque Industrial",Receita,87111700,-23.455393,-51.857548,número aproximado,RUA VINTE E CINCO DE DEZEMBRO,407,1
