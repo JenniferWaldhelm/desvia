@@ -69,7 +69,7 @@ HIERARQUIA = {
         "reusar": "Tábua, palete e porta em bom estado podem ser doados ou vendidos para marcenaria e artesanato.",
         "consertar": None,
         "reciclar": "Madeira limpa (sem tinta, verniz ou cola) vira biomassa, cavaco ou nova madeira processada. Compensado e MDF nem sempre são aceitos: pergunte antes.",
-        "final": "Madeira pintada ou tratada vai para aterro licenciado ou empresa que receba esse tipo. Nunca queime.",
+        "final": "Madeira pintada ou tratada vai para aterro licenciado ou para empresa que receba esse tipo. Não queime a céu aberto.",
     },
     "poda-e-galhos": {
         "reusar": "Folhas e galhos picados servem de cobertura para canteiros e hortas.",
