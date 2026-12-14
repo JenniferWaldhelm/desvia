@@ -759,6 +759,17 @@ const outroprodutoItems = [
   {id:'aerossol', name:'Embalagem de Aerossol', desc:'Latas e tampas de spray vazias', img:'spray'},
 ];
 
+const perigososItems = [
+  {id:'quimico', name:'Produtos Químicos', desc:'Solvente, thinner, ácido e soda cáustica', emoji:'🧪'},
+  {id:'tinta', name:'Tintas e Vernizes', desc:'Latas com sobra de tinta', img:'paint'},
+  {id:'aerossol', name:'Aerossóis com Produto', desc:'Spray que ainda não está vazio', img:'spray'},
+  {id:'luvas', name:'Luvas Contaminadas', desc:'Sujas de produto químico', img:'gloves'},
+  {id:'seringa', name:'Seringas e Agulhas', desc:'Só em caixa rígida e fechada', emoji:'💉'},
+  {id:'lampada', name:'Lâmpadas', desc:'Fluorescentes e de vapor', img:'lamps'},
+  {id:'pilha', name:'Pilhas e Baterias', desc:'Entregue em ponto de coleta', img:'batteries'},
+  {id:'oleolubrificante', name:'Óleo Lubrificante', desc:'Óleo de motor e maquinário', img:'oiljug'},
+];
+
 const modes = {
   segregacao: {
     label:'Segregação por material', sub:'Placa com várias categorias, no padrão das cores da coleta seletiva',
@@ -808,6 +819,14 @@ const modes = {
     pontoLabel:'Local do coletor (opcional)', pontoPlaceholder:'Ex: Copa — 2º pavimento',
     title:'RECICLÁVEIS', plateSub:'Vão para a reciclagem e viram outro produto', norm:'desvia.eco.br',
   },
+  perigosos: {
+    label:'Perigosos', sub:'Podem intoxicar, queimar ou pegar fogo',
+    color:'#EF6C00', stencil:true, items:perigososItems,
+    groupTitle:'Itens deste coletor',
+    help:'Marque os resíduos perigosos gerados neste ponto. Eles não vão no lixo comum e precisam de destinação própria.',
+    pontoLabel:'Local do coletor (opcional)', pontoPlaceholder:'Ex: Oficina — depósito de produtos',
+    title:'PERIGOSOS', plateSub:'Tóxicos, corrosivos ou inflamáveis', norm:'desvia.eco.br',
+  },
 };
 
 let currentMode = 'segregacao';
@@ -839,6 +858,7 @@ const selectedByMode = {
   pev: new Set(['entulho','madeira','moveis']),
   comerciante: new Set(['lampada','pilha','oleo']),
   outroproduto: new Set(['papelao','lata','vidro']),
+  perigosos: new Set(['quimico','tinta','aerossol','luvas']),
 };
 
 /* ---------- mode tabs (horizontal pill strip) ---------- */
