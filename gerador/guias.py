@@ -120,11 +120,13 @@ GUIAS = {
                 ("Caixa de pizza engordurada recicla?", "A parte suja não. Corte e separe a parte limpa.")],
     },
     "sucata-metalica": {
-        "intro": "Ferro, alumínio, cobre e outros metais têm valor de mercado e podem ser reciclados infinitas vezes.",
-        "casa": ["Pequenas quantidades podem ir na coleta seletiva.", "Volumes maiores podem ser vendidos a ferros-velhos e recicladoras licenciadas."],
-        "empresa": "Indústrias e oficinas devem vender sucata apenas a compradores licenciados e exigir nota e comprovante de destinação.",
-        "lei": ["Lei 12.305/2010.", "Ferros-velhos e sucateiros precisam de licença ambiental para operar."],
-        "faq": [("Ferro-velho precisa de licença?", "Sim. Comprar de quem não tem licença pode comprometer o seu comprovante de destinação.")],
+        "intro": "Ferro, alumínio, cobre e outros metais têm valor de mercado e podem ser reciclados muitas vezes, sem perder qualidade.",
+        "casa": ["Pequenas quantidades, como latas, podem ir na coleta seletiva.",
+                 "Volumes maiores podem ser vendidos a ferros-velhos e recicladoras com licença ambiental."],
+        "empresa": "Indústrias e oficinas devem vender a sucata só a compradores com licença ambiental e guardar a nota fiscal e o comprovante de destinação. Peça a licença do comprador antes de fechar negócio.",
+        "lei": ["Política Nacional de Resíduos Sólidos (Lei 12.305/2010): quem gera o resíduo responde por ele até a destinação final (art. 27).",
+                "Ferros-velhos e sucateiros precisam de licença ambiental para funcionar. No Paraná, ela é dada pelo Instituto Água e Terra (IAT) ou pela prefeitura."],
+        "faq": [("Ferro-velho precisa de licença?", "Sim. Vender para quem não tem licença pode deixar a sua empresa sem comprovante de destinação válido.")],
     },
     "organicos": {
         "intro": "Restos de alimentos e resíduos orgânicos são cerca de metade do lixo doméstico no Brasil. Compostados, viram adubo em vez de gerar gás e chorume no aterro.",
