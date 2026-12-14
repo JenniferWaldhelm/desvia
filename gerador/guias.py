@@ -9,12 +9,11 @@ LR = "Tem logística reversa obrigatória: quem fabrica, importa, distribui ou v
 GUIAS = {
     "pneus": {
         "intro": "Pneu velho não pode ir para a coleta comum nem ficar no quintal. Parado, acumula água e vira criadouro do mosquito da dengue. Queimado, solta fumaça tóxica.",
-        "casa": ["Quando trocar pneus, deixe os velhos na própria borracharia ou revenda: elas são obrigadas a receber.",
-                 "Pneus soltos em casa podem ir para os pontos de coleta da prefeitura ou de empresas recicladoras.",
-                 "Guarde em local coberto até levar, para não acumular água."],
-        "empresa": "Borracharias, revendas e frotas devem encaminhar os pneus que não servem mais para pontos de coleta ou recicladoras licenciadas e guardar o comprovante. Transporte em volume exige o Manifesto de Transporte de Resíduos (MTR).",
-        "lei": [LR, "Resolução CONAMA 416/2009: destinação de pneus inservíveis."],
-        "faq": [("Borracharia pode cobrar para receber pneu velho?", "A revenda é obrigada a receber o pneu usado na troca. Para pneus levados sem compra, cada ponto define suas regras."),
+        "casa": ["Na troca, deixe o pneu velho na revenda: quem vende pneu novo ou reformado é obrigado a receber o usado, sem cobrar.",
+                 "Pneu velho que já está em casa: leve a um ponto de coleta da lista \"Onde levar\"."],
+        "empresa": "Borracharias, revendas e frotas devem entregar os pneus que não servem mais a ponto de coleta ou recicladora licenciada, com o Manifesto de Transporte de Resíduos (MTR), e guardar o Certificado de Destinação Final (CDF). A revenda também precisa receber o pneu usado na troca, sem cobrar.",
+        "lei": [LR, "Resolução CONAMA 416/2009: fabricantes e importadores dão destino aos pneus que não servem mais, e a revenda recebe o usado na troca, sem cobrar (art. 9º)."],
+        "faq": [("Borracharia pode cobrar para receber pneu velho?", "Na troca por pneu novo ou reformado, a revenda não pode cobrar para receber o usado (Resolução CONAMA 416/2009, art. 9º). Para pneu levado sem compra, cada ponto define as regras."),
                 ("O que acontece com o pneu reciclado?", "Vira borracha granulada, manta, piso, solado ou combustível para fornos de cimento (coprocessamento).")],
     },
     "eletronicos": {
