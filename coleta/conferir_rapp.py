@@ -39,6 +39,8 @@ L += ["", "## Confirmadas nas duas fontes", ""] + [f"- {n} ({m}): {p}" for n, m,
 with open(R / "dados/ibama-rapp-selo.csv", "w", encoding="utf-8", newline="") as f:
     w = csv.writer(f); w.writerow(["CNPJ", "Papel", "Ano"])
     for c in sorted(rapp):
+        if not c:
+            continue  # linha sem CNPJ no RAPP não vira selo
         for k, v in sorted(rapp[c].items()):
             w.writerow([c, k, max(v)])
 (R / "coleta/ibama-conferencia.md").write_text("\n".join(L) + "\n", encoding="utf-8")
