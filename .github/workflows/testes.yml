@@ -1,0 +1,27 @@
+name: Testes da base
+
+# Roda os testes de regressão (tests/) sempre que dados, gerador, coleta ou testes mudam,
+# e toda segunda depois da atualização das páginas. Só lê arquivos; não publica nada.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["dados/**", "gerador/**", "coleta/**", "tests/**"]
+  pull_request:
+    paths: ["dados/**", "gerador/**", "coleta/**", "tests/**"]
+  schedule:
+    - cron: "47 9 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -q pytest
+      - run: python -m pytest -q tests

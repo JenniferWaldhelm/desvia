@@ -1,0 +1,4 @@
+# CNPJ ativos em mais de uma linha já revisados (um ponto por resíduo ou decisão pendente)
+76282656001854 MGA-025 MGA-068
+04878571000184 MGA-226 MGA-305
+12131437000143 APU-020 APU-063
