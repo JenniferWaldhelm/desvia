@@ -124,6 +124,7 @@
       if (p.st === 'valida' || p.st === 'vencendo') selos.push('<span class="selo ok" title="Licença ambiental válida nas bases consultadas">Licença válida</span>');
       (p.ck || []).forEach(function (c) { selos.push('<span class="selo ok" title="Situação cadastral ativa na Receita Federal">' + esc(c) + '</span>'); });
       if (p.cf) selos.push('<span class="selo ok" title="A própria empresa conferiu os dados">Confirmado pela empresa</span>');
+      if (p.rp) selos.push('<span class="selo ok" title="Declarou ao IBAMA no RAPP (declaração da própria empresa): ' + esc(p.rp) + '">Declarada ao IBAMA</span>');
       if (selos.length) h += '<p class="selos-ponto">' + selos.join('') + '</p>';
       if (p.doc) h += '<p class="doc">CNPJ ' + esc(p.doc) + '</p>';
     }

@@ -248,6 +248,30 @@ def fonte_publica(p):
     return f"Fonte: {txt}" + (f" · consulta em {data}" if data else "")
 
 
+_RAPP = None
+
+
+def rapp_selo(p):
+    """Papéis em que a empresa aparece no RAPP/IBAMA (dados/ibama-rapp-selo.csv), com o ano mais recente."""
+    global _RAPP
+    import csv
+    from pathlib import Path
+    if _RAPP is None:
+        _RAPP = {}
+        arq = Path(__file__).resolve().parent.parent / "dados" / "ibama-rapp-selo.csv"
+        if arq.exists():
+            for l in csv.DictReader(open(arq, encoding="utf-8")):
+                _RAPP.setdefault(l["CNPJ"], []).append((l["Papel"], l["Ano"]))
+    if p["Tipo de ponto"] not in EMPRESA_TIPOS:
+        return ""
+    c = re.sub(r"\D", "", p["CNPJ"])
+    nomes = {"destinador": "destinadora", "armazenador": "armazenadora", "transportador": "transportadora"}
+    itens = [(nomes[k], a) for k, a in _RAPP.get(c, []) if k in nomes]
+    if not itens:
+        return ""
+    return "; ".join(f"{k} ({a})" for k, a in sorted(itens))
+
+
 def dados_js(pts, cid_slug, ctx):
     norm, selo, aviso_cnpj, obs_publica, pessoa_fisica = ctx["norm"], ctx["selo"], ctx["aviso_cnpj"], ctx["obs_publica"], ctx["pessoa_fisica"]
     out = []
@@ -266,7 +290,7 @@ def dados_js(pts, cid_slug, ctx):
             "st": p["_status"], "lic": lic, "lc": cls, "cnpj": aviso_cnpj(p), "obs": obs_publica(p),
             "pp": acoes(p, norm), "cs": sorted(p["_cidades"]),
             "ck": conferido(p, norm, aviso_cnpj)[0], "cf": conferido(p, norm, aviso_cnpj)[1],
-            "emp": p["Tipo de ponto"] in EMPRESA_TIPOS,
+            "emp": p["Tipo de ponto"] in EMPRESA_TIPOS, "rp": rapp_selo(p),
             "doc": p["CNPJ"].strip() if p["Tipo de ponto"] in EMPRESA_TIPOS else "",
         })
     return json.dumps(out, ensure_ascii=False, separators=(",", ":"))
