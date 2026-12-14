@@ -361,6 +361,17 @@
   .ci-res button:hover{ border-color:var(--paper-dim); }
   .ci-res button.sel{ border-color:#155E45; background:#e7f1ec; }
   .ci-res img{ max-width:100%; max-height:100%; object-fit:contain; border-radius:4px; }
+  .ci-prev{ flex-wrap:wrap; }
+  .ci-edit,.ed-ctl button,.ed-tabs button{ border:1px solid var(--paper-dim); background:#fbfaf6; padding:6px 12px; border-radius:8px; font:600 12px 'Inter',system-ui,sans-serif; cursor:pointer; color:var(--ink); }
+  .ci-edit{ margin-left:auto; }
+  .ci-ed{ margin:10px 0 0; padding:10px; border:1.5px solid #155E45; border-radius:10px; background:#fff; }
+  .ci-ed[hidden], .ed-ctl[hidden]{ display:none; }
+  .ed-tabs{ display:flex; gap:6px; }
+  .ed-tabs button.on, .ed-ctl button.ok{ background:#155E45; border-color:#155E45; color:#fff; }
+  .ed-wrap{ margin:8px 0; text-align:center; }
+  #edCv{ max-width:100%; max-height:300px; touch-action:none; cursor:crosshair; border-radius:6px; background:repeating-conic-gradient(#e4e4de 0 25%, #fff 0 50%) 0 0/16px 16px; }
+  .ed-ctl{ display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-top:6px; font-size:12px; }
+  .ed-ctl label{ display:flex; gap:6px; align-items:center; }
   .ci-msg{ font-size:12px; color:var(--muted); margin:6px 0 0; min-height:16px; }
   .ci-msg.err{ color:#b3261e; }
   .ci-prev{ display:flex; align-items:center; gap:10px; margin-top:10px; padding:8px 10px; background:#f7f6f1; border-radius:8px; font-size:12px; color:var(--muted); }
@@ -699,7 +710,19 @@ i.lp { font-style: normal; }
       <p class="ci-msg" id="ciWebMsg"></p>
       <p class="ci-credit">Fotos: <a href="https://pixabay.com" target="_blank" rel="noopener">Pixabay</a> (uso livre, sem necessidade de crédito).</p>
     </div>
-    <div class="ci-prev" id="ciPrev" style="display:none"><img id="ciPrevImg" alt=""><span>Imagem escolhida</span></div>
+    <div class="ci-prev" id="ciPrev" style="display:none"><img id="ciPrevImg" alt=""><span>Imagem escolhida</span><button type="button" id="ciEditBtn" class="ci-edit">✂ Cortar / tirar fundo</button></div>
+    <div class="ci-ed" id="ciEd" hidden>
+      <div class="ed-tabs"><button type="button" data-m="crop" class="on">Cortar</button><button type="button" data-m="bg">Tirar fundo</button></div>
+      <p class="ci-msg" id="edHint"></p>
+      <div class="ed-wrap"><canvas id="edCv"></canvas></div>
+      <div class="ed-ctl" id="edCrop"><button type="button" id="edApplyCrop">Aplicar corte</button></div>
+      <div class="ed-ctl" id="edBg" hidden>
+        <button type="button" id="edAuto">Fundo branco automático</button>
+        <label>Tolerância <input type="range" id="edTol" min="5" max="100" value="30"></label>
+        <button type="button" id="edClear">Limpar fundo</button>
+      </div>
+      <div class="ed-ctl"><button type="button" id="edReset">Voltar ao original</button><button type="button" class="ok" id="edOk">Usar esta imagem</button><button type="button" id="edClose">Fechar</button></div>
+    </div>
     <p class="ci-msg err" id="ciErr"></p>
     <div class="ci-actions">
       <button type="button" id="ciCancel">Cancelar</button>
@@ -1151,8 +1174,11 @@ const PT_EN = {garrafa:'bottle',pilha:'battery',bateria:'battery',lampada:'light
 function semAcento(t){ return t.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim(); }
 function trad(q){ return semAcento(q).split(/\s+/).map(w=>PT_EN[w]||w).join(' '); }
 
-function setPending(url){
+let ciOrigUrl = null;
+function setPending(url, isOrig){
   ciPending = url;
+  if(isOrig || !url) ciOrigUrl = url;
+  const ed = document.getElementById('ciEd'); if(ed && (isOrig || !url)) ed.hidden = true;
   const prev = document.getElementById('ciPrev');
   prev.style.display = url ? 'flex' : 'none';
   if(url) document.getElementById('ciPrevImg').src = url;
@@ -1173,7 +1199,7 @@ function openItemDialog(item){
   ['ciIconRes','ciWebRes'].forEach(id=>document.getElementById(id).innerHTML='');
   ['ciIconMsg','ciWebMsg'].forEach(id=>{ const m=document.getElementById(id); m.textContent=''; m.className='ci-msg'; });
   document.getElementById('ciFile').value = '';
-  setPending(item && item.src ? item.src : null);
+  setPending(item && item.src ? item.src : null, true);
   showPane('icon');
   if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open','');
   ciNome.focus();
@@ -1187,7 +1213,7 @@ function reduzir(blob){
     const url = URL.createObjectURL(blob);
     const im = new Image();
     im.onload = ()=>{
-      const max = 200, r = Math.min(1, max/Math.max(im.width, im.height));
+      const max = 640, r = Math.min(1, max/Math.max(im.width, im.height));
       const c = document.createElement('canvas');
       c.width = Math.max(1, Math.round(im.width*r)); c.height = Math.max(1, Math.round(im.height*r));
       const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0,0,c.width,c.height);
@@ -1237,7 +1263,7 @@ document.getElementById('ciIconQ').addEventListener('keydown', e=>{ if(e.key==='
 document.getElementById('ciFile').addEventListener('change', async e=>{
   const f = e.target.files[0], msg = document.getElementById('ciFotoMsg');
   if(!f) return;
-  try{ setPending(await reduzir(f)); msg.textContent='Foto pronta.'; }
+  try{ setPending(await reduzir(f), true); msg.textContent='Foto pronta.'; }
   catch(err){ msg.textContent='Não consegui ler esta imagem. Tente outro arquivo (JPG ou PNG).'; }
 });
 
@@ -1263,7 +1289,7 @@ async function buscarFotos(){
         try{
           const ir = await fetch(PIX+'?img='+encodeURIComponent(h.full));
           if(!ir.ok) throw new Error('http '+ir.status);
-          setPending(await reduzir(await ir.blob()));
+          setPending(await reduzir(await ir.blob()), true);
           msg.textContent='';
         }catch(e){ msg.className='ci-msg err'; msg.textContent='Não consegui baixar esta foto. Tente outra.'; }
       });
@@ -1273,6 +1299,121 @@ async function buscarFotos(){
 }
 document.getElementById('ciWebGo').addEventListener('click', buscarFotos);
 document.getElementById('ciWebQ').addEventListener('keydown', e=>{ if(e.key==='Enter'){ e.preventDefault(); buscarFotos(); } });
+
+/* --- editor de imagem: cortar e tirar fundo --- */
+(function(){
+  const cv = document.getElementById('edCv'), cx = cv.getContext('2d');
+  const hint = document.getElementById('edHint'), panel = document.getElementById('ciEd');
+  let base = null, seeds = [], tol = 30, mode = 'crop', sel = null, drag = null;
+  const HINT = {crop:'Arraste sobre a imagem para marcar a parte que fica e clique em "Aplicar corte".', bg:'Clique no fundo que deve sumir. Ajuste a tolerância se sobrar fundo ou se comer o objeto. Pode clicar várias vezes.'};
+  function load(url){
+    return new Promise(res=>{
+      const im = new Image();
+      im.onload = ()=>{
+        const k = Math.min(1, 640/Math.max(im.naturalWidth||640, im.naturalHeight||640));
+        base = document.createElement('canvas');
+        base.width = Math.max(1, Math.round((im.naturalWidth||640)*k)); base.height = Math.max(1, Math.round((im.naturalHeight||640)*k));
+        base.getContext('2d').drawImage(im,0,0,base.width,base.height);
+        seeds = []; sel = null; res();
+      };
+      im.onerror = ()=>{ hint.textContent = 'Não consegui abrir esta imagem para editar.'; };
+      im.src = url;
+    });
+  }
+  function fill(data, w, h, sx, sy, thr){
+    const d = data.data, vis = new Uint8Array(w*h), i0 = (sy*w+sx)*4;
+    if(d[i0+3] === 0) return;
+    const r0=d[i0], g0=d[i0+1], b0=d[i0+2], t2 = thr*thr, st = [sx, sy];
+    const ok = p=>{ const i=p*4; const dr=d[i]-r0, dg=d[i+1]-g0, db=d[i+2]-b0; return d[i+3]===0 || dr*dr+dg*dg+db*db <= t2; };
+    while(st.length){
+      const y = st.pop(), x = st.pop(), p = y*w+x;
+      if(vis[p] || !ok(p)) continue;
+      vis[p] = 1;
+      if(x>0) st.push(x-1,y); if(x<w-1) st.push(x+1,y); if(y>0) st.push(x,y-1); if(y<h-1) st.push(x,y+1);
+    }
+    // um pixel de borda também sai, para não sobrar halo claro
+    const edge = new Uint8Array(w*h), t3 = (thr*1.8)*(thr*1.8);
+    for(let y=1;y<h-1;y++) for(let x=1;x<w-1;x++){
+      const p=y*w+x; if(vis[p]) continue;
+      if(vis[p-1]||vis[p+1]||vis[p-w]||vis[p+w]){ const i=p*4, dr=d[i]-r0, dg=d[i+1]-g0, db=d[i+2]-b0; if(dr*dr+dg*dg+db*db <= t3) edge[p]=1; }
+    }
+    for(let p=0;p<w*h;p++) if(vis[p]||edge[p]) d[p*4+3] = 0;
+  }
+  function result(){
+    const c = document.createElement('canvas'); c.width = base.width; c.height = base.height;
+    const g = c.getContext('2d'); g.drawImage(base,0,0);
+    if(seeds.length){
+      const img = g.getImageData(0,0,c.width,c.height);
+      seeds.forEach(s=>fill(img, c.width, c.height, s[0], s[1], tol*3));
+      g.putImageData(img,0,0);
+    }
+    return c;
+  }
+  function draw(){
+    cv.width = base.width; cv.height = base.height;
+    cx.clearRect(0,0,cv.width,cv.height);
+    cx.drawImage(result(),0,0);
+    if(mode==='crop' && sel && sel.w>2 && sel.h>2){
+      cx.fillStyle='rgba(0,0,0,.45)';
+      cx.fillRect(0,0,cv.width,sel.y); cx.fillRect(0,sel.y+sel.h,cv.width,cv.height-sel.y-sel.h);
+      cx.fillRect(0,sel.y,sel.x,sel.h); cx.fillRect(sel.x+sel.w,sel.y,cv.width-sel.x-sel.w,sel.h);
+      cx.strokeStyle='#fff'; cx.lineWidth=2; cx.setLineDash([6,4]); cx.strokeRect(sel.x,sel.y,sel.w,sel.h);
+      cx.setLineDash([]);
+    }
+  }
+  function pos(e){
+    const r = cv.getBoundingClientRect();
+    return [Math.max(0,Math.min(cv.width-1, Math.round((e.clientX-r.left)*cv.width/r.width))), Math.max(0,Math.min(cv.height-1, Math.round((e.clientY-r.top)*cv.height/r.height)))];
+  }
+  cv.addEventListener('pointerdown', e=>{
+    if(!base) return; const [x,y] = pos(e);
+    if(mode==='bg'){ seeds.push([x,y]); draw(); return; }
+    drag = [x,y]; sel = {x,y,w:0,h:0}; cv.setPointerCapture(e.pointerId);
+  });
+  cv.addEventListener('pointermove', e=>{
+    if(!drag) return; const [x,y] = pos(e);
+    sel = {x:Math.min(drag[0],x), y:Math.min(drag[1],y), w:Math.abs(x-drag[0]), h:Math.abs(y-drag[1])}; draw();
+  });
+  cv.addEventListener('pointerup', ()=>{ drag = null; });
+  function setMode(m){
+    mode = m;
+    document.querySelectorAll('.ed-tabs button').forEach(b=>b.classList.toggle('on', b.dataset.m===m));
+    document.getElementById('edCrop').hidden = m!=='crop'; document.getElementById('edBg').hidden = m!=='bg';
+    cv.style.cursor = 'crosshair'; hint.textContent = HINT[m]; if(base) draw();
+  }
+  document.querySelector('.ed-tabs').addEventListener('click', e=>{ const b=e.target.closest('button'); if(b) setMode(b.dataset.m); });
+  document.getElementById('edApplyCrop').addEventListener('click', ()=>{
+    if(!sel || sel.w<4 || sel.h<4){ hint.textContent = 'Arraste sobre a imagem para marcar o corte primeiro.'; return; }
+    const keep = result(), c = document.createElement('canvas'); c.width = sel.w; c.height = sel.h;
+    c.getContext('2d').drawImage(keep, sel.x, sel.y, sel.w, sel.h, 0, 0, sel.w, sel.h);
+    base = c; seeds = []; sel = null; draw();
+  });
+  document.getElementById('edAuto').addEventListener('click', ()=>{
+    const w = base.width-1, h = base.height-1; seeds = [[0,0],[w,0],[0,h],[w,h]]; draw();
+  });
+  document.getElementById('edClear').addEventListener('click', ()=>{ seeds = []; draw(); });
+  document.getElementById('edTol').addEventListener('input', e=>{ tol = +e.target.value; if(seeds.length) draw(); });
+  document.getElementById('edReset').addEventListener('click', async ()=>{ if(ciOrigUrl){ await load(ciOrigUrl); draw(); } });
+  document.getElementById('edClose').addEventListener('click', ()=>{ panel.hidden = true; });
+  document.getElementById('edOk').addEventListener('click', ()=>{
+    let c = result(), g = c.getContext('2d'), w = c.width, h = c.height;
+    const d = g.getImageData(0,0,w,h).data; let x0=w,y0=h,x1=-1,y1=-1, transp=false;
+    for(let y=0;y<h;y++) for(let x=0;x<w;x++){ if(d[(y*w+x)*4+3]>8){ if(x<x0)x0=x; if(x>x1)x1=x; if(y<y0)y0=y; if(y>y1)y1=y; } else transp=true; }
+    if(x1<0){ hint.textContent = 'Sobrou uma imagem vazia. Diminua a tolerância ou clique em "Limpar fundo".'; return; }
+    const out = document.createElement('canvas'), k = Math.min(1, 480/Math.max(x1-x0+1, y1-y0+1));
+    out.width = Math.max(1, Math.round((x1-x0+1)*k)); out.height = Math.max(1, Math.round((y1-y0+1)*k));
+    const og = out.getContext('2d');
+    if(!transp){ og.fillStyle='#fff'; og.fillRect(0,0,out.width,out.height); }
+    og.drawImage(c, x0, y0, x1-x0+1, y1-y0+1, 0, 0, out.width, out.height);
+    setPending(transp ? out.toDataURL('image/png') : out.toDataURL('image/jpeg', .9));
+    panel.hidden = true;
+  });
+  document.getElementById('ciEditBtn').addEventListener('click', async ()=>{
+    if(!ciPending) return;
+    await load(ciPending); panel.hidden = false; setMode('crop'); draw();
+    panel.scrollIntoView({block:'nearest'});
+  });
+})();
 
 /* --- salvar --- */
 document.getElementById('ciSave').addEventListener('click', ()=>{
