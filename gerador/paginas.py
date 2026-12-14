@@ -401,7 +401,7 @@ def oferta_implantacao(origem):
             f'<p>Para condomínios, escolas e empresas de Londrina e região. A gente monta a separação com vocês, do diagnóstico à rotina funcionando.</p>'
             f'<ol>{"".join(f"<li>{i}</li>" for i in itens)}</ol>'
             f'<p class="oferta-pgrs">Na empresa, a implantação pode fazer parte do PGRS, com MTR e Certificado de Destinação Final em dia.</p>'
-            f'<a class="oferta-btn" href="https://wa.me/{WHATSAPP}?text={msg}" target="_blank" rel="noopener" data-goatcounter-click="mawe-implantacao-{origem}">Pedir orçamento pelo WhatsApp</a></section>')
+            f'<a class="oferta-btn" href="{WHATSAPP}?text={msg}" target="_blank" rel="noopener" data-goatcounter-click="mawe-implantacao-{origem}">Pedir orçamento pelo WhatsApp</a></section>')
 
 def form_email(origem):
     """Captura de e-mail para empresas: boletim mensal. Sempre nas páginas para empresas (pedido da Jen, 07/12/2026)."""
