@@ -22,7 +22,19 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh release download receita-pr -p receita-pr.csv.gz -D "$RUNNER_TEMP" || true
-      - run: python3 coleta/coordenadas_cnefe.py "$RUNNER_TEMP/receita-pr.csv.gz"
+      - name: Baixar o CNEFE padronizado pelo Ipea
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release list -R ipeaGIT/padronizacao_cnefe --limit 5
+          TAG=$(gh release list -R ipeaGIT/padronizacao_cnefe --limit 1 --json tagName -q '.[0].tagName')
+          gh release view "$TAG" -R ipeaGIT/padronizacao_cnefe --json assets -q '.assets[]|.name+" "+(.size|tostring)'
+          mkdir -p "$RUNNER_TEMP/cnefe"
+          gh release download "$TAG" -R ipeaGIT/padronizacao_cnefe -p 'municipio_logradouro_numero_cep_localidade.parquet' -D "$RUNNER_TEMP/cnefe" \
+            || gh release download "$TAG" -R ipeaGIT/padronizacao_cnefe -p 'municipio_logradouro_numero_localidade.parquet' -D "$RUNNER_TEMP/cnefe"
+          ls -la "$RUNNER_TEMP/cnefe"
+      - run: pip install -q duckdb
+      - run: CNEFE_IPEA="$RUNNER_TEMP/cnefe" python3 coleta/coordenadas_cnefe.py "$RUNNER_TEMP/receita-pr.csv.gz"
       - run: |
           git config user.name "Desvia (automático)"
           git config user.email "actions@users.noreply.github.com"

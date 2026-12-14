@@ -3,6 +3,8 @@
 
 Fonte das coordenadas: Cadastro Nacional de Endereços para Fins Estatísticos (CNEFE),
 Censo 2022, do IBGE. Dado público, sem chave de API. Nada vem do Google.
+O FTP do IBGE não responde ao GitHub; por isso a ação usa a versão padronizada pelo Ipea
+(ipeaGIT/padronizacao_cnefe, a mesma do pacote geocodebr), apontada em CNEFE_IPEA.
 
 Endereço usado: o da Receita (release receita-pr, pelo CNPJ) quando houver; senão o da base.
 Cache: coleta/coordenadas-cache.csv (endereço normalizado -> resultado). Um endereço só é
@@ -159,6 +161,66 @@ def ler_cnefe(conteudo_zip):
     return ruas
 
 
+CODIGOS = {"Londrina": 4113700, "Maringá": 4115200, "Apucarana": 4101408, "Arapongas": 4101507,
+           "Rolândia": 4122404, "Cambé": 4103701, "Cambira": 4103958, "Ibiporã": 4109807,
+           "Mandaguari": 4114203, "Jandaia do Sul": 4111803, "Marialva": 4114807, "Sarandi": 4126256}
+
+
+def _col(cols, *opcoes):
+    for o in opcoes:
+        for c in cols:
+            if c.lower() == o:
+                return c
+    for o in opcoes:
+        for c in cols:
+            if o in c.lower():
+                return c
+    return None
+
+
+def ler_ipea(pasta, cidade):
+    """CNEFE padronizado pelo Ipea (ipeaGIT/padronizacao_cnefe, base do pacote geocodebr)."""
+    import duckdb
+    arqs = sorted(Path(pasta).glob("*.parquet"))
+    arq = next((a for a in arqs if "numero_cep" in a.name), None) or next((a for a in arqs if "numero" in a.name), None)
+    if not arq:
+        sys.exit(f"Arquivo do Ipea não encontrado em {pasta}: {[a.name for a in arqs]}")
+    con = duckdb.connect()
+    cols = [r[0] for r in con.execute(f"DESCRIBE SELECT * FROM read_parquet('{arq}')").fetchall()]
+    cm = _col(cols, "code_muni", "cod_municipio", "municipio")
+    cl = _col(cols, "logradouro", "nom_seglogr")
+    cn = _col(cols, "numero", "num_endereco")
+    cc = _col(cols, "cep")
+    clat = _col(cols, "lat", "latitude")
+    clon = _col(cols, "lon", "longitude", "lng")
+    if not all([cm, cl, cn, clat, clon]):
+        sys.exit(f"Colunas do arquivo do Ipea mudaram: {cols}")
+    if not getattr(ler_ipea, "_mostrou", False):
+        print(f"  Ipea: {arq.name}; colunas {cols}")
+        ler_ipea._mostrou = True
+    cod = CODIGOS.get(cidade)
+    tipo = con.execute(f"SELECT typeof({cm}) FROM read_parquet('{arq}') LIMIT 1").fetchone()[0]
+    filtro = f"{cm} = {cod}" if "INT" in tipo.upper() or "DOUBLE" in tipo.upper() else f"CAST({cm} AS VARCHAR) LIKE '{cod}%' OR upper({cm}) = '{sem_acento(cidade).upper()}'"
+    sel = f"SELECT {cl}, {cn}, {cc if cc else 'NULL'}, {clat}, {clon} FROM read_parquet('{arq}') WHERE {filtro}"
+    ruas = {}
+    for log, num, cep, lat, lng in con.execute(sel).fetchall():
+        if lat is None or lng is None:
+            continue
+        try:
+            num = int(re.sub(r"\D", "", str(num))) if num not in (None, "") else None
+        except ValueError:
+            num = None
+        cep = re.sub(r"\D", "", str(cep or ""))
+        for k in {chave_rua(str(log)), chave_rua(str(log), True)}:
+            if not k:
+                continue
+            d = ruas.setdefault(k, {"nome": str(log), "nums": {}, "todos": []})
+            d["todos"].append((float(lat), float(lng), cep))
+            if num:
+                d["nums"].setdefault(num, []).append((float(lat), float(lng), cep))
+    return ruas
+
+
 def mediana(pts):
     return round(statistics.median(p[0] for p in pts), 6), round(statistics.median(p[1] for p in pts), 6)
 
@@ -220,8 +282,10 @@ def main():
         for r in csv.DictReader(open(cache_p, encoding="utf-8")):
             cache[r["chave"]] = r
     cidades = sorted({p["Município sede"] for p in alvo})
-    lista = arquivos_pr()
-    print(f"{len(alvo)} pontos sem coordenada em {len(cidades)} cidades; {len(lista)} arquivos do CNEFE no PR")
+    import os
+    pasta_ipea = os.environ.get("CNEFE_IPEA")
+    lista = [] if pasta_ipea else arquivos_pr()
+    print(f"{len(alvo)} pontos sem coordenada em {len(cidades)} cidades; fonte: {'Ipea' if pasta_ipea else 'IBGE'}")
     saida, por_cidade = [], {}
     for cid in cidades:
         do_cid = [p for p in alvo if p["Município sede"] == cid]
@@ -236,6 +300,9 @@ def main():
             if chave in cache:
                 res = {k: cache[chave].get(k, "") for k in ("Precisão", "Lat", "Lng", "Rua no CNEFE", "Nº no CNEFE", "Registros")}
             else:
+                if ruas is None and pasta_ipea:
+                    ruas = ler_ipea(pasta_ipea, cid)
+                    print(f"  {cid}: {len(ruas)} nomes de rua no CNEFE (Ipea)")
                 if ruas is None:
                     h = arquivo_da_cidade(lista, cid)
                     if not h:
