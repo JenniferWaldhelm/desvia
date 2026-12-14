@@ -882,6 +882,9 @@ def cartao(p, cidade_slug):
         selos += [f'<span class="selo ok" title="Situação cadastral ativa na Receita Federal">{esc(c)}</span>' for c in ck]
         if cf:
             selos.append('<span class="selo ok" title="A própria empresa conferiu os dados">Confirmado pela empresa</span>')
+        rp = hub.rapp_selo(p)
+        if rp:
+            selos.append(f'<span class="selo ok" title="Declarou ao IBAMA no RAPP (declaração da própria empresa): {esc(rp)}">Declarada ao IBAMA</span>')
         if selos:
             partes.append(f'<p class="selos-ponto">{"".join(selos)}</p>')
         if p["CNPJ"].strip():
