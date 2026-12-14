@@ -1,0 +1,33 @@
+name: Empresas da Receita por CNAE
+
+# Lista as empresas ativas de um CNAE principal nas cidades pedidas, com a licença do IAT pelo CNPJ.
+# Grava coleta/receita-cnae-<cnae>.csv. Não altera o site nem a planilha.
+on:
+  workflow_dispatch:
+    inputs:
+      cnae:
+        description: "Começo do CNAE principal (ex.: 4771 = farmácias)"
+        default: "4771"
+      cidades:
+        description: "Cidades, separadas por vírgula"
+        default: "Rolândia,Cambé,Londrina"
+
+permissions:
+  contents: write
+
+jobs:
+  listar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python3 coleta/receita_por_cnae.py "${{ inputs.cnae }}" "${{ inputs.cidades }}"
+      - run: |
+          git config user.name "Desvia (automático)"
+          git config user.email "actions@users.noreply.github.com"
+          git add coleta/receita-cnae-*.csv
+          git diff --cached --quiet || git commit -m "Empresas da Receita por CNAE (${{ inputs.cnae }})"
+          git pull --rebase -q && git push
