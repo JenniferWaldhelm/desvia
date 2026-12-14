@@ -47,6 +47,7 @@ BASES = [
     ("destinador", "destinador", "RAPP/residuoSolidosDestinador/relatorio.csv"),
     ("armazenador", "armazenador", "RAPP/residuoSolidosArmazenador/relatorio.csv"),
     ("gerador", "gerador", "RAPP/residuoSolidosGerador/relatorio.csv"),
+    ("transportador", "transportador", "RAPP/residuoSolidosTransportador/relatorio.csv"),
     ("produtos-reciclados", "reciclador", "RAPP/produtosReciclados/relatorio.csv"),
     ("pilhas-reciclador", "reciclador", "PILHAS_BATERIAS_RECICLADOR/pilhas_baterias_reciclador.csv"),
     ("pilhas-fabricante-destinacao", "destinador",
@@ -82,6 +83,7 @@ OUTROS_PAPEIS = {
     "armazenador": ["gerador", "destinador", "destino"],
     "gerador": ["destinador", "armazenador", "destino"],
     "reciclador": ["fornecedor", "origem", "gerador"],
+    "transportador": ["gerador", "destinador", "armazenador"],
 }
 
 
@@ -275,7 +277,7 @@ def main():
             "Categorias que faltam no Desvia": ", ".join(novas),
         })
     # quem já está no Desvia primeiro; depois quem recebe resíduo de terceiros
-    ordem = {"destinador": 0, "armazenador": 1, "reciclador": 2, "gerador": 3}
+    ordem = {"destinador": 0, "armazenador": 1, "transportador": 2, "reciclador": 3, "gerador": 4}
     saida.sort(key=lambda s: (0 if s["No Desvia (ID)"] else 1,
                               min(ordem.get(p, 9) for p in s["Papel no RAPP"].split(", ")), s["Município"], s["Razão social"]))
     campos2 = ["CNPJ", "Razão social", "Município", "Papel no RAPP", "Anos", "Nº de tipos que recebe",
