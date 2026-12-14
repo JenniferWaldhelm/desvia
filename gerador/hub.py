@@ -265,6 +265,8 @@ def rapp_selo(p):
     if p["Tipo de ponto"] not in EMPRESA_TIPOS:
         return ""
     c = re.sub(r"\D", "", p["CNPJ"])
+    if not c:
+        return ""
     nomes = {"destinador": "destinadora", "armazenador": "armazenadora", "transportador": "transportadora"}
     itens = [(nomes[k], a) for k, a in _RAPP.get(c, []) if k in nomes]
     if not itens:
