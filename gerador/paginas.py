@@ -684,6 +684,51 @@ def pedir_cidade():
             f'<a href="{link}" target="_blank" rel="noopener">Peça para incluir</a>. As mais pedidas entram primeiro.</p>')
 
 
+def sobre(hoje, cidades):
+    lista = ", ".join(cidades[:-1]) + " e " + cidades[-1] if len(cidades) > 1 else "".join(cidades)
+    return f"""<nav class="trilha" aria-label="Você está em"><a href="../">Início</a> › Sobre o Desvia</nav>
+<h1>Sobre o Desvia</h1>
+<p class="resposta">O Desvia mostra onde levar cada resíduo e se o local tem licença ambiental. É gratuito e você não precisa se cadastrar.</p>
+<section class="texto">
+<h2>O que o Desvia faz</h2>
+<p>Hoje, a informação sobre resíduos fica espalhada. A Receita Federal mostra o que a empresa faz, mas não mostra a licença. A licença fica no Ibama, no Instituto Água e Terra (IAT) ou na prefeitura, cada um com o seu sistema. As regras para o morador ficam no plano municipal de resíduos. O Desvia junta tudo em uma só busca.</p>
+<p>Hoje o Desvia cobre {len(cidades)} cidades do norte do Paraná: {lista}.</p>
+
+<h2>De onde vêm os dados</h2>
+<p>Usamos só dados públicos. Cada local mostra a fonte e a data da consulta.</p>
+<ul>
+<li><b>Instituto Água e Terra (IAT):</b> licenças ambientais emitidas no Paraná.</li>
+<li><b>Ibama:</b> Cadastro Técnico Federal (CTF), com as atividades que a empresa declara.</li>
+<li><b>Receita Federal:</b> CNPJ, situação da empresa e endereço.</li>
+<li><b>Prefeituras:</b> planos municipais de resíduos, pontos de entrega e coleta.</li>
+<li><b>Programas de logística reversa:</b> pontos de entrega de pilhas, eletrônicos, lâmpadas, pneus, embalagens de óleo e medicamentos.</li>
+<li><b>Instituto Brasileiro de Geografia e Estatística (IBGE):</b> localização no mapa a partir do endereço, pelo cadastro de endereços do Censo 2022.</li>
+</ul>
+<p>Empresas que se cadastram pelo formulário entram depois que verificamos o CNPJ e a licença nessas bases.</p>
+
+<h2>Como mostramos a licença</h2>
+<p>A licença é uma informação, não uma nota para a empresa. Quando não achamos a licença, escrevemos "licença não localizada nas bases consultadas". Isso não quer dizer que a empresa está irregular: a licença pode estar em outro órgão ou com outro número.</p>
+<p>Ninguém paga para aparecer antes na lista nem para ter selo.</p>
+
+<h2 id="linguagem-simples">Escrito em Linguagem Simples</h2>
+<p>Linguagem Simples é escrever de um jeito que a pessoa encontre o que precisa, entenda e consiga usar a informação logo na primeira leitura.</p>
+<p>A Lei 15.263/2025, a Política Nacional de Linguagem Simples, obriga os órgãos públicos a se comunicar assim com a população. O Desvia não é órgão público, mas segue a mesma lei por escolha, junto com a norma ABNT NBR ISO 24495-1:2024.</p>
+<p>Na prática, isso quer dizer:</p>
+<ul>
+<li><b>O mais importante vem primeiro:</b> onde levar o resíduo aparece antes da explicação.</li>
+<li><b>Títulos que dizem o que você vai encontrar</b> na página.</li>
+<li><b>Frases curtas,</b> em ordem direta e com uma ideia por parágrafo.</li>
+<li><b>Siglas e termos técnicos explicados</b> na primeira vez, como Plano de Gerenciamento de Resíduos Sólidos (PGRS), Manifesto de Transporte de Resíduos (MTR) e Certificado de Destinação Final (CDF).</li>
+<li><b>Listas e tabelas</b> quando ajudam a comparar.</li>
+</ul>
+<p><b>Achou um texto difícil?</b> Avise pelo <a href="{WHATSAPP}?text={urllib.parse.quote('Olá! Achei um texto difícil no Desvia. Página: ')}" target="_blank" rel="noopener" data-goatcounter-click="sobre-texto-dificil">WhatsApp</a> e diga qual página. A gente reescreve.</p>
+
+<h2>Quem mantém</h2>
+<p>O Desvia é mantido pela Mawé, consultoria ambiental de Londrina. A consultoria é um serviço à parte: aparecer no Desvia não depende de contratar a Mawé.</p>
+<p class="atualizado">Atualizada em {hoje:%d/%m/%Y}.</p>
+</section>"""
+
+
 def privacidade(hoje):
     return f"""<nav class="trilha" aria-label="Você está em"><a href="../">Início</a> › Cookies e privacidade</nav>
 <h1>Política de cookies e privacidade</h1>

@@ -884,7 +884,7 @@ def pagina(titulo, descricao, url, raiz, corpo, jsonld, mapa=False, v2=False):
 {compartilhar_v2(url, titulo) if v2 else compartilhar(url, titulo)}
 <footer><p>O Desvia reúne, em uma só busca, dados públicos do Instituto Água e Terra (IAT), do Cadastro Técnico Federal do Ibama e das prefeituras. A situação da licença vale para a data da consulta, mostrada em cada empresa. Para ter certeza, consulte o órgão ambiental.</p>
 <nav class="rodape-links" aria-label="Rodapé">
-  <div><b>Desvia</b><a href="{raiz}">Buscar onde descartar</a><a href="{raiz}guias/">Guias por resíduo</a><a href="{raiz}empresas/">Para empresas</a><a href="{raiz}privacidade/">Cookies e privacidade</a></div>
+  <div><b>Desvia</b><a href="{raiz}">Buscar onde descartar</a><a href="{raiz}guias/">Guias por resíduo</a><a href="{raiz}empresas/">Para empresas</a><a href="{raiz}sobre/">Sobre o Desvia</a><a href="{raiz}privacidade/">Cookies e privacidade</a></div>
 {"" if v2 else '  <div><b>Cidades</b>' + "".join(f'<a href="{raiz}residuos/{c}/">{esc(n)}</a>' for c, n in CIDADES.items()) + '</div>'}
   <div><b>Contato</b><a href="{site_desvia.WHATSAPP}" target="_blank" rel="noopener">WhatsApp</a><a href="{site_desvia.CADASTRO}" target="_blank" rel="noopener">Cadastre sua empresa</a></div>
 </nav>{('<p class="rod-cidades"><b>Cidades:</b> ' + " · ".join(f'<a href="{raiz}residuos/{c}/">{esc(n)}</a>' for c, n in CIDADES.items()) + '</p>') if v2 else ""}<p class="rod-mawe">O Desvia é mantido pela <a href="https://projetomawe.com.br/" target="_blank" rel="noopener" data-goatcounter-click="mawe-rodape">Mawé</a>, consultoria ambiental. Nenhuma empresa paga para aparecer na lista.</p>{'<div class="rod-marca" aria-hidden="true">desvia</div>' if v2 else ""}</footer>
@@ -1403,6 +1403,17 @@ def gerar():
                "Quais dados o Desvia coleta, para que usa os cookies do Google Analytics e como mudar sua escolha.",
                f"{BASE_URL}/privacidade/", "../", site_desvia.privacidade(HOJE), []), encoding="utf-8")
     urls.append((f"{BASE_URL}/privacidade/", "0.2"))
+
+    # sobre o Desvia (fontes, licença, Linguagem Simples)
+    pasta_sobre = RAIZ / "sobre"
+    pasta_sobre.mkdir(exist_ok=True)
+    (pasta_sobre / "index.html").write_text(
+        pagina("Sobre o Desvia: fontes dos dados e Linguagem Simples | Desvia",
+               "De onde vêm os dados do Desvia, como mostramos a licença ambiental e por que escrevemos em Linguagem Simples.",
+               f"{BASE_URL}/sobre/", "../", site_desvia.sobre(HOJE, sorted(CIDADES.values())),
+               [{"@context": "https://schema.org", "@type": "AboutPage", "name": "Sobre o Desvia",
+                 "url": f"{BASE_URL}/sobre/", "inLanguage": "pt-BR"}]), encoding="utf-8")
+    urls.append((f"{BASE_URL}/sobre/", "0.4"))
 
     # página para empresas (checklist, calendário, serviços)
     pasta_emp = RAIZ / "empresas"
