@@ -1,9 +1,9 @@
-# RAPP/IBAMA no Paraná (25/11/2026)
+# RAPP/IBAMA no Paraná (14/12/2026)
 
-- Linhas do Paraná: 232648
-- Empresas (CNPJ) do Paraná: 9329
-- Já estão no Desvia: 83 (16 com categorias que faltam no cadastro)
-- Recebem resíduo de terceiros e não estão no Desvia: 260
+- Linhas do Paraná: 239440
+- Empresas (CNPJ) do Paraná: 9380
+- Já estão no Desvia: 108 (16 com categorias que faltam no cadastro)
+- Recebem resíduo de terceiros e não estão no Desvia: 396
 - Recebem cinza (destinador, armazenador ou reciclador): 38
 
 ## Avisos
@@ -34,6 +34,13 @@ Confira se cada campo caiu na coluna certa. Se não, ajuste CAMPOS ou NAO_SAO no
 - Linhas: 2811397; no Paraná: 215787
 - Campos: cnpj → `CNPJ do gerador`; razao → `Razão Social do gerador`; uf → `Estado`; municipio → `Município`; codigo_residuo → `Cód. Resíduo`; residuo → `Tipo de Resíduo`; classe → `Classificação Resíduo`; ano → `Ano da geração`; quantidade → `Quantidade Gerada`; unidade → `Unidade`
 - Cabeçalho completo: `CNPJ do gerador` | `Razão Social do gerador` | `Estado` | `Município` | `Código da Categoria` | `Categoria de Atividade` | `Código do Detalhe` | `Detalhe` | `Ano da geração` | `Cód. Resíduo` | `Tipo de Resíduo` | `Quantidade Gerada` | `Unidade` | `Classificação Resíduo` | `Situação Cadastral`
+
+### transportador (transportador)
+
+- Arquivo: 16.3 MB, separador `;`, codificação utf-8-sig
+- Linhas: 114852; no Paraná: 6792
+- Campos: cnpj → `CNPJ do transportador`; razao → `Razão Social do transportador`; uf → `Estado`; municipio → `Município`; ano → `Ano`
+- Cabeçalho completo: `CNPJ do transportador` | `Razão Social do transportador` | `Estado` | `Município` | `Ano` | `CNPJ da origem` | `Razão social da origem` | `Situação Cadastral`
 
 ### produtos-reciclados (reciclador)
 
