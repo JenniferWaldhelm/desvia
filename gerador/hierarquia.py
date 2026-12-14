@@ -51,7 +51,7 @@ HIERARQUIA = {
         "reusar": "Móvel e colchão em bom estado podem ser doados a entidades beneficentes, bazares e brechós, ou vendidos. Muitos buscam em casa.",
         "consertar": "Pé quebrado, porta solta, estofado rasgado e gaveta emperrada costumam ter conserto com marceneiro ou tapeceiro, por menos que um móvel novo.",
         "reciclar": "Sem conserto, separe o que dá: madeira, metal e espuma têm reciclagem em algumas cidades.",
-        "final": "O que sobrar vai para o ecoponto ou a coleta de volumosos da prefeitura. Nunca deixe na calçada ou em terreno baldio.",
+        "final": "O que sobrar vai para o ecoponto ou para a coleta de volumosos da prefeitura. Não abandone na calçada nem em terreno baldio.",
     },
     "texteis": {
         "reusar": "Roupa, sapato, cobertor e tecido em bom estado podem ser doados a entidades e bazares beneficentes, ou vendidos em brechó.",
