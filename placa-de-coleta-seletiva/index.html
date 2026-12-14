@@ -955,14 +955,20 @@ function saveCustom(){ try{ localStorage.setItem(CUSTOM_KEY, JSON.stringify(cust
 let orgOn = false;
 const ORG_EXTRA = aduboItems.filter(x=>['banana','orange','coffee','restos','cascaovo','ossos'].includes(x.id))
   .map(x=>Object.assign({}, x, {id:'o_'+x.id, org:true}));
+/* ajustes do usuário nos itens que já vêm prontos (só no navegador) */
+const OV_KEY = 'desvia_placa_ov_v1';
+let ovr = {};
+try{ ovr = JSON.parse(localStorage.getItem(OV_KEY) || '{}') || {}; }catch(e){ ovr = {}; }
+function saveOv(){ try{ localStorage.setItem(OV_KEY, JSON.stringify(ovr)); return true; }catch(e){ return false; } }
 function itemsOf(key){
   let base = modes[key].items;
   if(key === 'enterrado' && orgOn) base = base.concat(ORG_EXTRA);
+  if(!modes[key].single){ const o = ovr[key] || {}; base = base.map(c=>o[c.id] ? Object.assign({}, c, o[c.id], {ed:true}) : c); }
   return base.concat(customByMode[key]);
 }
 function esc(t){ return String(t==null?'':t).replace(/[&<>"']/g, ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch])); }
-function nm(c){ return c.custom ? esc(c.name) : c.name; }
-function ds(c){ return c.custom ? esc(c.desc) : c.desc; }
+function nm(c){ return (c.custom||c.ed) ? esc(c.name) : c.name; }
+function ds(c){ return (c.custom||c.ed) ? esc(c.desc) : c.desc; }
 const selectedByMode = {
   segregacao: new Set(['papel','plastico','organico']),
   adubo: new Set(['banana','orange','coffee']),
@@ -1033,9 +1039,16 @@ function buildCatGrid(){
         <div class="name">${nm(c)}</div>
         ${c.code ? `<div class="code">${c.code}</div>` : ''}
       </div>
-      ${c.custom ? '<div class="mini"><button type="button" data-act="edit" title="Editar">✎</button><button type="button" data-act="del" title="Remover">✕</button></div>' : ''}`;
+      ${c.custom ? '<div class="mini"><button type="button" data-act="edit" title="Editar">✎</button><button type="button" data-act="del" title="Remover">✕</button></div>' : (m.single ? '' : '<div class="mini"><button type="button" data-act="edit" title="Editar nome, descrição ou imagem">✎</button>' + (c.ed ? '<button type="button" data-act="restore" title="Voltar ao original">↺</button>' : '') + '</div>')}`;
+    const be = card.querySelector('[data-act=edit]');
+    if(be) be.addEventListener('click', ev=>{ ev.stopPropagation(); openItemDialog(c); });
+    const br = card.querySelector('[data-act=restore]');
+    if(br) br.addEventListener('click', ev=>{
+      ev.stopPropagation();
+      if(ovr[currentMode]){ delete ovr[currentMode][c.id]; saveOv(); }
+      buildCatGrid(); render();
+    });
     if(c.custom){
-      card.querySelector('[data-act=edit]').addEventListener('click', ev=>{ ev.stopPropagation(); openItemDialog(c); });
       card.querySelector('[data-act=del]').addEventListener('click', ev=>{
         ev.stopPropagation();
         if(!confirm('Remover "'+c.name+'" da lista?')) return;
@@ -1294,7 +1307,7 @@ function showPane(name){
 }
 document.getElementById('ciTabs').addEventListener('click', e=>{ const b=e.target.closest('button'); if(b) showPane(b.dataset.pane); });
 
-let ciPickOnly = false;
+let ciPickOnly = false, ciInitial = null;
 function openItemDialog(item, pickOnly){
   ciEditing = item || null;
   ciPickOnly = !!pickOnly;
@@ -1307,7 +1320,8 @@ function openItemDialog(item, pickOnly){
   ['ciIconRes','ciWebRes'].forEach(id=>document.getElementById(id).innerHTML='');
   ['ciIconMsg','ciWebMsg'].forEach(id=>{ const m=document.getElementById(id); m.textContent=''; m.className='ci-msg'; });
   document.getElementById('ciFile').value = '';
-  setPending(item && item.src ? item.src : null, true);
+  ciInitial = item ? (item.src || (item.img && IMG[item.img]) || null) : null;
+  setPending(ciInitial, true);
   showPane('icon');
   if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open','');
   ciNome.focus();
@@ -1534,6 +1548,18 @@ document.getElementById('ciSave').addEventListener('click', ()=>{
   if(!nome){ ciErr.textContent = 'Dê um nome ao item.'; ciNome.focus(); return; }
   const desc = ciDesc.value.trim();
   const list = customByMode[currentMode];
+  if(ciEditing && !ciEditing.custom){
+    const orig = modes[currentMode].items.concat(ORG_EXTRA).find(x=>x.id===ciEditing.id) || {};
+    const mo = (ovr[currentMode] = ovr[currentMode] || {});
+    const ov = Object.assign({}, mo[ciEditing.id] || {});
+    if(nome !== orig.name) ov.name = nome; else delete ov.name;
+    if(desc !== (orig.desc || '')) ov.desc = desc; else delete ov.desc;
+    if(ciPending && ciPending !== ciInitial) ov.src = ciPending;
+    if(ov.name !== undefined || ov.desc !== undefined){ ov.name = ov.name !== undefined ? ov.name : orig.name; ov.desc = ov.desc !== undefined ? ov.desc : (orig.desc || ''); }
+    if(Object.keys(ov).length) mo[ciEditing.id] = ov; else delete mo[ciEditing.id];
+    if(!saveOv()){ ciErr.textContent = 'Alteração aplicada, mas o navegador não deixou guardar para a próxima visita.'; }
+    dlg.close(); buildCatGrid(); render(); return;
+  }
   if(ciEditing){
     ciEditing.name = nome; ciEditing.desc = desc;
     if(ciPending){ ciEditing.src = ciPending; delete ciEditing.emoji; }
