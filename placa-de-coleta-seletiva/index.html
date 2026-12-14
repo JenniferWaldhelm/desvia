@@ -548,6 +548,10 @@ i.lp { font-style: normal; }
             <option value="portrait">A4 em pé (retrato)</option>
             <option value="landscape">A4 deitada (paisagem)</option>
           </optgroup>
+          <optgroup label="Folha A3 (com margem)">
+            <option value="a3p">A3 em pé (retrato)</option>
+            <option value="a3l">A3 deitada (paisagem)</option>
+          </optgroup>
           <optgroup label="Tamanho exato da placa (cm)">
             <option value="15x20">15 × 20 cm — placa individual</option>
             <option value="20x30">20 × 30 cm — identificação de coletores</option>
@@ -1117,7 +1121,15 @@ function render(){
   cs.style.display = fv === 'custom' ? 'flex' : 'none';
   let pg = document.getElementById('pageStyle');
   if(!pg){ pg = document.createElement('style'); pg.id = 'pageStyle'; document.head.appendChild(pg); }
-  if(fv === 'portrait' || fv === 'landscape'){
+  if(fv === 'a3p' || fv === 'a3l'){
+    /* A3 (297 x 420 mm) com 12 mm de margem: placa de 273 x 396 mm */
+    const land = fv === 'a3l', Wm = land ? 396 : 273, Hm = land ? 273 : 396;
+    plate.classList.toggle('landscape', land);
+    plate.style.aspectRatio = Wm + ' / ' + Hm;
+    const dw = land ? 640 : 420, dh = dw * Hm / Wm, z = (Wm / 25.4 * 96) / dw;
+    pg.textContent = '@page{ size:A3 ' + (land ? 'landscape' : 'portrait') + '; margin:0; }' +
+      '@media print{ .layout .stage{ padding-top:12mm !important; } .plate, .plate.landscape{ width:' + dw + 'px !important; height:' + dh.toFixed(2) + 'px !important; zoom:' + z.toFixed(4) + '; } }';
+  } else if(fv === 'portrait' || fv === 'landscape'){
     plate.classList.toggle('landscape', fv === 'landscape');
     plate.style.aspectRatio = '';
     pg.textContent = '@page{ size:A4 ' + fv + '; margin:0; } @media print{ .layout .stage{ padding-top:12mm !important; } }';
