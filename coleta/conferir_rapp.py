@@ -1,6 +1,6 @@
 """Cruza dados/pontos.csv com o RAPP/IBAMA (coleta/ibama-rapp-pr.csv) e escreve coleta/ibama-conferencia.md.
 Só leitura: não altera a planilha nem o site."""
-import csv, re
+import csv, re, datetime
 from collections import defaultdict
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent
@@ -11,7 +11,14 @@ for x in csv.DictReader(open(R / "coleta/ibama-rapp-pr.csv", encoding="utf-8")):
         rapp[d(x["CNPJ"])][x["Papel"]].add(x["Ano"])
 ok, sem_rapp, venc = [], [], []
 for p in csv.DictReader(open(R / "dados/pontos.csv", encoding="utf-8")):
-    c = d(p["CNPJ"]); st = p["Status licença (auto)"]
+    c = d(p["CNPJ"])
+    # a coluna "Status licença (auto)" da planilha diverge da validade em algumas linhas; o site recalcula pela validade
+    try:
+        v = datetime.datetime.strptime(p["Validade licença"].strip(), "%d/%m/%Y").date()
+        hoje = datetime.date.today()
+        st = "Vencida" if v < hoje else ("Vencendo" if (v - hoje).days < 60 else "Válida")
+    except ValueError:
+        st = "Não localizada"
     tipo = p["Tipo de ponto"]
     if not c or "tratamento" not in tipo.lower() and "destina" not in tipo.lower() and "coleta" not in p["Serviço"].lower():
         continue

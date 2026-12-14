@@ -1,12 +1,20 @@
 # Conferência entre IAT/planilha e RAPP/IBAMA
 
 - Empresas de coleta/destinação com CNPJ que aparecem no RAPP: 59
-- Aparecem no RAPP mas a licença vencida ou não localizada na planilha (revisar): 7
+- Aparecem no RAPP mas a licença vencida ou não localizada na planilha (revisar): 15
 - Licença válida e nunca aparecem no RAPP (normal para quem só recebe resíduo classe II/RCC): 155
 
 ## Revisar: aparece no RAPP, licença vencida ou não localizada
 
 - Maringá Orgânicos (CCGP Usina de Compostagem) (Maringá): Vencida; RAPP: destinador (2022)
+- DJ – Laminação de Pneus Ltda (Arapongas): Vencida; RAPP: reciclador (2012)
+- Contínua Logística e Transportes Eireli (Londrina): Vencida; RAPP: transportador (2020)
+- Ferro Velho Batista Ltda (Londrina): Vencida; RAPP: destinador (2014); reciclador (2010)
+- L J Ambiental Coleta de Resíduos Ltda (Nova Ambiental) (Londrina): Vencida; RAPP: transportador (2025)
+- MGR - Maringá Gerenciamento de Resíduos Ltda (Maringá): Vencida; RAPP: armazenador (2013); destinador (2024); reciclador (2013); transportador (2025)
+- Emtre - Empresa Maring. de Trat. de Efluentes Ltda. (Maringá): Vencida; RAPP: armazenador (2019)
+- GXS Ferro e Aço Ltda. (Maringá): Vencida; RAPP: destinador (2022)
+- Borges Resíduos Ltda (Maringá): Vencida; RAPP: armazenador (2026); destinador (2023)
 - Renovace Brasil Tratamento de Resíduos Ltda (Maringá): Não localizada; RAPP: destinador (2012)
 - Reciclagem Guaiapó Ltda (Maringá): Não localizada; RAPP: destinador (2025)
 - Termo Vinil Coleta, Reciclagem, Tratamento e Disposição de Resíduos Industriais Ltda (Arapongas): Vencida; RAPP: destinador (2025)
