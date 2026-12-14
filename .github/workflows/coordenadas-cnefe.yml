@@ -1,0 +1,31 @@
+name: Coordenadas pelo endereço (IBGE/CNEFE)
+
+# Acha Lat/Lng das empresas de resíduos sem coordenada, pelo endereço da Receita (ou da base),
+# no CNEFE do IBGE (Censo 2022). Grava coleta/coordenadas-cnefe.csv e o resumo. Não altera o site
+# nem a planilha: a gravação na planilha é feita depois, só para os casos com número.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  coordenadas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Baixar o arquivo da Receita do PR (release receita-pr)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download receita-pr -p receita-pr.csv.gz -D "$RUNNER_TEMP" || true
+      - run: python3 coleta/coordenadas_cnefe.py "$RUNNER_TEMP/receita-pr.csv.gz"
+      - run: |
+          git config user.name "Desvia (automático)"
+          git config user.email "actions@users.noreply.github.com"
+          git add coleta/coordenadas-cnefe.csv coleta/coordenadas-cnefe-resumo.md coleta/coordenadas-cache.csv
+          git diff --cached --quiet || git commit -m "Coordenadas pelo endereço (IBGE/CNEFE)"
+          git pull --rebase -q && git push
