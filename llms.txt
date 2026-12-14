@@ -209,7 +209,7 @@ Dados atualizados em 14/12/2026. A situação da licença reflete as bases públ
 - [Como descartar tintas e solventes](https://desvia.eco.br/guias/tintas-e-solventes/): Tinta, thinner, solventes e vernizes são inflamáveis e tóxicos. Não podem ir para a pia, o ralo ou o lixo comum.
 - [Como descartar esgoto de fossa e efluentes](https://desvia.eco.br/guias/limpa-fossa/): Fossas, caixas de gordura e banheiros químicos precisam ser esvaziados por empresa licenciada, que leva o esgoto para tratamento.
 - [Como descartar embalagens de agrotóxico](https://desvia.eco.br/guias/embalagens-de-agrotoxico/): Embalagens vazias de agrotóxico são perigosas e têm sistema próprio de devolução no Brasil, o Sistema Campo Limpo, do Instituto Nacional de Processamento de Embalagens Vazias (inpEV).
-- [Como descartar resíduos perigosos (Classe I)](https://desvia.eco.br/guias/residuos-perigosos/): Resíduos Classe I são inflamáveis, corrosivos, reativos, tóxicos ou infectantes: óleo usado, solvente, estopa contaminada, lâmpadas, baterias, resíduos de saúde e outros.
+- [Como descartar resíduos perigosos (Classe I)](https://desvia.eco.br/guias/residuos-perigosos/): Resíduo perigoso (Classe I) é o que pega fogo com facilidade, corrói, reage, é tóxico ou pode transmitir doença. Exemplos: óleo usado, solvente, estopa suja de óleo, lâmpadas fluorescentes, baterias e resíduos de saúde.
 - [Como descartar resíduos industriais não perigosos (Classe II)](https://desvia.eco.br/guias/residuos-classe-ii/): Resíduos Classe II são os não perigosos da indústria e do comércio: sobras de produção, embalagens, varrição e lodo não perigoso.
 
 ## Opcional
