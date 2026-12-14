@@ -138,3 +138,7 @@ Registro das decisões que valem para o projeto inteiro e das decisões sobre po
 - Só entra direto quando acha rua e número; número aproximado, só a rua ou endereço sem número vão para a aba Revisão. Cache em coleta/coordenadas-cache.csv.
 - Empresário individual e MEI com "endereço não publicado" não ganham coordenada (mostraria a casa).
 - 14/12/2026: 208 gravadas, 107 na Revisão.
+
+## 14/12/2026 — Página Sobre e Linguagem Simples
+- Página /sobre/ (link no rodapé): o que o Desvia faz, fontes dos dados, como a licença é mostrada, "Escrito em Linguagem Simples" (Lei 15.263/2025 e ABNT NBR ISO 24495-1:2024, adotadas por escolha) e quem mantém. Home não muda durante a comparação do visual.
+- Próximo: revisar os modelos de página pela norma, começando pelos guias, sempre com prévia e aprovação da Jen.
