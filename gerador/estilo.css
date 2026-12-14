@@ -639,3 +639,10 @@ i.lp { font-style: normal; }
 .perfis a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1.5px solid var(--verde); border-radius: 999px; text-decoration: none; font-weight: 600; }
 .perfis a:hover, .perfis a:focus-visible { background: var(--verde); color: #fff; }
 .caixa-predio { margin: 28px 0 0; }
+
+/* Guias: cidades logo depois da introdução, em botões compactos (Linguagem Simples: o mais importante primeiro) */
+.guia ul.grade-mini, .grade-mini { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0 !important; margin: 8px 0 24px; }
+.guia ul.grade-mini li, .grade-mini li { margin: 0; padding: 0; list-style: none; }
+.grade-mini a { display: inline-flex; align-items: baseline; gap: 6px; min-height: 44px; padding: 10px 14px; border: 1.5px solid #cfdcd3; border-radius: 999px; background: #fff; color: #155E45; font-weight: 700; text-decoration: none; }
+.grade-mini a:hover { border-color: #155E45; }
+.grade-mini small { font-weight: 400; color: #5b6b62; }

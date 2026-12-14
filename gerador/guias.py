@@ -4,7 +4,7 @@ Cada guia: o que é, como descartar em casa, o que a empresa precisa fazer,
 base legal e perguntas frequentes. A parte "onde levar" é montada a partir da base.
 """
 
-LR = "Tem logística reversa obrigatória: fabricantes, importadores, distribuidores e comerciantes precisam receber de volta depois do uso (Lei 12.305/2010, art. 33)."
+LR = "Tem logística reversa obrigatória: quem fabrica, importa, distribui ou vende precisa receber o produto de volta depois do uso (Política Nacional de Resíduos Sólidos, Lei 12.305/2010, art. 33)."
 
 GUIAS = {
     "pneus": {
@@ -36,7 +36,7 @@ GUIAS = {
     },
     "pilhas-e-baterias": {
         "intro": "Pilhas e baterias têm chumbo, cádmio, mercúrio e outros metais. No lixo comum, contaminam o solo e a água do aterro.",
-        "casa": ["Guarde em pote plástico fechado até levar.", "Entregue em pontos de coleta de lojas, supermercados e bancos.",
+        "casa": ["Entregue em pontos de coleta de lojas, supermercados e bancos.",
                  "Bateria de carro e moto: devolva na loja onde comprar a nova."],
         "empresa": "Empresas que geram baterias (frotas, nobreaks, equipamentos) devem destinar para recicladora licenciada, com o Manifesto de Transporte de Resíduos (MTR) e o Certificado de Destinação Final (CDF). Baterias de chumbo têm cadeia própria de reciclagem.",
         "lei": [LR, "Resolução CONAMA 401/2008: limites de metais e destinação de pilhas e baterias."],

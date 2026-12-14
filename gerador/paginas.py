@@ -439,7 +439,7 @@ def ordem_3r(slug, acoes_cat):
     sep = H.ACONDICIONAR.get(slug)
     sep_html = ('<h2 id="separar">Como separar e guardar até levar</h2><ul>' + "".join(f"<li>{esc(t)}</li>" for t in sep) + '</ul>') if sep else ""
     return ('<h2 id="ordem">Antes de jogar fora, nesta ordem</h2>'
-            '<p>A lei pede esta ordem: reusar, consertar, reciclar e só depois dar a destinação final (Lei 12.305/2010, art. 9º).</p>'
+            '<p>A Política Nacional de Resíduos Sólidos (Lei 12.305/2010, art. 9º) manda, nesta ordem: evitar e reduzir o lixo, reutilizar, reciclar, tratar e, só no fim, mandar para o aterro. Na prática:</p>'
             f'<ol class="passos-3r">{"".join(itens)}</ol>' + sep_html)
 
 
@@ -449,6 +449,8 @@ def guia(slug, nomes, contagens, cidades, validas=None, acoes_cat=None):
     frase, curto = nomes[slug]
     casa = "".join(f"<li>{esc(x)}</li>" for x in g["casa"])
     lei = "".join(f"<li>{esc(x)}</li>" for x in g["lei"])
+    lei = lei.replace("Resolução CONAMA", "Resolução do Conselho Nacional do Meio Ambiente (CONAMA)", 1)
+    lei = lei.replace("RDC ANVISA", "Resolução da Diretoria Colegiada (RDC) da Agência Nacional de Vigilância Sanitária (Anvisa)", 1)
     onde = "".join(
         f'<li><a href="../../residuos/{c}/{slug}/"><span>{esc(nome)}</span><small>{contagens[c][slug]} {"opção" if contagens[c][slug] == 1 else "opções"}</small></a></li>'
         for c, nome in cidades.items() if slug in contagens[c])
@@ -458,14 +460,14 @@ def guia(slug, nomes, contagens, cidades, validas=None, acoes_cat=None):
 <article class="guia">
 <h1>Como descartar {esc(frase)}</h1>
 <p class="resposta">{esc(g['intro'])}</p>
-<nav class="sumario" aria-label="Neste guia">{'<a href="#ordem">Nesta ordem</a>' if slug in H.HIERARQUIA else ""}{'<a href="#separar">Separar e guardar</a>' if slug in H.ACONDICIONAR else ""}<a href="#casa">Em casa</a><a href="#empresa">Na empresa</a>{"".join(f'<a href="#{i}">{esc(t)}</a>' for i, t, _ in x.get("secoes", [])[:2])}<a href="#lei">O que diz a lei</a><a href="#onde">Onde levar</a><a href="#duvidas">Dúvidas</a></nav>
+<h2 id="onde">Onde levar: escolha a sua cidade</h2>
+{f'<ul class="grade-mini">{onde}</ul>' if onde else '<p>Ainda não temos pontos cadastrados para este resíduo nas cidades atendidas.</p>'}
+<nav class="sumario" aria-label="Neste guia">{'<a href="#ordem">Nesta ordem</a>' if slug in H.HIERARQUIA else ""}{'<a href="#separar">Separar e guardar</a>' if slug in H.ACONDICIONAR else ""}<a href="#casa">Em casa</a><a href="#empresa">Na empresa</a>{"".join(f'<a href="#{i}">{esc(t)}</a>' for i, t, _ in x.get("secoes", [])[:2])}<a href="#lei">O que diz a lei</a><a href="#duvidas">Dúvidas</a></nav>
 {ordem_3r(slug, acoes_cat)}
 <h2 id="casa">Em casa</h2><ul>{casa}</ul>
 <h2 id="empresa">Na empresa</h2><p>{esc(g['empresa'])}</p>
 {"".join(f'<h2 id="{i}">{esc(t)}</h2>{h}' for i, t, h in x.get("secoes", []))}
 <h2 id="lei">O que diz a lei</h2><ul>{lei}</ul>
-<h2 id="onde">Onde levar</h2>
-{f'<ul class="grade">{onde}</ul>' if onde else '<p>Ainda não temos pontos cadastrados para este resíduo nas cidades atendidas.</p>'}
 {(f'<h3>Empresas com licença válida, por cidade</h3><ul class="grade">{_validas_html(slug, cidades, validas)}</ul>') if x and validas and _validas_html(slug, cidades, validas) else ""}
 <div class="cta-inline"><p><b>Precisa de ajuda com o PGRS ou com a destinação da sua empresa?</b> Fale com uma engenheira ambiental.</p><a href="{WHATSAPP}" target="_blank" rel="noopener" data-goatcounter-click="mawe-guia-{slug}">Falar no WhatsApp</a></div>
 {form_email("guias/" + slug) if x else ""}
