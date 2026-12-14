@@ -308,6 +308,17 @@
   .foot-logo{ display:block; max-width:42%; object-fit:contain; margin-right:auto; }
   .foot-logo[hidden]{ display:none; }
   .logo-row{ display:flex; gap:8px; margin-top:8px; }
+  .logo-row[hidden], #msgGroup[hidden], .add-item[hidden]{ display:none; }
+  .plate-body.msgmode{ display:flex; flex-direction:column; align-items:center; justify-content:space-evenly; gap:2cqw; padding:3cqw 5cqw 2cqw; text-align:center; overflow:hidden; }
+  .msg-h{ flex:0 0 auto; font-weight:800; text-transform:uppercase; font-size:clamp(20px,7.4cqw,64px); line-height:1.12; color:#111; }
+  .plate.landscape .msg-h{ font-size:clamp(20px,5cqw,64px); }
+  .msg-imgs{ flex:1 1 0; min-height:0; width:100%; display:flex; align-items:center; justify-content:center; gap:3cqw; }
+  .msg-imgs img{ max-height:100%; max-width:100%; min-width:0; object-fit:contain; flex:0 1 auto; }
+  .msg-imgs.n3 img{ width:33%; height:100%; }
+  .msg-imgs.n3{ gap:1cqw; }
+  .msg-imgs.n2 img{ width:45%; height:100%; }
+  .msg-how{ flex:0 0 auto; font-size:clamp(12px,4.2cqw,34px); font-weight:600; color:#333; line-height:1.25; }
+  .plate.landscape .msg-how{ font-size:clamp(12px,2.9cqw,34px); }
   .stage-caption{ text-align:center; color:var(--muted); font-size:11px; font-family:'JetBrains Mono', monospace; margin-top:18px; }
 
   .seo-footer{
@@ -582,7 +593,19 @@ i.lp { font-style: normal; }
       </label>
     </div>
 
-    <div class="group">
+    <div class="group" id="msgGroup" hidden>
+      <p class="group-title">Texto da placa</p>
+      <p class="helptext" style="margin:0 0 10px">Uma mensagem só, começando por um verbo e mostrando o gesto. Os modelos seguem princípios de comunicação para mudança de comportamento (instrução curta, imagem grande, no ponto de descarte). Ainda não foram testados em campo.</p>
+      <label class="field"><span>Faixa de título</span><input type="text" id="fMsgBand" maxlength="22"></label>
+      <label class="field"><span>Mensagem principal</span><input type="text" id="fMsgHead" maxlength="70" placeholder="Ex: JOGUE SÓ PAPEL LIMPO"></label>
+      <label class="field"><span>Como fazer (opcional)</span><input type="text" id="fMsgHow" maxlength="70" placeholder="Ex: Papel sujo vai no lixo comum"></label>
+      <div class="logo-row">
+        <button type="button" class="add-item" id="msgImgBtn" style="margin:0">Trocar imagem</button>
+        <button type="button" class="add-item" id="msgImgReset" style="margin:0" hidden>Usar a imagem do modelo</button>
+      </div>
+    </div>
+
+    <div class="group" id="notesGroup">
       <p class="group-title">Orientações no ponto de descarte (opcional)</p>
       <p class="helptext" style="margin:0 0 10px">Use só se ajudar. Placa com pouca informação costuma ser mais clara. Indique o que as pessoas mais confundem ou como preparar o material.</p>
       <label class="field">
@@ -817,6 +840,41 @@ const perigososItems = [
   {id:'oleolubrificante', name:'Óleo Lubrificante', desc:'Óleo de motor e maquinário', img:'oiljug'},
 ];
 
+/* ---------- modelos de "Mensagem única" ---------- */
+(function(){
+  const sheet = '<path d="M52 22H128L152 46V172a6 6 0 0 1-6 6H52a6 6 0 0 1-6-6V28a6 6 0 0 1 6-6Z" fill="#fff" stroke="#333" stroke-width="6" stroke-linejoin="round"/><path d="M128 22V46H152" fill="#e8e8e8" stroke="#333" stroke-width="6" stroke-linejoin="round"/>';
+  const lines = '<g stroke="#9aa3ad" stroke-width="6" stroke-linecap="round"><path d="M68 74H130M68 94H130M68 114H112"/></g>';
+  const ok = (x,y)=>`<circle cx="${x}" cy="${y}" r="32" fill="#2E9E4F" stroke="#fff" stroke-width="5"/><path d="M${x-16} ${y}L${x-4} ${y+12}L${x+18} ${y-12}" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const no = (x,y)=>`<circle cx="${x}" cy="${y}" r="32" fill="#D32F2F" stroke="#fff" stroke-width="5"/><path d="M${x-14} ${y-14}L${x+14} ${y+14}M${x+14} ${y-14}L${x-14} ${y+14}" stroke="#fff" stroke-width="9" stroke-linecap="round"/>`;
+  const wrap = body=>'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">'+body+'</svg>';
+  const toilet = '<rect x="30" y="20" width="42" height="84" rx="6" fill="#222"/><rect x="66" y="92" width="106" height="14" rx="7" fill="#222"/><path d="M74 108H166C164 140 140 156 118 158V176H150V188H70V158Z" fill="#222"/><g fill="#fff" stroke="#222" stroke-width="5" stroke-linejoin="round"><rect x="104" y="40" width="24" height="18" transform="rotate(-20 116 49)"/><rect x="132" y="56" width="22" height="16" transform="rotate(16 143 64)"/><rect x="112" y="68" width="20" height="14" transform="rotate(-8 122 75)"/></g>';
+  const art = {
+    papel: wrap(sheet+lines+ok(146,150)),
+    papelsujo: wrap(sheet+lines+'<ellipse cx="92" cy="128" rx="30" ry="22" fill="#8d6e63" opacity=".9"/><circle cx="124" cy="104" r="9" fill="#8d6e63" opacity=".9"/><circle cx="70" cy="150" r="7" fill="#8d6e63" opacity=".9"/>'+no(146,150)),
+    higienico: wrap('<path d="M54 112H146L138 184Q137 190 131 190H69Q63 190 62 184Z" fill="#7a7a7a"/><rect x="46" y="98" width="108" height="14" rx="5" fill="#5f5f5f"/><rect x="76" y="26" width="48" height="46" rx="8" fill="#fff" stroke="#333" stroke-width="6"/><ellipse cx="100" cy="26" rx="24" ry="8" fill="#eee" stroke="#333" stroke-width="5"/><ellipse cx="100" cy="26" rx="8" ry="3" fill="#333"/><polygon points="88,80 112,80 100,96" fill="#333"/>'+ok(160,44)),
+    vaso: wrap('<g transform="translate(34 30) scale(.66)">'+toilet+'</g><circle cx="100" cy="100" r="88" fill="none" stroke="#D32F2F" stroke-width="14"/><path d="M38 38L162 162" stroke="#D32F2F" stroke-width="14" stroke-linecap="round"/>'),
+    embalagem: wrap('<path d="M88 22H112V48C112 56 128 62 128 78V164Q128 176 116 176H84Q72 176 72 164V78C72 62 88 56 88 48Z" fill="#d6ecfa" stroke="#333" stroke-width="6" stroke-linejoin="round"/><rect x="86" y="10" width="28" height="14" rx="3" fill="#1E44A8"/><path d="M75 118H125V164Q125 172 117 172H83Q75 172 75 164Z" fill="#5aa9e6"/><g fill="#5aa9e6"><path d="M36 70Q44 86 36 94Q28 86 36 70Z"/><path d="M52 100Q60 116 52 124Q44 116 52 100Z"/><path d="M30 120Q38 136 30 144Q22 136 30 120Z"/></g>'+ok(158,52))
+  };
+  Object.keys(art).forEach(k=>{ IMG['m_'+k] = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(art[k]); });
+})();
+const MSG_TPL = {
+  papel:     {name:'Papel limpo', band:'RECICLÁVEL', color:'#1E44A8', head:'JOGUE SÓ PAPEL LIMPO', how:'Papel sujo ou engordurado vai no lixo comum', imgs:['m_papel']},
+  papelsujo: {name:'Papel sujo', band:'LIXO COMUM', color:'#5b6169', head:'PAPEL SUJO VAI NO LIXO COMUM', how:'Guardanapo e papel com comida ou gordura', imgs:['m_papelsujo']},
+  higienico: {name:'Papel higiênico na lixeira', band:'ATENÇÃO', color:'#D32F2F', head:'JOGUE O PAPEL HIGIÊNICO NA LIXEIRA', how:'Dê descarga só depois do uso', imgs:['m_higienico']},
+  vaso:      {name:'Nada de papel no vaso', band:'ATENÇÃO', color:'#D32F2F', head:'NÃO JOGUE PAPEL OU ABSORVENTE NO VASO SANITÁRIO', how:'Jogue na lixeira', imgs:['m_vaso']},
+  embalagem: {name:'Esvazie a embalagem', band:'RECICLÁVEL', color:'#00897B', head:'ESVAZIE E ENXÁGUE A EMBALAGEM', how:'Depois, jogue na lixeira de recicláveis', imgs:['m_embalagem']},
+  lixeiras:  {name:'Cada resíduo na sua cor', band:'SEPARE', color:'#155E45', head:'CADA RESÍDUO NA LIXEIRA DA COR CERTA', how:'', imgs:['bin_azul','bin_vermelho','bin_verde']},
+  branco:    {name:'Em branco', band:'ATENÇÃO', color:'#EF6C00', head:'', how:'', imgs:['bin_reciclavel']},
+};
+const msgItems = Object.keys(MSG_TPL).map(k=>({id:k, name:MSG_TPL[k].name, color:MSG_TPL[k].color, img:MSG_TPL[k].imgs[0]}));
+const msgState = {tpl:'papel', band:'', head:'', how:'', img:null};
+function msgLoad(id){
+  const t = MSG_TPL[id] || MSG_TPL.papel;
+  msgState.tpl = MSG_TPL[id] ? id : 'papel'; msgState.band = t.band; msgState.head = t.head; msgState.how = t.how; msgState.img = null;
+  document.getElementById('fMsgBand').value = t.band; document.getElementById('fMsgHead').value = t.head; document.getElementById('fMsgHow').value = t.how;
+  document.getElementById('msgImgReset').hidden = true;
+}
+
 const modes = {
   segregacao: {
     label:'Segregação por material', sub:'Placa com várias categorias, no padrão das cores da coleta seletiva',
@@ -874,6 +932,13 @@ const modes = {
     pontoLabel:'Local do coletor (opcional)', pontoPlaceholder:'Ex: Oficina — depósito de produtos',
     title:'PERIGOSOS', plateSub:'Tóxicos, corrosivos ou inflamáveis', norm:'desvia.eco.br',
   },
+  mensagem: {
+    label:'Mensagem única', sub:'Uma instrução só, com imagem grande: a forma mais fácil de ler',
+    color:'#1E44A8', stencil:true, single:true, items:msgItems,
+    groupTitle:'Escolha o modelo',
+    help:'Escolha um modelo e ajuste o texto. Uma placa, uma mensagem.',
+    pontoLabel:'', pontoPlaceholder:'', title:'', norm:'desvia.eco.br',
+  },
 };
 
 let currentMode = 'segregacao';
@@ -906,6 +971,7 @@ const selectedByMode = {
   comerciante: new Set(['lampada','pilha','oleo']),
   outroproduto: new Set(['papelao','lata','vidro']),
   perigosos: new Set(['quimico','tinta','aerossol','luvas']),
+  mensagem: new Set(['papel']),
 };
 
 /* ---------- mode tabs (horizontal pill strip) ---------- */
@@ -978,6 +1044,11 @@ function buildCatGrid(){
       });
     }
     card.addEventListener('click', ()=>{
+      if(m.single){
+        sel.clear(); sel.add(c.id);
+        grid.querySelectorAll('.cat-card').forEach(x=>x.classList.toggle('on', x.dataset.id===c.id));
+        msgLoad(c.id); render(); return;
+      }
       if(sel.has(c.id)){ sel.delete(c.id); card.classList.remove('on'); }
       else { sel.add(c.id); card.classList.add('on'); }
       render();
@@ -985,9 +1056,14 @@ function buildCatGrid(){
     grid.appendChild(card);
   });
   document.getElementById('itemsGroupTitle').textContent = m.groupTitle;
-  document.getElementById('itemsHelptext').textContent = m.help;
+  document.getElementById('itemsHelptext').textContent = m.help + (m.single ? '' : ' Os itens aparecem na placa na ordem em que você marca: para mudar a posição, desmarque e marque de novo.');
   document.getElementById('fPontoLabel').textContent = m.pontoLabel;
   document.getElementById('fPonto').placeholder = m.pontoPlaceholder;
+  document.getElementById('msgGroup').hidden = !m.single;
+  document.getElementById('notesGroup').hidden = !!m.single;
+  document.getElementById('fPontoWrap').hidden = !!m.single;
+  document.getElementById('btnAddItem').hidden = !!m.single;
+  if(m.single){ const cur = [...sel][0] || 'papel'; if(msgState.tpl !== cur || !document.getElementById('fMsgHead').value) msgLoad(cur); }
   if(typeof buildNaoChips === 'function'){ document.getElementById('fNao').value = ''; buildNaoChips(); }
 }
 buildCatGrid();
@@ -1037,6 +1113,9 @@ function syncNaoChips(){
   });
 }
 document.getElementById('fNao').addEventListener('input', syncNaoChips);
+[['fMsgBand','band'],['fMsgHead','head'],['fMsgHow','how']].forEach(([id,k])=>document.getElementById(id).addEventListener('input', e=>{ msgState[k] = e.target.value; render(); }));
+document.getElementById('msgImgBtn').addEventListener('click', ()=>openItemDialog(null, true));
+document.getElementById('msgImgReset').addEventListener('click', ()=>{ msgState.img = null; document.getElementById('msgImgReset').hidden = true; render(); });
 
 /* ---------- fields ---------- */
 const fLocal = document.getElementById('fLocal');
@@ -1086,11 +1165,15 @@ function render(){
   const kk = document.getElementById('pvKicker'); kk.textContent = fLocal.value.trim(); kk.style.display = kk.textContent ? '' : 'none';
 
   const head = document.getElementById('plateHead');
-  head.style.background = m.color;
-  document.getElementById('plate').style.setProperty('--pc', m.color);
+  const hc = m.single ? (MSG_TPL[msgState.tpl] || MSG_TPL.papel).color : m.color;
+  head.style.background = hc;
+  document.getElementById('plate').style.setProperty('--pc', hc);
   head.classList.toggle('stencil', m.stencil);
 
-  if(currentMode === 'segregacao'){
+  if(m.single){
+    document.getElementById('pvTitle').textContent = msgState.band;
+    document.getElementById('pvSubtitle').textContent = '';
+  } else if(currentMode === 'segregacao'){
     document.getElementById('pvTitle').textContent = fPonto.value.trim() || 'Central de Resíduos';
     document.getElementById('pvSubtitle').textContent = sel.size
       ? 'Separe cada resíduo na lixeira da cor certa'
@@ -1111,7 +1194,7 @@ function render(){
 
   const vNao = document.getElementById('fNao').value.trim(), vComo = document.getElementById('fComo').value.trim();
   const pn = document.getElementById('plateNotes');
-  pn.hidden = !(vNao || vComo);
+  pn.hidden = m.single || !(vNao || vComo);
   document.getElementById('pnNo').innerHTML = vNao ? '<b>NÃO COLOQUE:</b> ' + esc(vNao) : '';
   document.getElementById('pnHow').innerHTML = vComo ? '<b>COMO:</b> ' + esc(vComo) : '';
 
@@ -1151,12 +1234,22 @@ function render(){
 
   const body = document.getElementById('plateBody');
   body.innerHTML = '';
+  body.className = 'plate-body'; body.removeAttribute('style');
+  if(m.single){
+    const imgs = msgState.img ? [msgState.img] : (MSG_TPL[msgState.tpl] || MSG_TPL.papel).imgs.map(k=>IMG[k]);
+    body.className = 'plate-body msgmode';
+    body.innerHTML = '<div class="msg-h">' + esc(msgState.head || 'Escreva a mensagem') + '</div>'
+      + '<div class="msg-imgs n' + imgs.length + '">' + imgs.map(u=>'<img src="' + esc(u) + '" alt="">').join('') + '</div>'
+      + (msgState.how ? '<div class="msg-how">' + esc(msgState.how) + '</div>' : '');
+    return;
+  }
   const wm = document.getElementById('warnMany'); if(wm) wm.style.display = sel.size > 10 ? 'block' : 'none';
   if(sel.size === 0){
     body.innerHTML = '<div class="plate-empty">Selecione ao menos um item ao lado</div>';
     return;
   }
-  itemsOf(currentMode).filter(c=>sel.has(c.id)).forEach(c=>{
+  const allItems = itemsOf(currentMode);
+  [...sel].map(id=>allItems.find(c=>c.id===id)).filter(Boolean).forEach(c=>{
     const bandColor = c.color || m.color;
     const showBand = currentMode === 'segregacao';
     const item = document.createElement('div');
@@ -1201,10 +1294,13 @@ function showPane(name){
 }
 document.getElementById('ciTabs').addEventListener('click', e=>{ const b=e.target.closest('button'); if(b) showPane(b.dataset.pane); });
 
-function openItemDialog(item){
+let ciPickOnly = false;
+function openItemDialog(item, pickOnly){
   ciEditing = item || null;
-  document.getElementById('ciTitle').textContent = item ? 'Editar item' : 'Adicionar outro item';
-  document.getElementById('ciSave').textContent = item ? 'Salvar alterações' : 'Adicionar à placa';
+  ciPickOnly = !!pickOnly;
+  dlg.querySelectorAll('.ci > label').forEach(l=>{ l.style.display = ciPickOnly ? 'none' : ''; });
+  document.getElementById('ciTitle').textContent = ciPickOnly ? 'Trocar imagem da placa' : (item ? 'Editar item' : 'Adicionar outro item');
+  document.getElementById('ciSave').textContent = ciPickOnly ? 'Usar esta imagem' : (item ? 'Salvar alterações' : 'Adicionar à placa');
   ciNome.value = item ? item.name : '';
   ciDesc.value = item ? (item.desc||'') : '';
   ciErr.textContent = '';
@@ -1429,6 +1525,11 @@ document.getElementById('ciWebQ').addEventListener('keydown', e=>{ if(e.key==='E
 
 /* --- salvar --- */
 document.getElementById('ciSave').addEventListener('click', ()=>{
+  if(ciPickOnly){
+    if(!ciPending){ ciErr.textContent = 'Escolha uma imagem primeiro.'; return; }
+    msgState.img = ciPending; document.getElementById('msgImgReset').hidden = false;
+    dlg.close(); render(); return;
+  }
   const nome = ciNome.value.trim();
   if(!nome){ ciErr.textContent = 'Dê um nome ao item.'; ciNome.focus(); return; }
   const desc = ciDesc.value.trim();
