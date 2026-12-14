@@ -4,28 +4,22 @@
 - Fonte vaga (lista em coleta/qualidade-fontes.csv): 24
 - Município fora da Fila de cidades: 13
 - Coordenadas achadas nesta rodada: 0 (já aparecem no mapa)
-- Endereços que o OpenStreetMap não achou: 50
-- Possíveis duplicados: 7
+- Endereços que o OpenStreetMap não achou: 40
+- Possíveis duplicados: 5
 
 ## Sem coordenada (pegar no Google Maps)
 
 - APU-025 Correios AGC São Pedro da Taquara (Rua José Jacinto Fernandes, s/n, CEP 86814-970, Apucarana)
 - MRV-001 Ecoponto Municipal de Marialva (Av. Dr. Eurico Jardim Dornelas de Barros, 21, Centro, Marialva)
-- SAR-066 Sucatas Zillo (Pina & Cia. Ltda) (Rua Joao Marangoni, 1371, Residencial Sao Jose, Sarandi)
 - LDA-403 Betel Ambiental Comercio de Sucatas (Rua Antonio Piovesan, 215, Parque Industrial Betel, Londrina)
 - LDA-457 Plasticos Brasilon (Lombarde & Cia Ltda) (Estrada Da Pedreira Pavilon//Urbalon, Km 1.6, 02, Gleba Primavera, Londrina)
 - MGA-364 Acoleta (Rua Manoel Prudencio De Brito, 161, Gleba Patrimonio Maringa, Maringá)
 - MGA-369 Alltech Engenharia Ambiental e Ocupacional (Alltech Ocupacional Seg. do Trabalho e Meio Ambiente Ltda) (Rua Maria Cleusa Milleo Romano,Professora, 66, Gleba Ribeirao Pinguim, Maringá)
 - MGA-395 Desentupidora Avanci Ltda (Rua Guido Antonio Germani,Pioneiro, 489, Jardim Dias Ii, Maringá)
-- MGA-419 J3f Reciclagem (Fabiane Cristina Luna de Lima Reciclagem Ltda) (Rua Santa Edwirges, 137, Parque Industrial, Maringá)
-- MGA-426 Maringa-comercio de Aparas de Papeis Ltda (Avenida Fernao Dias, 680, Zona 01, Maringá)
 - MGA-427 Milton Comercio de Metais (Silva & Silveira Ltda) (Margem B, 20273, Jardim Everest, Maringá)
-- MGA-459 Voidelo Comercio de Aparas Ltda (Rua Santa Edwirges, 113, Parque Industrial, Maringá)
-- APU-035 Coletudo Cacambas (Wlk Ltda) (Rua Ubilar Guerra Lobo, 527, Núcleo Habitacional Parigot De Souza, Apucarana)
 - APU-040 J D Reciclaveis Ltda (Rua Rua Alfredo Galvao Alpes, Sn, Pq Industrial Galan, Apucarana)
 - APU-052 Pinheiro Fertilizantes (Estrada Velha Do Pirapó, 2500, Área Rural De Apucarana, Apucarana)
 - APU-062 Uniao Fertilizantes (Avenida Milton Geraldo Lampe, 220, Cidade Industrial De Apucarana, Apucarana)
-- APU-064 W.R. Comercio de Pneus, Reciclagem e Borracharia Ltda (Rua Dival Ceranto, 353, Parque Industrial Galan, Apucarana)
 - ARA-011 Atn Comercio de Sucatas Metalicas (Atn Comercio de Sucatas e Metais Ltda) (Rodovia Rodovia Pr218, 0, Rc Novo Aeroporto, Arapongas)
 - ARA-021 Ecoplan Terraplanagem e Reciclagem Ltda (Rodovia Br-369 Saida Para Apucarana, Sn, Parque Industrial Iv, Arapongas)
 - ARA-032 J Andrade de Souza Sucatas Ltda (Rodovia Pr-218 Saida Para Astorga, S/N, Jardim Universitario, Arapongas)
@@ -33,18 +27,14 @@
 - ARA-054 Terra Verde Solucoes (Sitio Sitio Santa Ana - Estrada Ponte Seca, Sn, Gleba Pirapo, Arapongas)
 - ROL-047 Biomix Industria e Comercio de Residuo de Madeira e Locacao de Maquinas Agricolas Ltda (Estrada Ceboleiro Gleba Bandeirantes, Sn, Zona Rural, Rolândia)
 - ROL-049 Dallon Plasticos Ltda (Rua Shoshishi Sasaki, 700, Pq. Industrial Roland, Rolândia)
-- ROL-050 Dallon Transporte e Logistica (Rua Jose Nicola Caliento, 110, Jardim Rosangelo, Rolândia)
-- ROL-052 Dgo Comercio de Sucatas (Campos e Zorzella Ltda) (Rua José Nicola Caliento, 705, Jardim Rosângelo, Rolândia)
 - ROL-054 Ef&ev Leonardi Ambiental Ltda (Sitio Sitio Sao Joao, Lote 56-A, Estrada Do Km 14, Rodovia Rolandi, Sn, Distrito De Sao Martinho, Rolândia)
 - ROL-055 Eireli Plasticos (Angela Maria Leandro Comercio de Sucatas e Papeis Ltda) (Rua Jose Nicola Caliento, 580, Jardim Rosangelo, Rolândia)
 - ROL-057 Gamplast Extrusao e Injecao de Aces.plasticos P/moveis (Gamplast Industria e Comercio de Plasticos Ltda.) (Rua Joao Garcia De Andrade, 115, Parque Industrial Manoel Estrada Goncalves, Rolândia)
 - ROL-060 Granplast (Acg Comercio de Plasticos Ltda) (Rodovia Pr-218 - Saida P/ Sabaudia, 10, Lotes Da Rodovia Herminio Antonio Pennacchi, Rolândia)
-- ROL-061 J R R Industria e Comercio de Residuos de Madeira Ltda (Rua Shoshishi Sasaki, 390 A, Parque Indl. Bandeirantes, Rolândia)
 - ROL-065 Lea Papeis Ltda (Rua Jose Nicola Caliento, 620, Jardim Rosangelo, Rolândia)
 - CAM-046 C P Comercio de Vasilhames e Sucatas (Cezar Pizaia Ltda) (Rua Jose Carlos Mufatto, 2990, Jardim Riviera, Cambé)
 - CAM-054 F. J. F. Solucoes Ambientais (Rua Jose Carlos Mufatto, 3282, Jardim Riviera, Cambé)
 - CBR-004 Ferro Velho Mundial (Rua B Populares, 12, Sete De Maio, Cambira)
-- IBI-050 Ps Recuperadora de Plasticos (Rua Santa Ana, 77, Jardim Santa Paula, Ibiporã)
 - IBI-052 Rr Brasil Materiais Plasticos Ltda (Rua Luis Carlos Zani, 3579, Parque Industrial V, Ibiporã)
 - MGI-025 Ademir Zachia & Cia Ltda (Rua Tadaske Utiume, 97, Pq Indl I, Mandaguari)
 - MGI-026 Cacambas Mandaguari (Rua Vicente Ribeiro Chagas, 427, Jardim Boa Vista, Mandaguari)
@@ -82,7 +72,5 @@
 - Mesmo CNPJ: MGA-226, MGA-305
 - Mesmo CNPJ: APU-020, APU-063
 - Nome parecido a 0 m: MGA-319 Loja Vivo Maringá Park Shopping Center / MGA-323 Loja TIM Maringá Park Shopping Center
-- Nome parecido a 0 m: LDA-475 Vergoti Comercio de Metais Ltda / LDA-476 Vergoti Comercio de Metais Ltda
-- Nome parecido a 0 m: MGA-387 Coopercentral (Cooperativa Central do Complexo de Transformacao e Comercializacao de Materiais Reciclaveis) / MGA-388 Coopercentral (Cooperativa Central do Complexo de Transformacao e Comercializacao de Materiais Reciclaveis)
 - Nome parecido a 50 m: ARA-611 UBS Ulisses Guimarães: ponto de entrega da Prefeitura de Arapongas / ARA-623 UBS Baroneza: ponto de entrega da Prefeitura de Arapongas
 

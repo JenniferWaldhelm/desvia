@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../../../residuos/estilo.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script><link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha256-YU3qCpj/P06tdPBJGPax0bm6Q1wltfwjsho5TR4+TYc=" crossorigin=""><script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha256-Hk4dIpcqOSb0hZjgyvFOP+cEmDXUKKNE/tT542ZbNQg=" crossorigin="" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Cidades", "item": "https://desvia.eco.br/residuos/"}, {"@type": "ListItem", "position": 2, "name": "Maringá", "item": "https://desvia.eco.br/residuos/maringa/"}, {"@type": "ListItem", "position": 3, "name": "Caçamba de entulho", "item": "https://desvia.eco.br/residuos/maringa/servicos/cacamba-de-entulho/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Como escolher caçamba de entulho em Maringá?", "acceptedAnswer": {"@type": "Answer", "text": "Prefira quem tem licença ambiental válida, peça o comprovante de destinação e desconfie de preço muito abaixo do mercado."}}, {"@type": "Question", "name": "A licença que aparece aqui é a atual?", "acceptedAnswer": {"@type": "Answer", "text": "É a que consta nas bases públicas (IAT, CTF/IBAMA e prefeitura) em 13/12/2026. Antes de contratar, peça a licença à empresa."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Cidades", "item": "https://desvia.eco.br/residuos/"}, {"@type": "ListItem", "position": 2, "name": "Maringá", "item": "https://desvia.eco.br/residuos/maringa/"}, {"@type": "ListItem", "position": 3, "name": "Caçamba de entulho", "item": "https://desvia.eco.br/residuos/maringa/servicos/cacamba-de-entulho/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Como escolher caçamba de entulho em Maringá?", "acceptedAnswer": {"@type": "Answer", "text": "Prefira quem tem licença ambiental válida, peça o comprovante de destinação e desconfie de preço muito abaixo do mercado."}}, {"@type": "Question", "name": "A licença que aparece aqui é a atual?", "acceptedAnswer": {"@type": "Answer", "text": "É a que consta nas bases públicas (IAT, CTF/IBAMA e prefeitura) em 14/12/2026. Antes de contratar, peça a licença à empresa."}}]}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2SCQNPX98Z"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}var _ok=false;try{_ok=localStorage.getItem("desvia-cookies")==="sim"}catch(e){}gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:_ok?"granted":"denied"});gtag("js",new Date());gtag("config","G-2SCQNPX98Z");function desviaGA(){gtag("consent","update",{analytics_storage:"granted"})}</script>
 </head>
 <body>
@@ -29,11 +29,11 @@
 <p class="resposta"><strong>15 opções</strong> em Maringá, 0 com licença ambiental válida.</p>
 <p class="regra">Quem gera o entulho responde pelo destino dele. Prefira empresa com licença válida e peça o comprovante de onde a caçamba foi descarregada.</p>
 
-<p class="atualizado">Dados atualizados em 13/12/2026. Licença válida aparece primeiro.</p>
+<p class="atualizado">Dados atualizados em 14/12/2026. Licença válida aparece primeiro.</p>
 <div id="mapa" role="region" aria-label="Mapa dos pontos"></div>
 <script>
 window.addEventListener('load', function () {
-  var pts = [{"n": "Cacambas Operaria (Disk Entulho Operaria Ltda.)", "a": -23.42965, "o": -51.92291, "id": "mga-377", "s": "vencida"}, {"n": "Disk Entulho Trabuco (Luzia Lopes de Souza & Cia Ltda)", "a": -23.41604, "o": -51.95459, "id": "mga-400", "s": "vencida"}, {"n": "Aguia Azul- Nogarotto Cacambas Ltda", "a": -23.39062, "o": -51.89335, "id": "mga-367", "s": "nao_localizada"}, {"n": "Alo Caçambas Ltda", "a": -23.45859, "o": -51.91453, "id": "mga-288", "s": "nao_localizada"}, {"n": "Cacambas Sp Ltda", "a": -23.37949, "o": -51.96631, "id": "mga-378", "s": "nao_localizada"}, {"n": "Cacambas Uniao", "a": -23.39305, "o": -51.88752, "id": "mga-379", "s": "nao_localizada"}, {"n": "Contorno Sul Resibox Disk Entulhos (Resibox Disk Entulhos Ltda)", "a": -23.45104, "o": -51.99794, "id": "mga-384", "s": "nao_localizada"}, {"n": "Disk Entulho Cancao", "a": -23.39509, "o": -51.92098, "id": "mga-399", "s": "nao_localizada"}, {"n": "Disk Entulho Cidade Verde Ltda", "a": -23.46446, "o": -51.9073, "id": "mga-295", "s": "nao_localizada"}, {"n": "Entul Servicos de Locacao de Cacambas Ltda", "a": -23.41997, "o": -51.9295, "id": "mga-403", "s": "nao_localizada"}, {"n": "Entul Servicos de Locacao de Cacambas Ltda", "a": -23.39904, "o": -51.97725, "id": "mga-404", "s": "nao_localizada"}, {"n": "Ideal Caçambas Ltda (Limpa Tudo)", "a": -23.44204, "o": -51.98467, "id": "mga-282", "s": "nao_localizada"}, {"n": "Itaipu Disk Entulhos (Itaipu Transportes e Locacoes Ltda)", "a": -23.40954, "o": -51.89596, "id": "mga-417", "s": "nao_localizada"}, {"n": "Reino Caçambas Ltda", "a": -23.41665, "o": -51.92825, "id": "mga-298", "s": "nao_localizada"}, {"n": "Teruel Disk Entulhos Ltda", "a": -23.4254, "o": -51.93431, "id": "mga-453", "s": "nao_localizada"}];
+  var pts = [{"n": "Cacambas Operaria (Disk Entulho Operaria Ltda.)", "a": -23.42805, "o": -51.92249, "id": "mga-377", "s": "vencida"}, {"n": "Disk Entulho Trabuco (Luzia Lopes de Souza & Cia Ltda)", "a": -23.41305, "o": -51.94463, "id": "mga-400", "s": "vencida"}, {"n": "Aguia Azul- Nogarotto Cacambas Ltda", "a": -23.39183, "o": -51.89146, "id": "mga-367", "s": "nao_localizada"}, {"n": "Alo Caçambas Ltda", "a": -23.45829, "o": -51.91545, "id": "mga-288", "s": "nao_localizada"}, {"n": "Cacambas Sp Ltda", "a": -23.37949, "o": -51.96631, "id": "mga-378", "s": "nao_localizada"}, {"n": "Cacambas Uniao", "a": -23.39321, "o": -51.88747, "id": "mga-379", "s": "nao_localizada"}, {"n": "Contorno Sul Resibox Disk Entulhos (Resibox Disk Entulhos Ltda)", "a": -23.45034, "o": -51.99684, "id": "mga-384", "s": "nao_localizada"}, {"n": "Disk Entulho Cancao", "a": -23.39509, "o": -51.92098, "id": "mga-399", "s": "nao_localizada"}, {"n": "Disk Entulho Cidade Verde Ltda", "a": -23.46388, "o": -51.91468, "id": "mga-295", "s": "nao_localizada"}, {"n": "Entul Servicos de Locacao de Cacambas Ltda", "a": -23.42411, "o": -51.91581, "id": "mga-403", "s": "nao_localizada"}, {"n": "Entul Servicos de Locacao de Cacambas Ltda", "a": -23.39928, "o": -51.97744, "id": "mga-404", "s": "nao_localizada"}, {"n": "Ideal Caçambas Ltda (Limpa Tudo)", "a": -23.44146, "o": -51.98614, "id": "mga-282", "s": "nao_localizada"}, {"n": "Itaipu Disk Entulhos (Itaipu Transportes e Locacoes Ltda)", "a": -23.40846, "o": -51.89797, "id": "mga-417", "s": "nao_localizada"}, {"n": "Reino Caçambas Ltda", "a": -23.41665, "o": -51.92825, "id": "mga-298", "s": "nao_localizada"}, {"n": "Teruel Disk Entulhos Ltda", "a": -23.42554, "o": -51.93432, "id": "mga-453", "s": "nao_localizada"}];
   var cores = {valida: '#2A7A2A', vencendo: '#C77700', publico: '#1A3A8F', entrega: '#2B7A8C', vencida: '#C77700', nao_localizada: '#7A7F8C'};
   var mapa = L.map('mapa', {scrollWheelZoom: false});
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 18, attribution: '&copy; OpenStreetMap'}).addTo(mapa);
@@ -58,6 +58,7 @@ window.addEventListener('load', function () {
 <p class="licenca alerta">Licença ambiental DLAE 112890 (IAT) venceu em 22/06/2022. Renovação não localizada nas bases consultadas em 18/11/2026.</p>
 <p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
 <p class="fonte">Fonte: IAT e Receita Federal · consulta em 18/11/2026</p>
+<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.42805,-51.92249" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Cacambas%20Operaria%20%28Disk%20Entulho%20Operaria%20Ltda.%29&amp;entry.1658842514=MGA-377" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a></p>
 </article><article class="ponto" id="mga-400">
 <h3>Disk Entulho Trabuco (Luzia Lopes de Souza &amp; Cia Ltda)</h3>
@@ -70,6 +71,7 @@ window.addEventListener('load', function () {
 <p class="licenca alerta">Licença ambiental LAS 2698 (IAT) venceu em 09/10/2020. Renovação não localizada nas bases consultadas em 18/11/2026.</p>
 <p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
 <p class="fonte">Fonte: IAT e Receita Federal · consulta em 18/11/2026</p>
+<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.41305,-51.94463" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Disk%20Entulho%20Trabuco%20%28Luzia%20Lopes%20de%20Souza%20%26%20Cia%20Ltda%29&amp;entry.1658842514=MGA-400" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a></p>
 </article><article class="ponto" id="mga-367">
 <h3>Aguia Azul- Nogarotto Cacambas Ltda</h3>
@@ -82,6 +84,7 @@ window.addEventListener('load', function () {
 <p class="licenca aviso">Licença ambiental não localizada nas bases consultadas em 18/11/2026.</p>
 <p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
 <p class="fonte">Fonte: Receita Federal · consulta em 18/11/2026</p>
+<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.39183,-51.89146" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Aguia%20Azul-%20Nogarotto%20Cacambas%20Ltda&amp;entry.1658842514=MGA-367" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a></p>
 </article><article class="ponto" id="mga-288">
 <h3>Alo Caçambas Ltda</h3>
@@ -94,6 +97,7 @@ window.addEventListener('load', function () {
 <p class="licenca aviso">Licença ambiental não localizada nas bases consultadas em 02/11/2026.</p>
 <p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
 <p class="fonte">Fonte: CTF/Ibama e Receita Federal · consulta em 02/11/2026</p>
+<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.45829,-51.91545" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Alo%20Ca%C3%A7ambas%20Ltda&amp;entry.1658842514=MGA-288" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a></p>
 </article><article class="ponto" id="mga-378">
 <h3>Cacambas Sp Ltda</h3>
@@ -118,6 +122,7 @@ window.addEventListener('load', function () {
 <p class="licenca aviso">Licença ambiental não localizada nas bases consultadas em 18/11/2026.</p>
 <p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
 <p class="fonte">Fonte: Receita Federal · consulta em 18/11/2026</p>
+<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.39321,-51.88747" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Cacambas%20Uniao&amp;entry.1658842514=MGA-379" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a></p>
 </article><article class="ponto" id="mga-384">
 <h3>Contorno Sul Resibox Disk Entulhos (Resibox Disk Entulhos Ltda)</h3>
@@ -130,6 +135,7 @@ window.addEventListener('load', function () {
 <p class="licenca aviso">Licença ambiental não localizada nas bases consultadas em 18/11/2026.</p>
 <p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
 <p class="fonte">Fonte: Receita Federal · consulta em 18/11/2026</p>
+<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.45034,-51.99684" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Contorno%20Sul%20Resibox%20Disk%20Entulhos%20%28Resibox%20Disk%20Entulhos%20Ltda%29&amp;entry.1658842514=MGA-384" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a></p>
 </article><article class="ponto" id="mga-399">
 <h3>Disk Entulho Cancao</h3>
@@ -154,6 +160,7 @@ window.addEventListener('load', function () {
 <p class="licenca aviso">Licença ambiental não localizada nas bases consultadas em 02/11/2026.</p>
 <p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
 <p class="fonte">Fonte: CTF/Ibama e Receita Federal · consulta em 02/11/2026</p>
+<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.46388,-51.91468" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Disk%20Entulho%20Cidade%20Verde%20Ltda&amp;entry.1658842514=MGA-295" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a></p>
 </article><article class="ponto" id="mga-403">
 <h3>Entul Servicos de Locacao de Cacambas Ltda</h3>
@@ -166,6 +173,7 @@ window.addEventListener('load', function () {
 <p class="licenca aviso">Licença ambiental não localizada nas bases consultadas em 18/11/2026.</p>
 <p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
 <p class="fonte">Fonte: Receita Federal · consulta em 18/11/2026</p>
+<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.42411,-51.91581" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Entul%20Servicos%20de%20Locacao%20de%20Cacambas%20Ltda&amp;entry.1658842514=MGA-403" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a></p>
 </article><article class="ponto" id="mga-404">
 <h3>Entul Servicos de Locacao de Cacambas Ltda</h3>
@@ -178,6 +186,7 @@ window.addEventListener('load', function () {
 <p class="licenca aviso">Licença ambiental não localizada nas bases consultadas em 18/11/2026.</p>
 <p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
 <p class="fonte">Fonte: Receita Federal · consulta em 18/11/2026</p>
+<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.39928,-51.97744" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Entul%20Servicos%20de%20Locacao%20de%20Cacambas%20Ltda&amp;entry.1658842514=MGA-404" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a></p>
 </article><article class="ponto" id="mga-282">
 <h3>Ideal Caçambas Ltda (Limpa Tudo)</h3>
@@ -190,6 +199,7 @@ window.addEventListener('load', function () {
 <p class="licenca aviso">Licença ambiental não localizada nas bases consultadas em 02/11/2026.</p>
 <p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
 <p class="fonte">Fonte: CTF/Ibama e Receita Federal · consulta em 02/11/2026</p>
+<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.44146,-51.98614" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Ideal%20Ca%C3%A7ambas%20Ltda%20%28Limpa%20Tudo%29&amp;entry.1658842514=MGA-282" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a></p>
 </article><article class="ponto" id="mga-417">
 <h3>Itaipu Disk Entulhos (Itaipu Transportes e Locacoes Ltda)</h3>
@@ -202,6 +212,7 @@ window.addEventListener('load', function () {
 <p class="licenca aviso">Licença ambiental não localizada nas bases consultadas em 18/11/2026.</p>
 <p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
 <p class="fonte">Fonte: Receita Federal · consulta em 18/11/2026</p>
+<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.40846,-51.89797" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Itaipu%20Disk%20Entulhos%20%28Itaipu%20Transportes%20e%20Locacoes%20Ltda%29&amp;entry.1658842514=MGA-417" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a></p>
 </article><article class="ponto" id="mga-298">
 <h3>Reino Caçambas Ltda</h3>
@@ -226,11 +237,12 @@ window.addEventListener('load', function () {
 <p class="licenca aviso">Licença ambiental não localizada nas bases consultadas em 18/11/2026.</p>
 <p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
 <p class="fonte">Fonte: Receita Federal · consulta em 18/11/2026</p>
+<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.42554,-51.93432" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Teruel%20Disk%20Entulhos%20Ltda&amp;entry.1658842514=MGA-453" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a></p>
 </article>
 </section>
 <section class="faq"><h2>Perguntas frequentes</h2>
-<details><summary>Como escolher caçamba de entulho em Maringá?</summary><p>Prefira quem tem licença ambiental válida, peça o comprovante de destinação e desconfie de preço muito abaixo do mercado.</p></details><details><summary>A licença que aparece aqui é a atual?</summary><p>É a que consta nas bases públicas (IAT, CTF/IBAMA e prefeitura) em 13/12/2026. Antes de contratar, peça a licença à empresa.</p></details>
+<details><summary>Como escolher caçamba de entulho em Maringá?</summary><p>Prefira quem tem licença ambiental válida, peça o comprovante de destinação e desconfie de preço muito abaixo do mercado.</p></details><details><summary>A licença que aparece aqui é a atual?</summary><p>É a que consta nas bases públicas (IAT, CTF/IBAMA e prefeitura) em 14/12/2026. Antes de contratar, peça a licença à empresa.</p></details>
 </section>
 <section class="outras"><h2>Outros serviços em Maringá</h2><ul><li><a href="../limpa-fossa-e-desentupidora/">Limpa-fossa e desentupidora</a></li><li><a href="../coleta-de-residuos-para-empresas/">Coleta de resíduos para empresas</a></li><li><a href="../compra-de-sucata-e-reciclaveis/">Compra de sucata e recicláveis</a></li></ul></section>
 </main>
