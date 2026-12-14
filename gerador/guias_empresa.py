@@ -36,7 +36,7 @@ EXTRA = {
 <li><b>Transporte de produto perigoso:</b> veículo sinalizado e motorista com curso para transporte de produtos perigosos (MOPP), conforme a regulamentação da Agência Nacional de Transportes Terrestres (ANTT).</li>
 <li><b>MTR emitido antes da saída</b> e o <b>CDF</b> depois da destinação. Veja <a href="../../empresas/mtr-e-cdf/">como funcionam o MTR e o CDF</a>.</li>
 </ul>
-<p>Nesta página, a lista "Onde levar" mostra, em cada cidade, as empresas da base com a situação da licença conferida no IAT e no Cadastro Técnico Federal do IBAMA.</p>"""),
+<p>Nesta página, a lista "Onde levar" mostra, em cada cidade, as empresas da base com a situação da licença consultada no IAT e no Cadastro Técnico Federal do Ibama.</p>"""),
             ("responsabilidade", "Contratei uma empresa. A responsabilidade passou para ela?", f"""
 <p>Não. Quem gera o resíduo continua responsável até a destinação final correta, mesmo depois de contratar a coleta (Lei 12.305/2010, art. 27). Se o transportador jogar o resíduo em local errado, a empresa geradora pode responder junto. Por isso vale guardar a licença de quem você contratou, o MTR de cada envio e o CDF.</p>
 <p>Para organizar tudo isso, a empresa precisa de um {_PGRS} (Plano de Gerenciamento de Resíduos Sólidos). Veja também o {_EMP}.</p>"""),
