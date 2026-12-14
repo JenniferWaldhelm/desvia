@@ -25,13 +25,13 @@ Procurados sem resultado: memoria (1).
 
 Páginas de resíduo mais visitadas: coleta de lixo (2).
 
-## Mandaguari
-
-Páginas de resíduo mais visitadas: residuos classe ii (1); entulho (1).
-
 ## Rolândia
 
 Páginas de resíduo mais visitadas: servicos/coleta de residuos para empresas (1); coleta de lixo (1).
+
+## Mandaguari
+
+Páginas de resíduo mais visitadas: residuos classe ii (1); entulho (1).
 
 ## Sarandi
 
