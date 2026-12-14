@@ -305,7 +305,7 @@
   .plate-foot .norm{ font-family:'JetBrains Mono', monospace; font-size:8.5px; color:#8c8c7f; line-height:1.5; }
   .plate-foot .resp{ font-size:9.5px; color:#55564c; text-align:right; line-height:1.4; }
 
-  .foot-logo{ display:block; max-width:42%; object-fit:contain; margin-right:auto; }
+  .foot-logo{ display:block; flex:0 0 auto; align-self:flex-end; max-width:45%; object-fit:contain; margin:4px 6px 3px 0; }
   .foot-logo[hidden]{ display:none; }
   .logo-row{ display:flex; gap:8px; margin-top:8px; }
   .stage-caption{ text-align:center; color:var(--muted); font-size:11px; font-family:'JetBrains Mono', monospace; margin-top:18px; }
@@ -613,7 +613,7 @@ i.lp { font-style: normal; }
         </label>
         <button type="button" class="add-item" id="logoRemove" style="width:auto;margin:0;align-self:flex-end">Remover logo</button>
       </div>
-      <p class="helptext" style="margin-top:6px">A logo aparece no rodapé da placa. A imagem fica só no seu navegador e não é enviada nem salva.</p>
+      <p class="helptext" style="margin-top:6px">A logo aparece no canto inferior direito, dentro da moldura da placa. A imagem fica só no seu navegador e não é enviada nem salva.</p>
     </div>
 
     <button class="generate-btn" id="generateBtn">Gerar PDF da placa</button>
@@ -661,9 +661,9 @@ i.lp { font-style: normal; }
             <p class="pn-no" id="pnNo"></p>
             <p class="pn-how" id="pnHow"></p>
           </div>
+          <img id="pvLogo" class="foot-logo" alt="Logo da empresa" hidden>
           </div>
           <div class="plate-foot">
-            <img id="pvLogo" class="foot-logo" alt="Logo da empresa" hidden>
             <div class="norm" id="pvNorm">CONAMA 275/2001<br>Padrão de cores p/ coleta seletiva</div>
             <div class="resp" id="pvResp"></div>
           </div>
