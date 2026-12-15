@@ -1,11 +1,16 @@
 # Qualidade da base
 
 - Possível CPF na planilha: 0
-- Fonte vaga (lista em coleta/qualidade-fontes.csv): 24
+- Fonte vaga (lista em coleta/qualidade-fontes.csv): 21
 - Município fora da Fila de cidades: 13
-- Coordenadas achadas nesta rodada: 0 (já aparecem no mapa)
+- Coordenadas achadas nesta rodada: 2 (já aparecem no mapa)
 - Endereços que o OpenStreetMap não achou: 40
 - Possíveis duplicados: 5
+
+## Coordenadas achadas (conferir e, se quiser, copiar para a planilha)
+
+- ROL-002 Farmácia Rainha dos Apóstolos: -23.28822, -51.27866
+- ROL-004 Farmácia Viena Drogamais: -23.28822, -51.27866
 
 ## Sem coordenada (pegar no Google Maps)
 
