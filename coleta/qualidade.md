@@ -3,14 +3,19 @@
 - Possível CPF na planilha: 0
 - Fonte vaga (lista em coleta/qualidade-fontes.csv): 21
 - Município fora da Fila de cidades: 13
-- Coordenadas achadas nesta rodada: 2 (já aparecem no mapa)
-- Endereços que o OpenStreetMap não achou: 40
+- Coordenadas achadas nesta rodada: 7 (já aparecem no mapa)
+- Endereços que o OpenStreetMap não achou: 41
 - Possíveis duplicados: 5
 
 ## Coordenadas achadas (conferir e, se quiser, copiar para a planilha)
 
-- ROL-002 Farmácia Rainha dos Apóstolos: -23.28822, -51.27866
-- ROL-004 Farmácia Viena Drogamais: -23.28822, -51.27866
+- CAM-065 Droga Raia (Jardim Santo Amaro): -23.28923, -51.24003
+- CAM-085 Drogarias Nissei (Centro): -23.27815, -51.28145
+- ROL-104 Drogarias Nissei (Centro): -23.31237, -51.36728
+- LDA-615 Drogamais (Pharma Vida): -23.29071, -51.19717
+- LDA-616 Drogarias Pacheco (Celso Garcia Cid): -23.31284, -51.15643
+- LDA-617 Droga Raia (Jardim Presidente): -23.31719, -51.18424
+- LDA-618 Droga Raia (Jardim São Jorge): -23.34119, -51.15549
 
 ## Sem coordenada (pegar no Google Maps)
 
@@ -54,6 +59,7 @@
 - MRV-006 Erlich Filho Recuperacao de Materiais Plasticos Ltda (Avenida Dr Eurico Dornelas De Barros, 592, Centro, Marialva)
 - MRV-009 Ferro Velho Pulinopolis Ltda (Gleba Ribeirao Sarandi, S/N, Zona Rural, Marialva)
 - MRV-011 M.C. Comercio de Metais (Rua Anselmo M. T.  Mandadori, 82, Conjunto Joao Olimpio Da Rocha, Marialva)
+- LDA-619 Droga Raia (Vivendas do Arvoredo) (Rua Maria Alves Bergamo, 950, Vivendas do Arvoredo, Londrina)
 
 ## Município fora da Fila de cidades
 

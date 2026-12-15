@@ -115,6 +115,8 @@ CAM-057,-23.30937,-51.21887,"Rua Roberto Romanelli, 405, Jardim Riviera","Rua Ro
 CAM-058,-23.28208,-51.23908,"Rua Dezenove De Novembro, 23, Jardim Uniao","Rua Dezenove de Novembro, Jardim União, Cambé, Paraná, Região Sul, 86185-260, Brasil"
 CAM-062,-23.29631,-51.25100,"Rua Rio Parana, 168, Jardim Do Cafe","Rua Rio Paraná, Jardim do Café, Cambé, Paraná, Região Sul, 86181-000, Brasil"
 CAM-063,-23.27137,-51.26297,"Rua Edesio Zerbeto, 85, Jardim Tupi","Rua Edesio Zerbeto, Centro, Cambé, Paraná, Região Sul, 86183-000, Brasil"
+CAM-065,-23.28923,-51.24003,"Avenida Gabriel Freceiro de Miranda, 707, Jardim Santo Amaro","Avenida Gabriel Freceiro de Miranda, Jardim Santo Amaro, Cambé, Paraná, Região Sul, 86185-050, Brasil"
+CAM-085,-23.27815,-51.28145,"Avenida Inglaterra, 738, Centro","Avenida Inglaterra, Centro, Cambé, Paraná, Região Sul, 86181-040, Brasil"
 CBR-001,-23.60001,-51.58325,"Avenida Italia, 140, Loteamento Sao Sebastiao","Avenida Itália, Jardim das Flores, Cambira, Paraná, Região Sul, 86890-000, Brasil"
 CBR-003,-23.60062,-51.57786,"Rua Inglaterra, s/nº, Centro","Rua Inglaterra, Jardim das Flores, Cambira, Paraná, Região Sul, 86890-000, Brasil"
 CBR-004,,,"Rua B Populares, 12, Sete De Maio",
@@ -291,6 +293,11 @@ LDA-476,-23.29863,-51.16637,"Rua Ivai, 565, Vila Paraiso","Rua Ivai, Jardim Agar
 LDA-477,-23.29055,-51.12876,"Rua Gralha-Azul, 485, Waldemar Hauer","Rua Gralha Azul, Parque das Indústrias Leves, Parque Waldemar Hauer, Londrina, Paraná, Região Sul, 86030-430, Brasil"
 LDA-478,-23.28554,-51.20702,"Avenida Antonio Capello, 827, Conjunto Santa Rita 6","Avenida Antônio Capello, Leonor, Londrina, Paraná, Região Sul, 86072-160, Brasil"
 LDA-479,-23.28554,-51.20702,"Avenida Antonio Capello, 623 B, Conjunto Santa Rita 6","Avenida Antônio Capello, Leonor, Londrina, Paraná, Região Sul, 86072-160, Brasil"
+LDA-615,-23.29071,-51.19717,"Rua Ruy Virmond Carnascialli, 425, Leonor","Rua Ruy Virmond Carnascialli, Leonor, Jamaica, Londrina, Paraná, Região Sul, 86071-260, Brasil"
+LDA-616,-23.31284,-51.15643,"Avenida Celso Garcia Cid, 600, Centro","Avenida Celso Garcia Cid, Centro, Londrina, Paraná, Região Sul, 86010-490, Brasil"
+LDA-617,-23.31719,-51.18424,"Avenida Presidente Castelo Branco, 134, Jardim Presidente","Avenida Presidente Castelo Branco, Jardim Presidente, Presidente, Londrina, Paraná, Região Sul, 86062-140, Brasil"
+LDA-618,-23.34119,-51.15549,"Avenida Waldemar Spranger, 356, Jardim São Jorge","Avenida Waldemar Spranger, Tucanos, Inglaterra, Londrina, Paraná, Região Sul, 86046-280, Brasil"
+LDA-619,,,"Rua Maria Alves Bergamo, 950, Vivendas do Arvoredo",
 MGA-257,-23.53057,-52.00616,"Estrada Pinguim, 814, Gleba Ribeirao Pinguim","Estrada Pinguim, Maringá, Paraná, Região Sul, 87105-040, Brasil"
 MGA-258,-23.36228,-51.89901,"Rodovia Pr 317, Km 02, Lote 326/339-A, S/N, Gleba Patr. Maringa","PR-317, Parque Industrial 200, Maringá, Paraná, Região Sul, 87035-170, Brasil"
 MGA-259,-23.45985,-51.99978,"Avenida Pioneiro Victorio Marcon, 543, Parque Industrial","Avenida Pioneiro Victório Marcon, Distrito Industrial II, Maringá, Paraná, Região Sul, 87065-160, Brasil"
@@ -526,6 +533,7 @@ ROL-073,-23.31047,-51.33766,"Avenida Esplanada, 525, Parque Industrial Cafezal",
 ROL-075,-23.30984,-51.38606,"Avenida Ailton Rodrigues Alves, 719, Jardim Rosangelo","Estacionamento Avenida, 1220, Avenida Ailton Rodrigues Alves, Vila Odorio, Rolândia, Paraná, Região Sul, 86602-090, Bras"
 ROL-076,-23.30192,-51.39160,"Rua Ivai, 555, Jardim Nobre","Rua Ivaí, Parque Industrial Bandeirantes, Rolândia, Paraná, Região Sul, 86602-560, Brasil"
 ROL-078,-23.30506,-51.33722,"Avenida Brasilia, 580, Parque Industrial Cafezal","Avenida Brasilia, Rolândia, Paraná, Região Sul, 86600-570, Brasil"
+ROL-104,-23.31237,-51.36728,"Avenida dos Expedicionários, 225, Centro","Farmácias Nissei, 225, Avenida dos Expedicionários, Centro Histórico, Rolândia, Paraná, Região Sul, 86600-093, Brasil"
 SAR-005,-23.43780,-51.87020,"Avenida Londrina, 443","Avenida Londrina, Jardim Independência 1ª Parte, Sarandi, Paraná, Região Sul, 87113-010, Brasil"
 SAR-006,-23.44597,-51.87645,"Avenida Londrina, 678","Avenida Londrina, Centro, Sarandi, Paraná, Região Sul, 87111-230, Brasil"
 SAR-007,-23.44290,-51.87295,"Rua José Emiliano de Gusmão, 565, Centro","565, Rua José Emiliano de Gusmão, Centro, Sarandi, Paraná, Região Sul, 87111-230, Brasil"
