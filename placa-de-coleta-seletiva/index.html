@@ -1518,11 +1518,17 @@ document.getElementById('ciWebQ').addEventListener('keydown', e=>{ if(e.key==='E
   document.getElementById('edTol').addEventListener('input', e=>{ tol = +e.target.value; if(seeds.length) draw(); });
   document.getElementById('edReset').addEventListener('click', async ()=>{ if(ciOrigUrl){ await load(ciOrigUrl); draw(); } });
   document.getElementById('edClose').addEventListener('click', ()=>{ panel.hidden = true; });
-  document.getElementById('edOk').addEventListener('click', ()=>{
+  function cropNow(){
+    const keep = result(), c = document.createElement('canvas'); c.width = sel.w; c.height = sel.h;
+    c.getContext('2d').drawImage(keep, sel.x, sel.y, sel.w, sel.h, 0, 0, sel.w, sel.h);
+    base = c; seeds = []; sel = null;
+  }
+  function commit(){
+    if(sel && sel.w >= 4 && sel.h >= 4) cropNow();   /* corte marcado e ainda não aplicado */
     let c = result(), g = c.getContext('2d'), w = c.width, h = c.height;
     const d = g.getImageData(0,0,w,h).data; let x0=w,y0=h,x1=-1,y1=-1, transp=false;
     for(let y=0;y<h;y++) for(let x=0;x<w;x++){ if(d[(y*w+x)*4+3]>8){ if(x<x0)x0=x; if(x>x1)x1=x; if(y<y0)y0=y; if(y>y1)y1=y; } else transp=true; }
-    if(x1<0){ hint.textContent = 'Sobrou uma imagem vazia. Diminua a tolerância ou clique em "Limpar fundo".'; return; }
+    if(x1<0){ hint.textContent = 'Sobrou uma imagem vazia. Diminua a tolerância ou clique em "Limpar fundo".'; return false; }
     const out = document.createElement('canvas'), k = Math.min(1, 480/Math.max(x1-x0+1, y1-y0+1));
     out.width = Math.max(1, Math.round((x1-x0+1)*k)); out.height = Math.max(1, Math.round((y1-y0+1)*k));
     const og = out.getContext('2d');
@@ -1530,7 +1536,10 @@ document.getElementById('ciWebQ').addEventListener('keydown', e=>{ if(e.key==='E
     og.drawImage(c, x0, y0, x1-x0+1, y1-y0+1, 0, 0, out.width, out.height);
     setPending(transp ? out.toDataURL('image/png') : out.toDataURL('image/jpeg', .9));
     panel.hidden = true;
-  });
+    return true;
+  }
+  document.getElementById('edOk').addEventListener('click', commit);
+  window.edCommit = commit;
   document.getElementById('ciEditBtn').addEventListener('click', async ()=>{
     if(!ciPending) return;
     await load(ciPending); panel.hidden = false; setMode('crop'); draw();
@@ -1540,6 +1549,8 @@ document.getElementById('ciWebQ').addEventListener('keydown', e=>{ if(e.key==='E
 
 /* --- salvar --- */
 document.getElementById('ciSave').addEventListener('click', ()=>{
+  /* editor aberto: aplica o que foi feito nele antes de salvar */
+  if(!document.getElementById('ciEd').hidden && window.edCommit && window.edCommit() === false) return;
   if(ciPickOnly){
     if(!ciPending){ ciErr.textContent = 'Escolha uma imagem primeiro.'; return; }
     msgState.img = ciPending; document.getElementById('msgImgReset').hidden = false;
