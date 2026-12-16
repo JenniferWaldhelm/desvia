@@ -33,6 +33,8 @@ def api(caminho, **params):
 
 
 # Diagnóstico: total de visitas no período (mostra se o GoatCounter está contando)
+print("GoatCounter me:", str(api("me"))[:300])
+print("GoatCounter sites:", str(api("sites"))[:500])
 tot = api("stats/total", start=f"{inicio}T00:00:00Z", end=f"{fim}T23:59:59Z")
 print(f"GoatCounter stats/total {inicio}..{fim}: {tot}")
 hits, excluir = [], []
