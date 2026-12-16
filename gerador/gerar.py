@@ -340,6 +340,9 @@ DIA_COLETA = {
     # coleta comum: Mapa Coleta de Lixo 2021 (IDEPPLAN) vetorizado e conferido pela Jen; dias do edital do Pregão 47/2026 (16/12/2026)
     "apucarana": ("setores-apucarana.geojson", -23.5508, -51.4608,
                   "Prefeitura de Apucarana: dias pelo último edital da coleta (Pregão Eletrônico 47/2026) e setores do Mapa Coleta de Lixo 2021 (IDEPPLAN), vetorizados pelo Desvia e conferidos em 16/12/2026"),
+    # comum e seletiva: mapas da prefeitura no Google My Maps, baixados pela ação "Baixar mapa do Google My Maps" (16/12/2026)
+    "arapongas": ("setores-arapongas.geojson", -23.4153, -51.4259,
+                  "Prefeitura de Arapongas (mapas da coleta domiciliar e da coleta seletiva), consulta em 16/12/2026"),
     "cambe": ("setores-cambe.geojson", -23.2766, -51.2779,
               "Prefeitura de Cambé (mapas da coleta domiciliar 2025 e da coleta seletiva por cooperativa), vetorizados pelo Desvia e conferidos em 10/12/2026"),
 }
