@@ -18,6 +18,9 @@ SITE = "https://projetodesvia.goatcounter.com"
 TOKEN = os.environ.get("GOATCOUNTER_TOKEN", "") or sys.exit("Falta o segredo GOATCOUNTER_TOKEN.")
 fim = date.today() - timedelta(days=1)
 inicio = fim - timedelta(days=6)
+# Para recuperar semanas antigas: INICIO e FIM (AAAA-MM-DD) no ambiente
+if os.environ.get("INICIO") and os.environ.get("FIM"):
+    inicio, fim = date.fromisoformat(os.environ["INICIO"]), date.fromisoformat(os.environ["FIM"])
 
 
 def api(caminho, **params):

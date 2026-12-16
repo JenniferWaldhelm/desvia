@@ -4,6 +4,13 @@ name: Buscas da semana
 # resíduo visitadas, por cidade, e atualiza metricas/resumo-por-cidade.md (últimas 4 semanas).
 on:
   workflow_dispatch:
+    inputs:
+      inicio:
+        description: "Para recuperar uma semana antiga: primeiro dia (AAAA-MM-DD). Vazio = semana passada"
+        default: ""
+      fim:
+        description: "Último dia (AAAA-MM-DD)"
+        default: ""
   schedule:
     - cron: "17 9 * * 1"   # segunda, 6h17 em Brasília
 
@@ -21,6 +28,8 @@ jobs:
       - name: GoatCounter
         env:
           GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+          INICIO: ${{ inputs.inicio }}
+          FIM: ${{ inputs.fim }}
         run: |
           set -o pipefail
           python3 metricas/buscas_semana.py 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
