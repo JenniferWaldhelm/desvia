@@ -990,3 +990,12 @@ details > summary { cursor: pointer; }
 .lista { align-items: start; gap: 18px; }
 .ponto { border: 2.5px solid var(--tinta); border-radius: 18px; box-shadow: 4px 4px 0 var(--tinta); }
 .ponto .licenca-box, .ponto > :last-child { margin-top: 0; }
+
+/* coleta seletiva por bairro (lista da cooperativa) */
+.sel-bairros input[type=search] { width: 100%; max-width: 420px; padding: 10px 12px; font-size: 1rem; border: 1px solid #A9D8B8; border-radius: 8px; }
+.sb-dia h3 { margin: 18px 0 4px; }
+.sb-hora { margin: 6px 0 2px; font-weight: 600; }
+.sb-lista { margin: 0 0 8px; padding-left: 20px; columns: 2; column-gap: 24px; }
+.sb-lista li { break-inside: avoid; }
+.sb-nada { color: #8a4b00; }
+@media (max-width: 560px) { .sb-lista { columns: 1; } }
