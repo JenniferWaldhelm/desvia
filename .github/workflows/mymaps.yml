@@ -1,0 +1,26 @@
+name: Baixar mapa do Google My Maps
+on:
+  workflow_dispatch:
+    inputs:
+      cidade:
+        description: "cidade (slug, ex.: arapongas)"
+        required: true
+      mids:
+        description: "ids dos mapas (mid=...), separados por espaço"
+        required: true
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python coleta/mymaps_baixar.py "${{ inputs.cidade }}" ${{ inputs.mids }}
+      - run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add coleta/mymaps
+          git commit -m "My Maps: ${{ inputs.cidade }}" || exit 0
+          git pull --rebase -q && git push
