@@ -28,13 +28,23 @@ fim = (inicio.replace(day=28) + timedelta(days=4)).replace(day=1) - timedelta(da
 def api(caminho, tolera_404=False, **params):
     url = f"{SITE}/api/v0/{caminho}?" + urllib.parse.urlencode(params, doseq=True)
     req = urllib.request.Request(url, headers={"Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            return json.load(r)
-    except urllib.error.HTTPError as e:
-        if e.code == 404 and tolera_404:
-            return {}
-        sys.exit(f"GoatCounter respondeu {e.code} em {caminho}: {e.read()[:300]!r}")
+    import time
+    import http.client
+    for tentativa in range(6):
+        if tentativa:
+            time.sleep(10 * tentativa)  # o GoatCounter limita pedidos seguidos e às vezes fecha a conexão
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                continue
+            if e.code == 404 and tolera_404:
+                return {}
+            sys.exit(f"GoatCounter respondeu {e.code} em {caminho}: {e.read()[:300]!r}")
+        except (OSError, http.client.HTTPException) as e:
+            print(f"GoatCounter {caminho}: conexão falhou ({e}), tentando de novo")
+    sys.exit(f"GoatCounter não respondeu em {caminho} depois de 6 tentativas")
 
 
 # O GoatCounter às vezes devolve 404 quando o último dia ainda não foi processado: recua até 3 dias

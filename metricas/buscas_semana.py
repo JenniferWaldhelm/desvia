@@ -4,6 +4,7 @@ buscado, por cidade), paginas-residuo.csv (visitas a cada página de resíduo) e
 buscas-sem-resultado.csv (semana, termo, cidade, contagem). A revisão semanal lê daqui
 e propõe sinônimos para a Jen aprovar. Precisa do segredo GOATCOUNTER_TOKEN."""
 import csv
+import http.client
 import json
 import os
 import sys
@@ -20,23 +21,30 @@ inicio = fim - timedelta(days=6)
 
 
 def api(caminho, **params):
+    import time
     url = f"{SITE}/api/v0/{caminho}?" + urllib.parse.urlencode(params, doseq=True)
     req = urllib.request.Request(url, headers={"Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            return json.load(r)
-    except urllib.error.HTTPError as e:
-        if e.code == 404:
-            print(f"GoatCounter 404 em {caminho}: {e.read()[:200]!r}")
-            return {}
-        sys.exit(f"GoatCounter respondeu {e.code}: {e.read()[:300]!r}")
+    for tentativa in range(6):
+        if tentativa:
+            time.sleep(10 * tentativa)  # o GoatCounter limita pedidos seguidos e às vezes fecha a conexão
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                continue
+            if e.code == 404:
+                print(f"GoatCounter 404 em {caminho}: {e.read()[:200]!r}")
+                return {}
+            sys.exit(f"GoatCounter respondeu {e.code}: {e.read()[:300]!r}")
+        except (OSError, http.client.HTTPException) as e:
+            print(f"GoatCounter {caminho}: conexão falhou ({e}), tentando de novo")
+    sys.exit(f"GoatCounter não respondeu em {caminho} depois de 6 tentativas")
 
 
 # Diagnóstico: total de visitas no período (mostra se o GoatCounter está contando)
-print("GoatCounter me:", str(api("me"))[:300])
-print("GoatCounter sites:", str(api("sites"))[:500])
 tot = api("stats/total", start=f"{inicio}T00:00:00Z", end=f"{fim}T23:59:59Z")
-print(f"GoatCounter stats/total {inicio}..{fim}: {tot}")
+print(f"GoatCounter: {tot.get('total', '?')} visitas no período")
 hits, excluir = [], []
 while True:
     d = api("stats/hits", start=f"{inicio}T00:00:00Z", end=f"{fim}T23:59:59Z", limit=100, exclude_paths=excluir)
