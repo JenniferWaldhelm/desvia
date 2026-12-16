@@ -32,9 +32,12 @@ def api(caminho, **params):
         sys.exit(f"GoatCounter respondeu {e.code}: {e.read()[:300]!r}")
 
 
+# Diagnóstico: total de visitas no período (mostra se o GoatCounter está contando)
+tot = api("stats/total", start=f"{inicio}T00:00:00Z", end=f"{fim}T23:59:59Z")
+print(f"GoatCounter stats/total {inicio}..{fim}: {tot}")
 hits, excluir = [], []
 while True:
-    d = api("stats/hits", start=f"{inicio}", end=f"{fim}", limit=100, exclude_paths=excluir)
+    d = api("stats/hits", start=f"{inicio}T00:00:00Z", end=f"{fim}T23:59:59Z", limit=100, exclude_paths=excluir)
     for h in d.get("hits", []):
         hits.append(h)
         excluir.append(h.get("path_id"))

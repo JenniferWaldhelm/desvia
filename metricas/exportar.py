@@ -40,7 +40,7 @@ def api(caminho, tolera_404=False, **params):
 # O GoatCounter às vezes devolve 404 quando o último dia ainda não foi processado: recua até 3 dias
 ate = min(fim, date.today())
 for _ in range(4):
-    if api("stats/hits", tolera_404=True, start=f"{inicio}", end=f"{ate}", limit=1):
+    if api("stats/hits", tolera_404=True, start=f"{inicio}T00:00:00Z", end=f"{ate}T23:59:59Z", limit=1):
         break
     ate -= timedelta(days=1)
 else:
@@ -49,7 +49,7 @@ else:
 hits, excluir = [], []
 while True:
     # a API devolve 404 quando a página seguinte não existe: fim da lista
-    d = api("stats/hits", tolera_404=bool(excluir), start=f"{inicio}", end=f"{ate}", limit=100, exclude_paths=excluir)
+    d = api("stats/hits", tolera_404=bool(excluir), start=f"{inicio}T00:00:00Z", end=f"{ate}T23:59:59Z", limit=100, exclude_paths=excluir)
     for h in d.get("hits", []):
         hits.append(h)
         excluir.append(h.get("path_id"))
