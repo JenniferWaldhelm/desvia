@@ -59,7 +59,7 @@ else:
 hits, excluir = [], []
 while True:
     # a API devolve 404 quando a página seguinte não existe: fim da lista
-    d = api("stats/hits", tolera_404=bool(excluir), start=f"{inicio}T00:00:00Z", end=f"{ate}T23:59:59Z", limit=5, exclude_paths=excluir)
+    d = api("stats/hits", tolera_404=bool(excluir), start=f"{inicio}T00:00:00Z", end=f"{ate}T23:59:59Z", limit=20, **({"exclude_paths": ",".join(str(x) for x in excluir)} if excluir else {}))
     for h in d.get("hits", []):
         hits.append(h)
         excluir.append(h.get("path_id"))

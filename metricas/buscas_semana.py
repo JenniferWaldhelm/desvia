@@ -47,10 +47,11 @@ tot = api("stats/total", start=f"{inicio}T00:00:00Z", end=f"{fim}T23:59:59Z")
 print(f"GoatCounter: {tot.get('total', '?')} visitas no período")
 hits, excluir = [], []
 while True:
-    d = api("stats/hits", start=f"{inicio}T00:00:00Z", end=f"{fim}T23:59:59Z", limit=5, exclude_paths=excluir)
+    d = api("stats/hits", start=f"{inicio}T00:00:00Z", end=f"{fim}T23:59:59Z", limit=20, **({"exclude_paths": ",".join(str(x) for x in excluir)} if excluir else {}))
     for h in d.get("hits", []):
         hits.append(h)
         excluir.append(h.get("path_id"))
+    print(f"  página: {len(d.get('hits', []))} caminhos (total {len(hits)})")
     if not d.get("more"):
         break
 
