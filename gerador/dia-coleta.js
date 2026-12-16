@@ -62,7 +62,11 @@
   }
   function mostra(lat, lng) {
     var r = acha(lat, lng);
-    res.innerHTML = linha(r.comum, 'Coleta comum (orgânico e rejeito)') + linha(r.seletiva, 'Coleta seletiva (recicláveis)') +
+    // cidade sem o mapa de um dos tipos (ex.: Apucarana só tem a coleta comum): manda para o link oficial
+    var tem = function (t) { return SET.features.some(function (f) { return f.properties.tipo === t; }); };
+    var sem = function (rotulo) { return '<p><b>' + rotulo + ':</b> ainda não temos o mapa dos setores. Veja os dias no link oficial logo abaixo.</p>'; };
+    res.innerHTML = (tem('comum') ? linha(r.comum, 'Coleta comum (orgânico e rejeito)') : sem('Coleta comum (orgânico e rejeito)')) +
+      (tem('seletiva') ? linha(r.seletiva, 'Coleta seletiva (recicláveis)') : sem('Coleta seletiva (recicláveis)')) +
       '<p class="nota">Coloque o lixo para fora pouco antes do horário da coleta. Se mora perto do limite de um setor, confirme com os vizinhos ou com a prefeitura.</p>';
     res.hidden = false;
     if (mapa) {
