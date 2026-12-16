@@ -646,3 +646,12 @@ i.lp { font-style: normal; }
 .grade-mini a { display: inline-flex; align-items: baseline; gap: 6px; min-height: 44px; padding: 10px 14px; border: 1.5px solid #cfdcd3; border-radius: 999px; background: #fff; color: #155E45; font-weight: 700; text-decoration: none; }
 .grade-mini a:hover { border-color: #155E45; }
 .grade-mini small { font-weight: 400; color: #5b6b62; }
+
+/* coleta seletiva por bairro (lista da cooperativa) */
+.sel-bairros input[type=search] { width: 100%; max-width: 420px; padding: 10px 12px; font-size: 1rem; border: 1px solid #A9D8B8; border-radius: 8px; }
+.sb-dia h3 { margin: 18px 0 4px; }
+.sb-hora { margin: 6px 0 2px; font-weight: 600; }
+.sb-lista { margin: 0 0 8px; padding-left: 20px; columns: 2; column-gap: 24px; }
+.sb-lista li { break-inside: avoid; }
+.sb-nada { color: #8a4b00; }
+@media (max-width: 560px) { .sb-lista { columns: 1; } }

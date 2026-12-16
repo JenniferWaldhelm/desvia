@@ -366,6 +366,51 @@ def aviso_feriado(cid_slug):
             "document.querySelectorAll('.aviso-feriado').forEach(function(e){if(e.dataset.fim<h)e.remove();});})();</script>\n")
 
 
+# Coleta seletiva por bairro (lista da cooperativa), quando a cidade não tem mapa de setores atualizado.
+# dados/seletiva-bairros.csv: cidade, dia, horario, bairros (separados por ";")
+SELETIVA_FONTE = {
+    "apucarana": ("COCAP, lista de dias e horários da coleta seletiva por bairro, consulta em 16/12/2026",
+                  "https://www.eco-cocap.com.br/dia-e-bairro/"),
+}
+
+
+def seletiva_bairros(cid_slug, cidade):
+    import csv as _csv
+    arq = RAIZ / "dados" / "seletiva-bairros.csv"
+    if cid_slug not in SELETIVA_FONTE or not arq.exists():
+        return ""
+    linhas = [r for r in _csv.DictReader(open(arq, encoding="utf-8")) if r["cidade"] == cid_slug]
+    if not linhas:
+        return ""
+    blocos, dia_atual = [], None
+    for r in linhas:
+        if r["dia"] != dia_atual:
+            if dia_atual is not None:
+                blocos.append("</div>")
+            blocos.append(f'<div class="sb-dia"><h3>{esc(r["dia"])}</h3>')
+            dia_atual = r["dia"]
+        itens = "".join(f"<li>{esc(b.strip())}</li>" for b in r["bairros"].split(";") if b.strip())
+        blocos.append(f'<p class="sb-hora">{esc(r["horario"][0].upper() + r["horario"][1:])}</p><ul class="sb-lista">{itens}</ul>')
+    blocos.append("</div>")
+    nome, url = SELETIVA_FONTE[cid_slug]
+    return f"""<section class="dia-coleta sel-bairros" id="seletiva-bairros">
+<h2>Dia da coleta seletiva por bairro em {esc(cidade)}</h2>
+<p>A coleta dos recicláveis (papel, plástico, metal e vidro, limpos e secos) passa uma vez por semana em cada bairro. Digite o nome do seu bairro:</p>
+<p><input type="search" id="sb-busca" placeholder="Ex.: Jardim Tarobá" aria-label="Nome do seu bairro" autocomplete="off"></p>
+<p id="sb-nada" class="sb-nada" hidden>Não achamos esse bairro na lista. Tente só uma parte do nome ou confira no link da fonte.</p>
+<div id="sb-dias">{"".join(blocos)}</div>
+<p class="fonte">Fonte: <a href="{esc(url)}" target="_blank" rel="noopener">{esc(nome)} ↗</a>. Os dias mudam quando muda o contrato: confirme com a cooperativa.</p>
+<script>(function(){{var c=document.getElementById('sb-busca'),n=document.getElementById('sb-nada');
+function t(s){{return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}}
+c.addEventListener('input',function(){{var q=t(c.value.trim()),achou=0;
+document.querySelectorAll('#sb-dias .sb-dia').forEach(function(d){{var vis=0;
+d.querySelectorAll('li').forEach(function(li){{var ok=!q||t(li.textContent).indexOf(q)>=0;li.hidden=!ok;if(ok)vis++;}});
+d.querySelectorAll('.sb-lista').forEach(function(u){{var v=[].some.call(u.children,function(li){{return !li.hidden;}});u.hidden=!v;u.previousElementSibling.hidden=!v;}});
+d.hidden=!vis;achou+=vis;}});n.hidden=!q||achou>0;}});}})();</script>
+</section>
+"""
+
+
 def caixa_dia_coleta(cid_slug):
     if cid_slug not in DIA_COLETA:
         return ""
@@ -1268,7 +1313,7 @@ def gerar():
 <h1>Que dia passa o lixo na sua rua em {esc(cidade)}?</h1>
 {aviso_feriado(cid_slug)}<p class="resposta">Os dias e horários da coleta comum e da coleta seletiva em {esc(cidade)} são definidos pelo responsável pelo serviço: <b>{esc(titular)}</b>. Consulte o seu bairro {em_link}:</p>
 {caixa_topo}{botoes_oficiais}
-<p class="regra">Os setores e dias de coleta podem mudar quando há novo contrato do serviço (licitação). Confira sempre a fonte oficial antes de colocar o lixo para fora.</p>
+{seletiva_bairros(cid_slug, cidade)}<p class="regra">Os setores e dias de coleta podem mudar quando há novo contrato do serviço (licitação). Confira sempre a fonte oficial antes de colocar o lixo para fora.</p>
 {perfis}
 {caixa_resto}{SEPARACAO.get(cid_slug, '')}<h2>Como descobrir o dia da coleta na sua rua</h2>
 <ol class="lista-texto">
