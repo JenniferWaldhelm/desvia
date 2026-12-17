@@ -343,6 +343,9 @@ DIA_COLETA = {
     # comum e seletiva: mapas da prefeitura no Google My Maps, baixados pela ação "Baixar mapa do Google My Maps" (16/12/2026)
     "arapongas": ("setores-arapongas.geojson", -23.4153, -51.4259,
                   "Prefeitura de Arapongas (mapas da coleta domiciliar e da coleta seletiva), consulta em 16/12/2026"),
+    # comum (orgânicos e rejeito) e seletiva: mapas da prefeitura em PDF (2021), georreferenciados em 17/12/2026
+    "mandaguari": ("setores-mandaguari.geojson", -23.5225, -51.6780,
+                   "Prefeitura de Mandaguari (mapas da coleta de orgânicos e de recicláveis, 2021), consulta em 17/12/2026"),
     "cambe": ("setores-cambe.geojson", -23.2766, -51.2779,
               "Prefeitura de Cambé (mapas da coleta domiciliar 2025 e da coleta seletiva por cooperativa), vetorizados pelo Desvia e conferidos em 10/12/2026"),
 }
