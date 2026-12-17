@@ -449,13 +449,9 @@ SEPARACAO = {
 }
 
 EXTRA_COLETA = {
-    "mandaguari": """<h2 id="bairros">Dias da coleta seletiva por bairro em Mandaguari</h2>
-<p>A coleta seletiva de recicláveis em Mandaguari é feita pela ACAMAN (Associação dos Catadores de Mandaguari). Os bairros são divididos em dois grupos:</p>
-<table class="tabela"><thead><tr><th>Dias</th><th>Bairros</th></tr></thead><tbody>
-<tr><td>Segunda e quinta-feira</td><td>Centro, Conjunto Ernesto Troleza, Ipacaray, Boa Vista, Mandaguari, Vila Dr. Paulo Pimentel, Tancredo Neves, Vila Verde, Jardim Itália, Jardim Alípio Costa, Jardim Esplanada, Jardim Primavera, Jardim Soriá, Jardim Cristina, Jardim Madrid, Jardim América e outros</td></tr>
-<tr><td>Terça e sexta-feira</td><td>Conjunto Padre Max Kaufmann, Roque Pedroni, América, Cristina I, Cristina II, Cristina Central, Cristina Central II, Jardim Imperial, Jardim Lorena, Jardim Murumbi, Jardim Palma, Jardim Progresso, Jardim Vitória, Vila Diaz, Vila Diniz e outros</td></tr>
-</tbody></table>
-<p>Às quartas-feiras, a ACAMAN faz coleta só em locais específicos, quando alguém pede. Se o seu bairro não está na lista, fale com a ACAMAN para saber o dia ou pedir uma coleta.</p>
+    "mandaguari": """<h2 id="bairros">Quem faz a coleta seletiva em Mandaguari</h2>
+<p>A coleta seletiva de recicláveis em Mandaguari é feita pela ACAMAN (Associação dos Catadores de Mandaguari). Para saber o dia na sua rua, use a busca "Em que dia passa a coleta na sua rua?" no começo desta página.</p>
+<p>Às quartas-feiras, a ACAMAN faz coleta só em locais específicos, quando alguém pede. Se tiver dúvida sobre o dia, fale com a ACAMAN.</p>
 """,
     "sarandi": """<h2>Recicláveis em Sarandi: cooperativa de catadores</h2>
 <p>Em Sarandi, os recicláveis são triados pela Cooperecológica, a cooperativa de catadores da cidade, no Parque Industrial (Rua 25 de Dezembro, s/n). Telefone: <a href="tel:+554430262525">(44) 3026-2525</a>. Separe os recicláveis limpos e secos e coloque para fora no dia da coleta do seu bairro.</p>
