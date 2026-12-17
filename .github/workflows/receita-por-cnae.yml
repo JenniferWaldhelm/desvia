@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       cnae:
-        description: "Começo do CNAE principal (ex.: 4771 = farmácias)"
+        description: "Começo do CNAE principal (ex.: 4771 = farmácias; vários com +, ex.: 951+9521)"
         default: "4771"
       cidades:
         description: "Cidades, separadas por vírgula"

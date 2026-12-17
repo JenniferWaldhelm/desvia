@@ -30,7 +30,7 @@ def main():
     mun = cp.codigos(url)
     estab = []
     for i in range(10):
-        estab += [e for e in cp.filtrar(url, i, mun) if e["situacao"] == "Ativa" and e["principal"].startswith(cnae)]
+        estab += [e for e in cp.filtrar(url, i, mun) if e["situacao"] == "Ativa" and e["principal"].startswith(tuple(cnae.split("+")))]
     rz = cp.razoes(url, {e["basico"] for e in estab})
 
     def lic(c):
@@ -44,13 +44,13 @@ def main():
     with ThreadPoolExecutor(8) as ex:
         licencas = dict(ex.map(lic, [e["cnpj"] for e in estab]))
     campos = ["Município", "CNPJ", "Razão social", "Nome fantasia", "Endereço na Receita", "CNAE principal",
-              "IAT tipo", "IAT nº", "IAT validade"]
+              "Natureza jurídica", "IAT tipo", "IAT nº", "IAT validade"]
     linhas = []
     for e in sorted(estab, key=lambda e: (e["municipio"], e["fantasia"] or rz.get(e["basico"], ("",))[0])):
         l = licencas.get(e["cnpj"]) or {}
         linhas.append({"Município": e["municipio"], "CNPJ": fmt_cnpj(e["cnpj"]),
                        "Razão social": rz.get(e["basico"], ("", ""))[0], "Nome fantasia": e["fantasia"],
-                       "Endereço na Receita": e["endereco"].title(), "CNAE principal": e["principal"],
+                       "Endereço na Receita": e["endereco"].title(), "CNAE principal": e["principal"], "Natureza jurídica": rz.get(e["basico"], ("", ""))[1],
                        "IAT tipo": l.get("sigla_modalidade") or "", "IAT nº": str(l.get("num_documento") or ""),
                        "IAT validade": data_iat(l.get("dt_validade")) if l else ""})
     saida = RAIZ / "coleta" / f"receita-cnae-{cnae}.csv"
