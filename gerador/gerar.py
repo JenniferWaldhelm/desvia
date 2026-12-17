@@ -346,9 +346,9 @@ DIA_COLETA = {
     # comum (orgânicos e rejeito) e seletiva: mapas da prefeitura em PDF (2021), georreferenciados em 17/12/2026
     "mandaguari": ("setores-mandaguari.geojson", -23.5225, -51.6780,
                    "Prefeitura de Mandaguari (mapas da coleta de orgânicos e de recicláveis, 2021), consulta em 17/12/2026"),
-    # comum (convencional): mapa da prefeitura em PDF, georreferenciado em 17/12/2026; seletiva sem mapa
+    # comum: mapa da prefeitura em PDF; seletiva: itinerário ReciclaSarandi (2022) sobre o shape de bairros (17/12/2026)
     "sarandi": ("setores-sarandi.geojson", -23.4441, -51.8740,
-                "Prefeitura de Sarandi (mapa da coleta de lixo convencional), consulta em 17/12/2026"),
+                "Prefeitura de Sarandi (mapa da coleta convencional e itinerário da coleta seletiva ReciclaSarandi, 2022), consulta em 17/12/2026"),
     "cambe": ("setores-cambe.geojson", -23.2766, -51.2779,
               "Prefeitura de Cambé (mapas da coleta domiciliar 2025 e da coleta seletiva por cooperativa), vetorizados pelo Desvia e conferidos em 10/12/2026"),
 }
