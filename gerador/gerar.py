@@ -474,7 +474,10 @@ EXTRA_COLETA = {
 <h2>A coleta não passou ou tem lixo acumulado na rua?</h2>
 <p>Avise a Secretaria de Meio Ambiente pelo WhatsApp <a href="https://wa.me/554432169530">(44) 3216-9530</a>.</p>
 """,
-    "rolandia": """<h2>Recolhimento de galhadas e volumosos em Rolândia</h2>
+    "rolandia": """<h2>Em que dia passa a coleta na sua rua em Rolândia?</h2>
+<p>A Sanambi, empresa que faz a coleta em Rolândia, tem uma ferramenta em que você digita o CEP ou usa a localização do celular e vê o dia e o horário da coleta comum e da seletiva no seu endereço. Os horários mudam entre a baixa e a alta temporada.</p>
+<p><a class="btn-ajuda" href="https://sanambi.com.br/localizador/" target="_blank" rel="noopener">Ver o horário da coleta no meu endereço</a></p>
+<h2>Recolhimento de galhadas e volumosos em Rolândia</h2>
 <p>A prefeitura passa por bairro, num calendário que muda todo mês, recolhendo:</p>
 <ul class="lista-texto">
 <li>móveis, como sofás;</li>
