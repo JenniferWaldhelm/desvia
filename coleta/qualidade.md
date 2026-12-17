@@ -3,9 +3,13 @@
 - Possível CPF na planilha: 0
 - Fonte vaga (lista em coleta/qualidade-fontes.csv): 21
 - Município fora da Fila de cidades: 13
-- Coordenadas achadas nesta rodada: 0 (já aparecem no mapa)
+- Coordenadas achadas nesta rodada: 1 (já aparecem no mapa)
 - Endereços que o OpenStreetMap não achou: 41
 - Possíveis duplicados: 5
+
+## Coordenadas achadas (conferir e, se quiser, copiar para a planilha)
+
+- APU-066 Renova Reciclagem de Fibras Têxteis Ltda: -23.52368, -51.43637
 
 ## Sem coordenada (pegar no Google Maps)
 
