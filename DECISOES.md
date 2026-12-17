@@ -142,3 +142,4 @@ Registro das decisões que valem para o projeto inteiro e das decisões sobre po
 ## 14/12/2026 — Página Sobre e Linguagem Simples
 - Página /sobre/ (link no rodapé): o que o Desvia faz, fontes dos dados, como a licença é mostrada, "Escrito em Linguagem Simples" (Lei 15.263/2025 e ABNT NBR ISO 24495-1:2024, adotadas por escolha) e quem mantém. Home não muda durante a comparação do visual.
 - Próximo: revisar os modelos de página pela norma, começando pelos guias, sempre com prévia e aprovação da Jen.
+| 17/12/2026 | Arapongas: caixa "Em que dia passa a coleta na sua rua?" com coleta comum (24 áreas) e seletiva (13 áreas) dos mapas da prefeitura no Google My Maps, baixados pela ação "Baixar mapa do Google My Maps". Setor 501 da seletiva aparece como "2ª ou 3ª" (nome e camada do mapa não batem); área em que 503 e 508 se sobrepõem aparece como "3ª ou 5ª", com aviso para confirmar. |
