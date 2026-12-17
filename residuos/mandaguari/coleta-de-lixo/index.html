@@ -6,12 +6,12 @@
 <link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#155E45">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Coleta de lixo em Mandaguari: dia e horário na sua rua | Desvia</title>
-<meta name="description" content="Dia e horário da coleta comum e da seletiva na sua rua em Mandaguari, telefone do serviço e onde levar o que o caminhão não recolhe.">
+<meta name="description" content="Digite seu endereço e veja o dia e o turno da coleta comum e da seletiva em Mandaguari. Também: telefone e onde levar o que o caminhão não recolhe.">
 <link rel="canonical" href="https://desvia.eco.br/residuos/mandaguari/coleta-de-lixo/">
 <link rel="alternate" type="text/markdown" title="llms.txt" href="https://desvia.eco.br/llms.txt">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Coleta de lixo em Mandaguari: dia e horário na sua rua | Desvia">
-<meta property="og:description" content="Dia e horário da coleta comum e da seletiva na sua rua em Mandaguari, telefone do serviço e onde levar o que o caminhão não recolhe.">
+<meta property="og:description" content="Digite seu endereço e veja o dia e o turno da coleta comum e da seletiva em Mandaguari. Também: telefone e onde levar o que o caminhão não recolhe.">
 <meta property="og:url" content="https://desvia.eco.br/residuos/mandaguari/coleta-de-lixo/">
 <meta property="og:locale" content="pt_BR">
 
@@ -28,12 +28,21 @@
 <h1>Que dia passa o lixo na sua rua em Mandaguari?</h1>
 <p class="byline">Atualizado em 17/12/2026 · Leitura de 8 min</p>
 <p class="resposta">Os dias e horários da coleta comum e da coleta seletiva em Mandaguari são definidos pelo responsável pelo serviço: <b>Prefeitura de Mandaguari</b>. Consulte o seu bairro no mapa oficial da coleta:</p>
-<p><a class="pq-btn" href="#bairros">Ver dias e horários da coleta em Mandaguari</a></p>
+<section class="dia-coleta" id="dia-coleta" data-setores="../setores.geojson" data-lat="-23.5225" data-lng="-51.678">
+<h2>Em que dia passa a coleta na sua rua?</h2>
+<p>Use a localização do celular ou toque na sua casa no mapa. Mostramos os dias da coleta comum e da coleta seletiva do seu setor.</p>
+<p class="dc-botoes"><button type="button" id="dc-gps" class="principal">Usar minha localização</button><button type="button" id="dc-mapa-btn">Marcar no mapa</button></p>
+<div id="dc-mapa" class="dc-mapa" hidden></div>
+<div id="dc-res" class="dc-res" aria-live="polite" hidden></div>
+<p class="fonte">Fonte: Prefeitura de Mandaguari (mapas da coleta de orgânicos e de recicláveis, 2021), consulta em 17/12/2026. Sua localização não é guardada.</p>
+<script src="../../dia-coleta.js" defer></script>
+</section>
+<p class="link-oficial">Prefere ver no mapa oficial? <a href="#bairros">Ver dias e horários da coleta em Mandaguari</a></p>
 <p class="regra">Os setores e dias de coleta podem mudar quando há novo contrato do serviço (licitação). Confira sempre a fonte oficial antes de colocar o lixo para fora.</p>
 <nav class="perfis" aria-label="Para quem cuida de um lugar"><p>Você cuida de um comércio, condomínio ou escola?</p><a href="#comercio" data-goatcounter-click="perfil-comercio-mandaguari">Comércio ou serviço</a><a href="#condominio" data-goatcounter-click="perfil-condominio-mandaguari">Condomínio</a><a href="#condominio" data-goatcounter-click="perfil-escola-mandaguari">Escola ou empresa</a></nav>
 <h2>Como descobrir o dia da coleta na sua rua</h2>
 <ol class="lista-texto">
-<li>Abra o mapa oficial da coleta no botão acima.</li>
+<li>Abra o mapa oficial da coleta pelo link acima.</li>
 <li>Procure o seu endereço ou bairro.</li>
 <li>Anote os <b>dois dias</b>: o da coleta comum (lixo orgânico e rejeito) e o da <b>coleta seletiva</b> (recicláveis), que costumam ser diferentes.</li>
 </ol>
@@ -83,13 +92,9 @@
 <li><b>Evite cheiro, moscas e bichos.</b> Use recipientes com tampa bem fechada. Na composteira, cubra os restos de comida com material seco, como folhas secas ou serragem.</li>
 </ul>
 <p>Quer levar a separação para o prédio, a escola ou o trabalho? Veja <a href="../../../guias/como-separar-o-lixo/">como fazer as pessoas separarem o lixo</a>.</p>
-<h2 id="bairros">Dias da coleta seletiva por bairro em Mandaguari</h2>
-<p>A coleta seletiva de recicláveis em Mandaguari é feita pela ACAMAN (Associação dos Catadores de Mandaguari). Os bairros são divididos em dois grupos:</p>
-<table class="tabela"><thead><tr><th>Dias</th><th>Bairros</th></tr></thead><tbody>
-<tr><td>Segunda e quinta-feira</td><td>Centro, Conjunto Ernesto Troleza, Ipacaray, Boa Vista, Mandaguari, Vila Dr. Paulo Pimentel, Tancredo Neves, Vila Verde, Jardim Itália, Jardim Alípio Costa, Jardim Esplanada, Jardim Primavera, Jardim Soriá, Jardim Cristina, Jardim Madrid, Jardim América e outros</td></tr>
-<tr><td>Terça e sexta-feira</td><td>Conjunto Padre Max Kaufmann, Roque Pedroni, América, Cristina I, Cristina II, Cristina Central, Cristina Central II, Jardim Imperial, Jardim Lorena, Jardim Murumbi, Jardim Palma, Jardim Progresso, Jardim Vitória, Vila Diaz, Vila Diniz e outros</td></tr>
-</tbody></table>
-<p>Às quartas-feiras, a ACAMAN faz coleta só em locais específicos, quando alguém pede. Se o seu bairro não está na lista, fale com a ACAMAN para saber o dia ou pedir uma coleta.</p>
+<h2 id="bairros">Quem faz a coleta seletiva em Mandaguari</h2>
+<p>A coleta seletiva de recicláveis em Mandaguari é feita pela ACAMAN (Associação dos Catadores de Mandaguari). Para saber o dia na sua rua, use a busca "Em que dia passa a coleta na sua rua?" no começo desta página.</p>
+<p>Às quartas-feiras, a ACAMAN faz coleta só em locais específicos, quando alguém pede. Se tiver dúvida sobre o dia, fale com a ACAMAN.</p>
 
 <h2>O que não vai na coleta comum</h2>
 <p>Estes itens têm destino próprio em Mandaguari:</p>
