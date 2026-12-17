@@ -380,6 +380,8 @@ def aviso_feriado(cid_slug):
 SELETIVA_FONTE = {
     "apucarana": ("COCAP, lista de dias e horários da coleta seletiva por bairro, consulta em 16/12/2026",
                   "https://www.eco-cocap.com.br/dia-e-bairro/"),
+    "sarandi": ("Prefeitura de Sarandi, projeto ReciclaSarandi, itinerário da coleta de recicláveis (25/10/2022), consulta em 17/12/2026",
+                "https://www.sarandi.pr.gov.br/web/index.php/secretarias/meio-ambiente/reciclasarandi"),
 }
 
 
