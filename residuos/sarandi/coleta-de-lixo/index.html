@@ -6,12 +6,12 @@
 <link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#155E45">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Coleta de lixo em Sarandi: dia e horário na sua rua | Desvia</title>
-<meta name="description" content="Dia e horário da coleta comum e da seletiva na sua rua em Sarandi, telefone do serviço e onde levar o que o caminhão não recolhe.">
+<meta name="description" content="Digite seu endereço e veja o dia e o turno da coleta comum e da seletiva em Sarandi. Também: telefone e onde levar o que o caminhão não recolhe.">
 <link rel="canonical" href="https://desvia.eco.br/residuos/sarandi/coleta-de-lixo/">
 <link rel="alternate" type="text/markdown" title="llms.txt" href="https://desvia.eco.br/llms.txt">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Coleta de lixo em Sarandi: dia e horário na sua rua | Desvia">
-<meta property="og:description" content="Dia e horário da coleta comum e da seletiva na sua rua em Sarandi, telefone do serviço e onde levar o que o caminhão não recolhe.">
+<meta property="og:description" content="Digite seu endereço e veja o dia e o turno da coleta comum e da seletiva em Sarandi. Também: telefone e onde levar o que o caminhão não recolhe.">
 <meta property="og:url" content="https://desvia.eco.br/residuos/sarandi/coleta-de-lixo/">
 <meta property="og:locale" content="pt_BR">
 
@@ -26,14 +26,38 @@
 <main class="artigo">
 <nav class="trilha" aria-label="Você está em"><a href="../../">Cidades</a> › <a href="../">Sarandi</a> › Coleta de lixo</nav>
 <h1>Que dia passa o lixo na sua rua em Sarandi?</h1>
-<p class="byline">Atualizado em 17/12/2026 · Leitura de 8 min</p>
+<p class="byline">Atualizado em 17/12/2026 · Leitura de 9 min</p>
 <p class="resposta">Os dias e horários da coleta comum e da coleta seletiva em Sarandi são definidos pelo responsável pelo serviço: <b>Prefeitura de Sarandi</b>. Consulte o seu bairro no cronograma oficial (PDF):</p>
-<p><a class="pq-btn" href="https://www.sarandi.pr.gov.br/web/images/Urbanismo/geoprocessamento/mapas/coleta-lixo/mapa-coleta-lixo-sarandi-pr.pdf" target="_blank" rel="noopener">Ver dias e horários da coleta em Sarandi ↗</a></p>
+<section class="dia-coleta" id="dia-coleta" data-setores="../setores.geojson" data-lat="-23.4441" data-lng="-51.874">
+<h2>Em que dia passa a coleta na sua rua?</h2>
+<p>Use a localização do celular ou toque na sua casa no mapa. Mostramos os dias da coleta comum e da coleta seletiva do seu setor.</p>
+<p class="dc-botoes"><button type="button" id="dc-gps" class="principal">Usar minha localização</button><button type="button" id="dc-mapa-btn">Marcar no mapa</button></p>
+<div id="dc-mapa" class="dc-mapa" hidden></div>
+<div id="dc-res" class="dc-res" aria-live="polite" hidden></div>
+<p class="fonte">Fonte: Prefeitura de Sarandi (mapa da coleta convencional e itinerário da coleta seletiva ReciclaSarandi, 2022), consulta em 17/12/2026. Sua localização não é guardada.</p>
+<script src="../../dia-coleta.js" defer></script>
+</section>
+<p class="link-oficial">Prefere ver no mapa oficial? <a href="https://www.sarandi.pr.gov.br/web/images/Urbanismo/geoprocessamento/mapas/coleta-lixo/mapa-coleta-lixo-sarandi-pr.pdf" target="_blank" rel="noopener">Ver dias e horários da coleta em Sarandi ↗</a></p>
+<section class="dia-coleta sel-bairros" id="seletiva-bairros">
+<h2>Dia da coleta seletiva por bairro em Sarandi</h2>
+<p>A coleta dos recicláveis (papel, plástico, metal e vidro, limpos e secos) passa uma vez por semana em cada bairro. Digite o nome do seu bairro:</p>
+<p><input type="search" id="sb-busca" placeholder="Ex.: Jardim Tarobá" aria-label="Nome do seu bairro" autocomplete="off"></p>
+<p id="sb-nada" class="sb-nada" hidden>Não achamos esse bairro na lista. Tente só uma parte do nome ou confira no link da fonte.</p>
+<div id="sb-dias"><div class="sb-dia"><h3>Segunda-feira</h3><p class="sb-hora">De manhã (a partir das 8h)</p><ul class="sb-lista"><li>Jardim Ouro Verde 1/2/3</li></ul><p class="sb-hora">À tarde (até as 17h)</p><ul class="sb-lista"><li>Jardim Sam Remo</li><li>Jardim Primaverão</li><li>Jardim Primavera</li></ul></div><div class="sb-dia"><h3>Terça-feira</h3><p class="sb-hora">De manhã (a partir das 8h)</p><ul class="sb-lista"><li>Jardim Esperança Parte 2</li><li>Jardim Esperança Parte 3</li><li>Jardim Esperança Parte 4</li><li>Jardim Nova Sarandi 1</li><li>Jardim Nova Sarandi 2</li></ul><p class="sb-hora">À tarde (até as 17h)</p><ul class="sb-lista"><li>Jardim Panorama</li><li>Jardim Independência Parte 1</li><li>Jardim Independência Parte 2</li><li>Jardim Edimar</li><li>Parque dos Pioneiros</li><li>Conjunto Residencial Glalh</li><li>Jardim Ouro Preto</li><li>Jardim do Parque</li></ul></div><div class="sb-dia"><h3>Quarta-feira</h3><p class="sb-hora">De manhã (a partir das 8h)</p><ul class="sb-lista"><li>Jardim Mercúrio</li><li>Jardim Higienópolis</li><li>Jardim Cometa</li><li>Jardim Ibirapuera</li><li>Jardim Imperial</li></ul><p class="sb-hora">À tarde (até as 17h)</p><ul class="sb-lista"><li>Jardim Ouro Verde</li><li>Jardim Escala</li><li>Parque Residencial Jalmar</li><li>Conjunto Habitacional Casa da Família</li></ul></div><div class="sb-dia"><h3>Quinta-feira</h3><p class="sb-hora">De manhã (a partir das 8h)</p><ul class="sb-lista"><li>Ecovalley</li><li>Jardim França</li><li>Gralha Azul</li><li>Esperança Parte 1</li><li>Nova Aliança</li></ul><p class="sb-hora">À tarde (até as 17h)</p><ul class="sb-lista"><li>Jardim Verão</li><li>Jardim das Flores Parte 1</li><li>Jardim das Flores Parte 2</li><li>Jardim das Flores Parte 3</li><li>Parque Residencial Novo Centro</li></ul></div></div>
+<p class="fonte">Fonte: <a href="https://www.sarandi.pr.gov.br/web/index.php/secretarias/meio-ambiente/reciclasarandi" target="_blank" rel="noopener">Prefeitura de Sarandi, projeto ReciclaSarandi, itinerário da coleta de recicláveis (25/10/2022), consulta em 17/12/2026 ↗</a>. Os dias mudam quando muda o contrato: confirme com a cooperativa.</p>
+<script>(function(){var c=document.getElementById('sb-busca'),n=document.getElementById('sb-nada');
+function t(s){return s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();}
+c.addEventListener('input',function(){var q=t(c.value.trim()),achou=0;
+document.querySelectorAll('#sb-dias .sb-dia').forEach(function(d){var vis=0;
+d.querySelectorAll('li').forEach(function(li){var ok=!q||t(li.textContent).indexOf(q)>=0;li.hidden=!ok;if(ok)vis++;});
+d.querySelectorAll('.sb-lista').forEach(function(u){var v=[].some.call(u.children,function(li){return !li.hidden;});u.hidden=!v;u.previousElementSibling.hidden=!v;});
+d.hidden=!vis;achou+=vis;});n.hidden=!q||achou>0;});})();</script>
+</section>
 <p class="regra">Os setores e dias de coleta podem mudar quando há novo contrato do serviço (licitação). Confira sempre a fonte oficial antes de colocar o lixo para fora.</p>
 <nav class="perfis" aria-label="Para quem cuida de um lugar"><p>Você cuida de um comércio, condomínio ou escola?</p><a href="#comercio" data-goatcounter-click="perfil-comercio-sarandi">Comércio ou serviço</a><a href="#condominio" data-goatcounter-click="perfil-condominio-sarandi">Condomínio</a><a href="#condominio" data-goatcounter-click="perfil-escola-sarandi">Escola ou empresa</a></nav>
 <h2>Como descobrir o dia da coleta na sua rua</h2>
 <ol class="lista-texto">
-<li>Abra o cronograma oficial (PDF) no botão acima.</li>
+<li>Abra o cronograma oficial (PDF) pelo link acima.</li>
 <li>Procure o seu endereço ou bairro.</li>
 <li>Anote os <b>dois dias</b>: o da coleta comum (lixo orgânico e rejeito) e o da <b>coleta seletiva</b> (recicláveis), que costumam ser diferentes.</li>
 </ol>
