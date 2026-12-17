@@ -46,7 +46,7 @@ Dados atualizados em 17/12/2026. A situação da licença reflete as bases públ
   - [Onde descartar esgoto de fossa e efluentes em Londrina](https://desvia.eco.br/residuos/londrina/limpa-fossa/)
   - [Onde descartar resíduos perigosos (Classe I) em Londrina](https://desvia.eco.br/residuos/londrina/residuos-perigosos/)
   - [Onde descartar resíduos industriais não perigosos (Classe II) em Londrina](https://desvia.eco.br/residuos/londrina/residuos-classe-ii/)
-- [Ibiporã](https://desvia.eco.br/residuos/ibipora/): 59 pontos e empresas, 15 tipos de resíduo, obrigações das empresas
+- [Ibiporã](https://desvia.eco.br/residuos/ibipora/): 58 pontos e empresas, 15 tipos de resíduo, obrigações das empresas
   - [Onde descartar eletrônicos em Ibiporã](https://desvia.eco.br/residuos/ibipora/eletronicos/)
   - [Onde descartar lâmpadas em Ibiporã](https://desvia.eco.br/residuos/ibipora/lampadas/)
   - [Onde descartar pilhas e baterias em Ibiporã](https://desvia.eco.br/residuos/ibipora/pilhas-e-baterias/)
@@ -62,7 +62,7 @@ Dados atualizados em 17/12/2026. A situação da licença reflete as bases públ
   - [Onde descartar esgoto de fossa e efluentes em Ibiporã](https://desvia.eco.br/residuos/ibipora/limpa-fossa/)
   - [Onde descartar resíduos perigosos (Classe I) em Ibiporã](https://desvia.eco.br/residuos/ibipora/residuos-perigosos/)
   - [Onde descartar resíduos industriais não perigosos (Classe II) em Ibiporã](https://desvia.eco.br/residuos/ibipora/residuos-classe-ii/)
-- [Maringá](https://desvia.eco.br/residuos/maringa/): 436 pontos e empresas, 21 tipos de resíduo, obrigações das empresas
+- [Maringá](https://desvia.eco.br/residuos/maringa/): 435 pontos e empresas, 21 tipos de resíduo, obrigações das empresas
   - [Onde descartar pneus em Maringá](https://desvia.eco.br/residuos/maringa/pneus/)
   - [Onde descartar eletrônicos em Maringá](https://desvia.eco.br/residuos/maringa/eletronicos/)
   - [Onde descartar lâmpadas em Maringá](https://desvia.eco.br/residuos/maringa/lampadas/)

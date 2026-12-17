@@ -5,7 +5,7 @@
 - Município fora da Fila de cidades: 13
 - Coordenadas achadas nesta rodada: 0 (já aparecem no mapa)
 - Endereços que o OpenStreetMap não achou: 41
-- Possíveis duplicados: 5
+- Possíveis duplicados: 4
 
 ## Sem coordenada (pegar no Google Maps)
 
@@ -70,7 +70,6 @@
 ## Possíveis duplicados (decidir qual fica; marcar 'duplicado' na coluna Situação)
 
 - Mesmo CNPJ: MGA-025, MGA-068
-- Mesmo CNPJ: MGA-226, MGA-305
 - Mesmo CNPJ: APU-020, APU-063
 - Nome parecido a 0 m: MGA-319 Loja Vivo Maringá Park Shopping Center / MGA-323 Loja TIM Maringá Park Shopping Center
 - Nome parecido a 50 m: ARA-611 UBS Ulisses Guimarães: ponto de entrega da Prefeitura de Arapongas / ARA-623 UBS Baroneza: ponto de entrega da Prefeitura de Arapongas
