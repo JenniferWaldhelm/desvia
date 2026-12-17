@@ -124,3 +124,23 @@ def test_arquivo_do_selo_ibama():
         assert len(l["CNPJ"]) == 14 and l["CNPJ"].isdigit(), l
         assert l["Papel"] in {"destinador", "armazenador", "transportador", "reciclador"}, l
         assert re.fullmatch(r"\d{4}", l["Ano"]), l
+
+
+def test_ocultados_ficam_fora_do_site():
+    """Empresa que pediu para ser ocultada (recusados.csv, Motivo "Ocultado...") não é carregada pelo gerador."""
+    oc = gerar.ocultados()
+    for p in gerar.carregar():
+        assert d(p["CNPJ"]) not in oc, (p["ID"], "pediu para ser ocultada")
+
+
+def test_filtro_de_ocultados_funciona(tmp_path, monkeypatch):
+    """Com um CNPJ ativo da base marcado como ocultado, ele some do que o gerador carrega."""
+    alvo = next(p for p in _ativas(_linhas()) if len(d(p["CNPJ"])) == 14)
+    rec = tmp_path / "coleta" / "recusados.csv"
+    rec.parent.mkdir()
+    rec.write_text("CNPJ,Nome,Motivo,Data\n" + f'{alvo["CNPJ"]},{alvo["Nome"].replace(",", " ")},Ocultado a pedido do titular (teste),17/12/2026\n', encoding="utf-8")
+    monkeypatch.setattr(gerar, "RAIZ", tmp_path)
+    assert d(alvo["CNPJ"]) in gerar.ocultados()
+    monkeypatch.setattr(gerar, "_ajustes", lambda: {})
+    assert alvo["ID"] not in {p["ID"] for p in gerar.carregar()}
+    monkeypatch.undo()

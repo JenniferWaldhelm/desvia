@@ -35,3 +35,5 @@ A conferência é feita em todos. No site:
 - `duplicados.md`, `duplicados.csv`: duplicados prováveis por semelhança (etapa 5b)
 - `busca-por-nome.md`: última busca de empresa pelo nome (etapa 5c)
 - `revisao-AAAA-MM.md`: revisão mensal das licenças
+- `ocultar.md`: como atender o pedido de uma empresa para sair do site (LGPD)
+- `recusados.csv`: CNPJs que não entram mais (recusados pela Jen ou ocultados a pedido do titular)

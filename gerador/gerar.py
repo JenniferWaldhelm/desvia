@@ -679,11 +679,24 @@ def _ajustes():
     return out
 
 
+def ocultados():
+    """CNPJs que o titular pediu para ocultar: linhas de coleta/recusados.csv com Motivo começando em "Ocultado"."""
+    arq = RAIZ / "coleta" / "recusados.csv"
+    if not arq.exists():
+        return set()
+    with open(arq, encoding="utf-8") as f:
+        return {re.sub(r"\D", "", r["CNPJ"]) for r in csv.DictReader(f)
+                if (r.get("Motivo") or "").strip().lower().startswith("ocultado") and re.sub(r"\D", "", r["CNPJ"])}
+
+
 def carregar():
     with open(CSV, newline="", encoding="utf-8") as f:
         pontos = [p for p in csv.DictReader(f) if (p.get("ID") or "").strip()]
     # coluna Situação: em vez de apagar linhas, marcar removido / duplicado / fechado (vazio = ativo)
     pontos = [p for p in pontos if norm(p.get("Situação") or "ativo") in ("ativo", "")]
+    # empresa que pediu para ser ocultada (LGPD) fica fora mesmo se a Situação não foi mudada na planilha
+    oc = ocultados()
+    pontos = [p for p in pontos if re.sub(r"\D", "", p.get("CNPJ") or "") not in oc]
     # nunca publicar CPF (11 dígitos soltos) nem o número do MEI no começo do nome
     for p in pontos:
         p["Nome"] = re.sub(r"\s*\b\d{3}\.?\d{3}\.?\d{3}-?\d{2}\b\s*", " ", re.sub(r"^\d{2}\.\d{3}\.\d{3}\s+", "", p["Nome"])).strip()
@@ -1023,9 +1036,13 @@ def cartao(p, cidade_slug):
     lat, lng = (p.get("Lat") or "").replace(",", "."), (p.get("Lng") or "").replace(",", ".")
     if lat and lng and not pessoa_fisica(p):
         partes.append(f'<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination={esc(lat)},{esc(lng)}" target="_blank" rel="noopener">Como chegar</a></p>')
-    if emp and not cf and hub.CONFIRMAR_EMPRESA:
-        url = hub.CONFIRMAR_EMPRESA + "&entry.538366619=" + quote(p["Nome"]) + "&entry.1658842514=" + quote(p["ID"])
-        partes.append(f'<p class="sou-empresa"><a href="{esc(url)}" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a></p>')
+    if emp:
+        ocultar = f'<a href="/privacidade/?id={quote(p["ID"])}#sua-empresa">pedir para ocultar</a>'
+        if not cf and hub.CONFIRMAR_EMPRESA:
+            url = hub.CONFIRMAR_EMPRESA + "&entry.538366619=" + quote(p["Nome"]) + "&entry.1658842514=" + quote(p["ID"])
+            partes.append(f'<p class="sou-empresa"><a href="{esc(url)}" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · {ocultar}</p>')
+        else:
+            partes.append(f'<p class="sou-empresa">É desta empresa? {ocultar.replace(">pedir", ">Pedir")}</p>')
     partes.append("</article>")
     return "\n".join(partes)
 

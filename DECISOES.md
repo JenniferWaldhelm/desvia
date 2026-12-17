@@ -21,6 +21,7 @@ Registro das decisões que valem para o projeto inteiro e das decisões sobre po
 | 04/11/2026 | Regra da sede vale também para a lista da prefeitura de Londrina e para Mandaguari: empresa de fora só aparece na página da própria cidade (ou fica guardada, se a cidade não está publicada). |
 | 04/11/2026 | Ponto que ainda não funciona: Obs começando com "Ainda não está em funcionamento" tira do site até mudar. |
 | 12/11/2026 | Design do site fica como está (redesenho recusado). Textos em Linguagem Simples, pensando também no SEO. |
+| 17/12/2026 | LGPD: toda empresa do site tem o link "Pedir para ocultar" (página de privacidade, seção "Sua empresa aparece no Desvia?", pedido pelo WhatsApp). Confirmação pelo telefone ou e-mail do cadastro da Receita, ou pelo cartão CNPJ ou certificado do MEI. Prazo: até 15 dias. Ponto público não é ocultado. Como fazer: coleta/ocultar.md. |
 
 ## Licenciamento por município
 
