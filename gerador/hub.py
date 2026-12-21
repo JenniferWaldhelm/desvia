@@ -132,6 +132,9 @@ LOCAL = {
             ("🫙", "Óleo de cozinha", "Óleo de fritura usado",
              "O SAMAE recebe óleo de cozinha usado na sede (Av. Santos Dumont, 565) e nas escolas municipais. Leve frio, em garrafa PET bem fechada. Nunca despeje na pia ou no esgoto.",
              [], None),
+            ("🛋️", "Móveis e volumosos", "Cama, sofá e colchão",
+             "Ibiporã ainda não tem ponto de entrega nem coleta regular de volumosos. Antes de deixar qualquer coisa na calçada, confirme com a prefeitura (Secretaria Municipal de Meio Ambiente). Móveis em bom estado podem ir para doação. Para o resto, contrate caçamba ou frete de empresa licenciada.",
+             [], None),
         ],
     },
 }
