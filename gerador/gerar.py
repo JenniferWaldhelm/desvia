@@ -918,6 +918,23 @@ def compartilhar_v2(url, titulo):
             'c.onclick=function(){(navigator.clipboard?navigator.clipboard.writeText(c.dataset.url):Promise.reject()).then(function(){c.title="Link copiado ✓";c.classList.add("ok")},function(){prompt("Copie o link:",c.dataset.url)})}})();</script>')
 
 
+def util_pagina(url):
+    """Pergunta "Esta página ajudou?" no fim das páginas de cidade e resíduo (medida com GoatCounter)."""
+    if "/residuos/" not in url:
+        return ""
+    caminho = url.split("/residuos/", 1)[1].strip("/")
+    if not caminho:
+        return ""
+    return (f'\n<section class="util" id="util" data-pg="{esc(caminho)}"><p><b>Esta página ajudou você a resolver?</b></p>'
+            '<p class="util-bt"><button type="button" data-v="sim">Sim</button><button type="button" data-v="nao">Não</button></p>'
+            f'<p class="util-ok" hidden></p><p class="util-nao" hidden>Conte o que faltou ou qual contato não funcionou, para corrigirmos: '
+            f'<a href="{site_desvia.WHATSAPP}" target="_blank" rel="noopener" data-goatcounter-click="util-whatsapp">falar pelo WhatsApp</a>.</p></section>'
+            '<script>document.getElementById("util").addEventListener("click",function(e){var b=e.target.closest("button[data-v]");if(!b)return;'
+            'var s=this,v=b.getAttribute("data-v");try{window.goatcounter&&goatcounter.count&&goatcounter.count({path:"util/"+s.getAttribute("data-pg")+"/"+v,title:"util/"+v,event:true})}catch(x){}'
+            's.querySelector(".util-bt").hidden=true;var o=s.querySelector(".util-ok");o.textContent="Obrigado pela resposta!";o.hidden=false;'
+            'if(v==="nao")s.querySelector(".util-nao").hidden=false;});</script>')
+
+
 def pagina(titulo, descricao, url, raiz, corpo, jsonld, mapa=False, v2=False):
     leaflet = ('<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">'
                '<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>'
@@ -950,7 +967,7 @@ def pagina(titulo, descricao, url, raiz, corpo, jsonld, mapa=False, v2=False):
 <body>
 {cabecalho_v2(raiz, url) if v2 else cabecalho(raiz, url)}
 <main>
-{corpo}
+{corpo}{util_pagina(url)}
 </main>
 {compartilhar_v2(url, titulo) if v2 else compartilhar(url, titulo)}
 <footer><p>O Desvia reúne, em uma só busca, dados públicos do Instituto Água e Terra (IAT), do Cadastro Técnico Federal do Ibama e das prefeituras. A situação da licença vale para a data da consulta, mostrada em cada empresa. Para ter certeza, consulte o órgão ambiental.</p>
