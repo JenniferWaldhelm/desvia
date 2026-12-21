@@ -1017,3 +1017,34 @@ details > summary { cursor: pointer; }
   .pq-topo { grid-template-columns: 1fr; }
   .pq-topo .empresas-foto { aspect-ratio: 16 / 11; }
 }
+
+/* Home no modelo de diretório (21/12/2026): capa escura, números, cidades numeradas e faixa para empresas */
+.home .hero-c { background: var(--tinta); box-shadow: 0 0 0 100vmax var(--tinta); clip-path: inset(0 -100vmax); color: #F3EEDF; padding: 44px 0 40px; }
+.home .hero-c .eyebrow { color: var(--limao); }
+.home .hero-c h1 { color: #F3EEDF; }
+.home .hero-c h1 em { background: none; color: var(--limao); }
+.home .hero-c .etq { color: var(--tinta); }
+.home .hero-c .btn-ajuda { margin-left: 0; }
+.home .hero-c .lead { color: #DCE5DF; }
+.home .hero-c .busca { box-shadow: 6px 6px 0 var(--limao); }
+.home .hero-c .moldura { border-color: #F3EEDF; box-shadow: 8px 8px 0 var(--limao); }
+.home .hero-c .btn-ajuda { background: transparent; color: #F3EEDF; border-color: #F3EEDF; }
+.home .hero-c .btn-ajuda:hover { background: var(--limao); color: var(--tinta); border-color: var(--limao); }
+.atalhos-hero { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; font-size: .95rem; color: #DCE5DF; }
+.atalhos-hero button { background: transparent; color: #F3EEDF; border: 1.5px solid rgba(243,238,223,.6); border-radius: 999px; padding: 0 14px; min-height: 44px; font: inherit; font-weight: 600; cursor: pointer; }
+.atalhos-hero button:hover { background: var(--limao); color: var(--tinta); border-color: var(--limao); }
+.numeros { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px 24px; margin: 0; padding: 20px 0 26px; background: var(--tinta); box-shadow: 0 0 0 100vmax var(--tinta); clip-path: inset(0 -100vmax); border-top: 1px solid rgba(243,238,223,.2); color: #F3EEDF; }
+.numeros b { display: block; font: 800 clamp(1.8rem, 4vw, 2.6rem)/1 'Bricolage Grotesque', sans-serif; color: var(--limao); }
+.numeros span { font-size: .92rem; color: #DCE5DF; }
+.cidades-sec .regioes { counter-reset: cid; }
+.cid-cards li { counter-increment: cid; }
+.cid-cards a { position: relative; padding-right: 40px; }
+.cid-cards a::after { content: counter(cid, decimal-leading-zero); position: absolute; top: 10px; right: 12px; font: 500 .78rem 'DM Mono', monospace; color: var(--cinza); }
+.faixa-emp { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 24px; margin: 56px 0 0; padding: 36px 0; background: var(--limao); box-shadow: 0 0 0 100vmax var(--limao); clip-path: inset(0 -100vmax); }
+.faixa-emp h2 { margin: 0; font-size: clamp(1.5rem, 3.4vw, 2.2rem); color: var(--tinta); }
+.faixa-emp p { margin: 4px 0 0; color: var(--tinta); }
+.faixa-bt { display: flex; flex-wrap: wrap; gap: 10px; }
+.faixa-emp .pq-btn, .faixa-sec { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; text-decoration: none; font-weight: 700; }
+.faixa-sec { border: 2.5px solid var(--tinta); border-radius: 12px; color: var(--tinta); background: #fff; }
+.faixa-sec:hover { background: var(--tinta); color: #F3EEDF; }
+@media (max-width: 640px) { .numeros { grid-template-columns: repeat(2, minmax(0, 1fr)); } .home .hero-c { padding-top: 28px; } }

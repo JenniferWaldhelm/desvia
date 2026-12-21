@@ -257,6 +257,9 @@ def home_v2(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
     ]
     faq_html = "".join(f'<details><summary>{esc(q)}</summary><p>{esc(r)}</p></details>' for q, r in faq)
     total_fmt = f"{total:,}".replace(",", ".")
+    n_valida_fmt = f"{sum(1 for p in pontos if p['_status'] == 'valida'):,}".replace(",", ".")
+    atalhos_hero = "".join(f'<button type="button" data-atalho="{s}">{esc(nomes[s][1])}</button>'
+                           for s in ['pilhas-e-baterias', 'eletronicos', 'oleo-de-cozinha', 'entulho', 'moveis-e-volumosos'] if s in dict(cats_ordem))
     corpo = f"""<section class="hero-busca hero-c">
  <div class="hero-txt">
   <p class="eyebrow">Pra onde vai isso?</p>
@@ -269,9 +272,11 @@ def home_v2(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
   <button type="button" class="limpar limpar-form" data-limpar>✕ Limpar filtros</button>
   </form>
   <button type="button" class="btn-ajuda btn-ajuda-fora" data-ajuda>🧭 Não sabe se doa, vende ou descarta? Me ajude a decidir</button>
+  <div class="atalhos-hero"><span>Mais buscados:</span>{atalhos_hero}</div>
  </div>
- <figure class="hero-foto"><div class="moldura"><picture><source type="image/webp" srcset="imagens/hero-mascara-640.webp 640w, imagens/hero-mascara.webp 1024w" sizes="(max-width: 860px) 100vw, 560px"><img src="imagens/hero-mascara.webp" alt="Moça de máscara deixando um copo descartável em uma lixeira de coleta em um parque" width="1024" height="681" fetchpriority="high" decoding="async"></picture></div><figcaption class="etq">Cada coisa, um destino</figcaption><ul class="selos"><li>{total} pontos e empresas</li><li>{len(cidades)} cidades</li><li title="{esc(", ".join(fontes))}">{len(fontes)} fontes consultadas</li><li>Licença ambiental consultada</li></ul></figure>
+ <figure class="hero-foto"><div class="moldura"><picture><source type="image/webp" srcset="imagens/hero-mascara-640.webp 640w, imagens/hero-mascara.webp 1024w" sizes="(max-width: 860px) 100vw, 560px"><img src="imagens/hero-mascara.webp" alt="Moça de máscara deixando um copo descartável em uma lixeira de coleta em um parque" width="1024" height="681" fetchpriority="high" decoding="async"></picture></div><figcaption class="etq">Cada coisa, um destino</figcaption></figure>
 </section>
+<section class="numeros" aria-label="O Desvia em números"><div><b>{len(cidades)}</b><span>cidades</span></div><div><b>{total_fmt}</b><span>pontos e empresas</span></div><div><b>{n_valida_fmt}</b><span>empresas com licença ambiental válida</span></div><div><b>{len(cats_ordem)}</b><span>guias de descarte</span></div></section>
 <div class="tira-cores" aria-hidden="true"><i style="background:var(--c-perigoso)"></i><i style="background:var(--c-papel)"></i><i style="background:var(--c-plastico)"></i><i style="background:var(--c-vidro)"></i><i style="background:var(--c-metal)"></i><i style="background:#1B1B1B"></i><i style="background:var(--c-organico)"></i><i style="background:var(--c-outros)"></i></div>
 
 <section class="ferramenta" id="resultados" data-esperar hidden aria-label="Resultados">
@@ -294,6 +299,17 @@ def home_v2(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
   <div class="mapa-wrap"><div id="mapa" role="region" aria-label="Mapa"></div>
     <div class="legenda" role="group" aria-label="Filtrar pela situação da licença"><b>Cor dos pontos</b><small>Toque para mostrar ou esconder</small><button type="button" data-st="valida" aria-pressed="true"><i style="background:#2A7A2A"></i>Licença ambiental válida</button><button type="button" data-st="vencida" aria-pressed="true"><i style="background:#C77700"></i>Licença ambiental vencendo ou vencida</button><button type="button" data-st="publico" aria-pressed="true"><i style="background:#1A3A8F"></i>Serviço público</button><button type="button" data-st="entrega" aria-pressed="true"><i style="background:#2B7A8C"></i>Ponto de entrega</button><button type="button" data-st="nao_localizada" aria-pressed="true"><i style="background:#7A7F8C"></i>Licença ambiental não localizada</button></div>
   </div>
+</section>
+
+<section class="blocos">
+  <div><h2>O que você tem em casa?</h2><p class="sub">Escolha o resíduo e veja como descartar e onde levar na sua cidade.</p><ul class="grade">{guias_html}</ul><p><a href="guias/">Ver todos os guias →</a></p></div>
+</section>
+
+<section class="cidades-sec">
+  <h2>Escolha sua cidade</h2>
+  <p class="sub">Coleta de lixo, pontos de entrega e empresas de cada cidade.</p>
+  <div class="regioes">{regioes_html}</div>
+  {pedir_cidade()}
 </section>
 
 <section class="mosaico-sec" aria-labelledby="h-mosaico">
@@ -328,16 +344,6 @@ def home_v2(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
   <ul class="fontes-grade">{fontes_html}</ul>
 </section>
 
-<section class="cidades-sec">
-  <h2>Cidades</h2>
-  <div class="regioes">{regioes_html}</div>
-  {pedir_cidade()}
-</section>
-
-<section class="blocos">
-  <div><h2>Guias de descarte</h2><p class="sub">Como descartar cada resíduo em casa e na empresa: onde levar e o que diz a lei.</p><ul class="grade">{guias_html}</ul><p><a href="guias/">Ver todos os guias →</a></p></div>
-</section>
-
 <section class="para-quem" id="empresas">
   <div class="pq-topo">
     <div class="pq-intro"><h2>Para quem é o Desvia</h2>
@@ -358,6 +364,8 @@ def home_v2(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
 </section>
 
 
+
+<section class="faixa-emp"><div><h2>Sua empresa recebe ou recolhe resíduos?</h2><p>Apareça para quem procura onde descartar. O cadastro é gratuito.</p></div><div class="faixa-bt"><a class="pq-btn" href="{CADASTRO}" target="_blank" rel="noopener" data-goatcounter-click="cadastro-home-faixa">Cadastre sua empresa</a><a class="faixa-sec" href="empresas/">Para empresas</a></div></section>
 
 <section class="faq"><h2>Perguntas frequentes</h2>{faq_html}</section>
 
