@@ -171,9 +171,8 @@ def home(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
 </section>
 
 <section class="para-quem" id="empresas">
-  <div class="pq-topo">
-    <div class="pq-intro"><h2>Para quem é o Desvia</h2>
-    <p class="sub">Hoje, a informação sobre resíduos fica espalhada. A Receita Federal mostra o que a empresa faz, mas não mostra a licença. A licença fica no Ibama, no Instituto Água e Terra (IAT) ou na prefeitura, cada um com o seu sistema. E as regras para o morador ficam no plano municipal de resíduos. O Desvia junta tudo em uma só busca.</p>
+  <h2>Para quem é o Desvia</h2>
+  <p class="sub">Hoje, a informação sobre resíduos fica espalhada. A Receita Federal mostra o que a empresa faz, mas não mostra a licença. A licença fica no Ibama, no Instituto Água e Terra (IAT) ou na prefeitura, cada um com o seu sistema. E as regras para o morador ficam no plano municipal de resíduos. O Desvia junta tudo em uma só busca.</p>
   <div class="pq-grade">
     <article class="pq"><span class="pq-tag">Quem precisa descartar</span><h3>Moradores, empresas e técnicos</h3>
       <p>Saiba se é melhor doar, vender, reciclar ou descartar, qual é a sua obrigação e onde levar. Em cada local, veja se ele tem licença.</p>
@@ -340,8 +339,9 @@ def home_v2(pontos, cidades, nomes, cats_ordem, contagens, ctx, hoje):
 </section>
 
 <section class="para-quem" id="empresas">
-  <h2>Para quem é o Desvia</h2>
-  <p class="sub">Hoje, a informação sobre resíduos fica espalhada. A Receita Federal mostra o que a empresa faz, mas não mostra a licença. A licença fica no Ibama, no Instituto Água e Terra (IAT) ou na prefeitura, cada um com o seu sistema. E as regras para o morador ficam no plano municipal de resíduos. O Desvia junta tudo em uma só busca.</p></div>
+  <div class="pq-topo">
+    <div class="pq-intro"><h2>Para quem é o Desvia</h2>
+    <p class="sub">Hoje, a informação sobre resíduos fica espalhada. A Receita Federal mostra o que a empresa faz, mas não mostra a licença. A licença fica no Ibama, no Instituto Água e Terra (IAT) ou na prefeitura, cada um com o seu sistema. E as regras para o morador ficam no plano municipal de resíduos. O Desvia junta tudo em uma só busca.</p></div>
     <figure class="empresas-foto"><img src="imagens/tecnico.webp" alt="Técnico de capacete e colete refletivo anotando em uma prancheta dentro de um galpão" width="1021" height="677" loading="lazy"><figcaption class="etq"><a href="empresas/">Sua empresa está em dia? →</a></figcaption></figure>
   </div>
   <div class="pq-grade">
