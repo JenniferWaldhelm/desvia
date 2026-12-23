@@ -659,3 +659,9 @@ i.lp { font-style: normal; }
 /* Privacidade: pedir para ocultar empresa (LGPD) */
 .botao-ocultar { display: inline-block; background: var(--verde); color: #fff !important; text-decoration: none; font-weight: 700; padding: 10px 18px; border-radius: 10px; }
 #sua-empresa { scroll-margin-top: 72px; }
+
+.util { margin-top: 40px; padding: 16px 18px; border: 1px solid var(--cinza-claro); border-radius: 10px; background: #fff; }
+.util p { margin: 0 0 8px; }
+.util-bt { display: flex; gap: 10px; }
+.util-bt button { font: inherit; padding: 8px 22px; border: 1px solid var(--verde); background: #fff; color: var(--verde); border-radius: 8px; cursor: pointer; }
+.util-bt button:hover { background: var(--verde); color: #fff; }
