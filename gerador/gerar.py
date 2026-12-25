@@ -1179,10 +1179,17 @@ def gerar():
                              f"Obra maior: {n_emp} {'empresa' if n_emp == 1 else 'empresas'} de caçamba e transporte, com a situação da licença ambiental.")
             elif (cid_slug, cat) == ("londrina", "eletronicos"):
                 titulo = "Descarte de lixo eletrônico em Londrina: onde levar | Desvia"
-                descricao = (f"{len(pts)} lugares para levar celular, carregador, computador, TV e eletrodomésticos em Londrina, "
-                             f"como a ONG e-Letro e lojas que recebem. Com endereço e a situação da licença ambiental.")
+                # descrição nova aprovada pela Jen em 25/12/2026 (SEO quinzenal de 24/12: "lixo eletrônico" no começo, até 155 caracteres)
+                descricao = (f"Onde descartar lixo eletrônico em Londrina: {len(pts)} lugares para celular, computador, TV e "
+                             f"eletrodomésticos, como a ONG e-Letro, com endereço e licença.")
             regra = REGRAS_LOCAIS.get((cid_slug, cat)) or REGRAS_LOCAIS.get((cid_slug, "*"), "")
             faq = faq_categoria(cat, frase, cidade, pts)
+            if (cid_slug, cat) == ("londrina", "entulho"):  # aprovado pela Jen em 25/12/2026 (buscas "retirada/recolhe/disk entulho")
+                faq.insert(1, ("Quem faz a retirada de entulho em Londrina?",
+                               "Para obra maior, contrate uma empresa de caçamba ou transporte de entulho com licença ambiental válida. "
+                               "As empresas estão listadas nesta página, com a situação da licença de cada uma. A caçamba na rua precisa "
+                               "de autorização da CMTU, pedida pela empresa que aluga. Para pequena reforma, você mesmo pode levar até "
+                               "1 m³ por mês, de graça, aos PEVs da prefeitura."))
             outras = "".join(f'<li><a href="../{s}/">{esc(nomes[s][1])}</a></li>' for s in cats_ordem if s != cat)
             viz = [s for s in cidades_proximas(cid_slug) if cat in cats_por_cidade.get(s, ())]
             proximas = (f'<section class="outras"><h2>{esc(curto)} em cidades próximas</h2><ul>'
@@ -1336,6 +1343,11 @@ def gerar():
             ("A coleta não passou. O que fazer?",
              f"Primeiro, registre a reclamação com {titular} ou na ouvidoria da prefeitura. Se o problema continuar, comunique a agência reguladora que fiscaliza o serviço de limpeza urbana no município (no Paraná, em muitos municípios, a AGEPAR). Ela fiscaliza o titular do serviço, não o morador. Se mesmo assim o serviço não for feito, procure o Ministério Público do Paraná (MPPR), pela Promotoria de Justiça da sua cidade ou pelo formulário de atendimento do MPPR (MP Atende)."),
         ]
+        if cid_slug == "londrina":  # aprovado pela Jen em 25/12/2026 (buscas com "hoje" e "lixeiro")
+            faq.insert(1, ("O lixeiro passa hoje na minha rua?",
+                           "Depende do setor da sua rua. Use a caixa \"Em que dia passa a coleta na sua rua?\", no alto desta página: "
+                           "ela mostra os dias e o turno da coleta comum e da coleta seletiva do seu endereço. Os dias podem mudar com "
+                           "novo contrato ou em feriado, então confira também o mapa oficial da CMTU."))
         alvo = ' target="_blank" rel="noopener"'
         if "mandaguari.html" in link:  # página antiga: os bairros agora estão nesta página
             link, alvo = "#bairros", ""
