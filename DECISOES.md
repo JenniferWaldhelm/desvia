@@ -9,18 +9,18 @@ Registro das decisões que valem para o projeto inteiro e das decisões sobre po
 | 29/10/2026 | Todas as empresas que prestam serviço de resíduos entram, com ou sem licença. A licença é informação, não filtro. Nunca chamar de "irregular": usar "licença não localizada nas bases consultadas". |
 | 29/10/2026 | MEI/pessoa física: sem CPF e sem endereço residencial. |
 | 30/10/2026 | Empresa de outra cidade não entra como "atende" a cidade processada: só entram as com sede nela. |
-| 02/11/2026 | Fontes citadas no site: só IAT, CTF/IBAMA e prefeitura municipal (dados públicos). Nada copiado do Google Maps/Places. |
+| 02/11/2026 | Fontes citadas no site: dados públicos do IAT, CTF/IBAMA e prefeituras. Nada copiado do Google Maps/Places. **Ampliada em 16, 17 e 18/11/2026:** entram também a Receita Federal e os programas de logística reversa. |
 | 02/11/2026 | Ciclo de vida: CNPJ baixado sai do site; inapto/suspenso fica com aviso e sai após 6 meses; licença renovada no IAT entra sozinha; pontos sem CNPJ verificados há mais de 12 meses vão para reconferir. |
 | 02/11/2026 | Não procurar empresas com licença irregular para oferecer serviço (por enquanto). |
 | 02/11/2026 | Serviços de consultoria pelo WhatsApp da Mawé: (43) 92002-4725. |
-| 02/11/2026 | Dias e setores de coleta: só link para a fonte oficial (prefeitura, autarquia), porque mudam com cada licitação. |
+| 02/11/2026 | Dias e setores de coleta: só link para a fonte oficial. **Substituída em 26/11/2026:** quando há mapa da prefeitura, a página mostra a caixa "Em que dia passa a coleta na sua rua?", com a fonte. Sem mapa, lista por bairro ou link oficial. |
 | 04/11/2026 | Empresas que só têm Autorização Ambiental (AA) não entram. RLO vencida pode entrar, com o aviso. |
 | 11/11/2026 | Empresa com DLAE (Declaração de Dispensa do IAT) entra, com Tipo licença "DLAE". Sem texto inventado na Obs. Só AA continua fora. |
-| 04/11/2026 | Empresa nova só entra depois de a Jen conferir se funciona e se recebe resíduo. Na dúvida, fica de fora. |
+| 04/11/2026 | Empresa nova só entra depois de a Jen conferir se funciona e se recebe resíduo. **Substituída em 26/12/2026 para as de confiança Alta** (ver a seção de 26/12/2026). Continua valendo para as de confiança Média. |
 | 04/11/2026 | Programas nacionais de logística reversa (Reciclanip etc.): link para o localizador oficial; pontos específicos só quando a Jen passar os dados. |
 | 04/11/2026 | Regra da sede vale também para a lista da prefeitura de Londrina e para Mandaguari: empresa de fora só aparece na página da própria cidade (ou fica guardada, se a cidade não está publicada). |
 | 04/11/2026 | Ponto que ainda não funciona: Obs começando com "Ainda não está em funcionamento" tira do site até mudar. |
-| 12/11/2026 | Design do site fica como está (redesenho recusado). Textos em Linguagem Simples, pensando também no SEO. |
+| 12/11/2026 | Textos em Linguagem Simples, pensando também no SEO. A parte "design fica como está" foi **substituída em 09/12/2026** (ver a seção do novo visual). |
 | 17/12/2026 | LGPD: toda empresa do site tem o link "Pedir para ocultar" (página de privacidade, seção "Sua empresa aparece no Desvia?", pedido pelo WhatsApp). Confirmação pelo telefone ou e-mail do cadastro da Receita, ou pelo cartão CNPJ ou certificado do MEI. Prazo: até 15 dias. Ponto público não é ocultado. Como fazer: coleta/ocultar.md. |
 
 ## Licenciamento por município
@@ -149,3 +149,15 @@ Registro das decisões que valem para o projeto inteiro e das decisões sobre po
 | 17/12/2026 | MEI e empresário individual (pessoa natural, dado pessoal na LGPD) não entram por listas automáticas da Receita, nem com nome fantasia. Só entram pelo formulário "Cadastre sua empresa", com o nome que escolherem e endereço de atendimento informado por eles. |
 | 17/12/2026 | Mandaguari: caixa "Em que dia passa a coleta na sua rua?" com a coleta comum (3 setores) e a seletiva (4 áreas) dos mapas da prefeitura de 2021 (PDF do QGIS, zonas extraídas do próprio arquivo). Lista de bairros da ACAMAN saiu da página (decisão da Jen). |
 | 17/12/2026 | Sarandi: caixa "Em que dia passa a coleta na sua rua?" com a coleta comum (mapa da prefeitura, diurna/noturna) e a seletiva (itinerário ReciclaSarandi de 25/10/2022 sobre o shape de bairros e loteamentos passado pela Jen). Ouro Verde I a III aparece como "2ª de manhã ou 4ª à tarde, confirme"; Ouro Verde IV sem dia. Lista por bairro continua abaixo da caixa. |
+
+## 09/12 a 22/12/2026 — Novo visual
+- Marca "desvia" (não "Projeto Desvia"). Cores por família de resíduo, conforme a Resolução CONAMA 275/2001, sempre com o nome da família. As cores dos pinos do mapa não mudam.
+- Foto de gente, ilustração nos guias, pouco texto. Guias em formato de matéria: título, subtítulo, foto e texto, sem etiqueta, autor, data, legenda ou linha de separação.
+- Página inicial no modelo de diretório, no ar desde 22/12/2026. No gerador, a página inicial é `home_v2` (gerador/paginas.py); a função `home` é antiga e não é usada.
+- Condição da Jen: o visual novo só vale se mantiver ou melhorar o resultado das buscas.
+
+## 26/12/2026 — Decisões da Jen
+- **Aviso de feriado:** nenhum aviso novo vai ao ar sem o sim da Jen, nem com fonte oficial. Substitui a publicação automática aprovada em 10/12/2026.
+- **Empresa nova de confiança Alta:** pode entrar sem o sim da Jen, com o aviso "A empresa ainda não confirmou estes dados. Ligue antes de levar." e o link para corrigir. Continuam de fora: recusadas (coleta/recusados.csv), já publicadas, só Autorização Ambiental, só LP ou LI, sede em outra cidade, e MEI ou empresário individual (só entram pelo formulário de cadastro).
+- **Confiança Média ou dado com dúvida:** vai para a aba Revisão da planilha.
+- **Visual das cidades e dos guias:** só muda depois de 19/01/2027, com a comparação de 4 semanas da página inicial.
