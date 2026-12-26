@@ -26,14 +26,14 @@
 <main>
 <nav class="trilha" aria-label="Você está em"><a href="../../../">Cidades</a> › <a href="../../">Sarandi</a> › Coleta de resíduos para empresas</nav>
 <h1>Coleta de resíduos para empresas em Sarandi</h1>
-<p class="resposta"><strong>13 opções</strong> em Sarandi, 7 com licença ambiental válida.</p>
+<p class="resposta"><strong>13 opções</strong> em Sarandi, 8 com licença ambiental válida.</p>
 <p class="regra">Empresa que contrata coleta continua responsável pelo resíduo até a destinação final. Confira a licença, emita o MTR e guarde o CDF.</p>
 
 <p class="atualizado">Dados atualizados em 26/12/2026. Licença válida aparece primeiro.</p>
 <div id="mapa" role="region" aria-label="Mapa dos pontos"></div>
 <script>
 window.addEventListener('load', function () {
-  var pts = [{"n": "Caçambas A-Amarelinha (C. O. Francisco)", "a": -23.4279153, "o": -51.8826806, "id": "sar-043", "s": "valida"}, {"n": "Disk Entulho Silva Ltda", "a": -23.41846, "o": -51.86827, "id": "sar-042", "s": "valida"}, {"n": "R J Desentupidora", "a": -23.43832, "o": -51.85992, "id": "sar-061", "s": "valida"}, {"n": "Sarandi Solucoes Ambientais", "a": -23.43087, "o": -51.87882, "id": "sar-064", "s": "valida"}, {"n": "Selecta Coleta, Transporte e Tratamento de Resíduo de Saúde Ltda", "a": -23.45315, "o": -51.85485, "id": "sar-001", "s": "valida"}, {"n": "Terraplanagem e Disk Entulhos Maringá (Chiquete Junior e Santos Ltda)", "a": -23.4284, "o": -51.88175, "id": "sar-044", "s": "valida"}, {"n": "Vf Residuos (V F Residuos Ltda)", "a": -23.45492, "o": -51.85714, "id": "sar-067", "s": "valida"}, {"n": "C. G. Containers Ltda", "a": -23.45044, "o": -51.89411, "id": "sar-052", "s": "vencida"}, {"n": "Almeida & Coleta Transportes Ltda", "a": -23.42914, "o": -51.8749, "id": "sar-045", "s": "nao_localizada"}, {"n": "Auto Fossa Cancao", "a": -23.42261, "o": -51.87923, "id": "sar-049", "s": "nao_localizada"}, {"n": "Cooperativa Futuro Metais", "a": -23.49132, "o": -51.90144, "id": "sar-053", "s": "nao_localizada"}, {"n": "Jks Gerenciamentos de Residuos (J.A. Costa Gerenciamento de Residuos Ltda)", "a": -23.4205, "o": -51.86589, "id": "sar-055", "s": "nao_localizada"}, {"n": "Locamar Disk Entulho", "a": -23.44766, "o": -51.88338, "id": "sar-041", "s": "nao_localizada"}];
+  var pts = [{"n": "C. G. Containers Ltda", "a": -23.45044, "o": -51.89411, "id": "sar-052", "s": "valida"}, {"n": "Caçambas A-Amarelinha (C. O. Francisco)", "a": -23.4279153, "o": -51.8826806, "id": "sar-043", "s": "valida"}, {"n": "Disk Entulho Silva Ltda", "a": -23.41846, "o": -51.86827, "id": "sar-042", "s": "valida"}, {"n": "R J Desentupidora", "a": -23.43832, "o": -51.85992, "id": "sar-061", "s": "valida"}, {"n": "Sarandi Solucoes Ambientais", "a": -23.43087, "o": -51.87882, "id": "sar-064", "s": "valida"}, {"n": "Selecta Coleta, Transporte e Tratamento de Resíduo de Saúde Ltda", "a": -23.45315, "o": -51.85485, "id": "sar-001", "s": "valida"}, {"n": "Terraplanagem e Disk Entulhos Maringá (Chiquete Junior e Santos Ltda)", "a": -23.4284, "o": -51.88175, "id": "sar-044", "s": "valida"}, {"n": "Vf Residuos (V F Residuos Ltda)", "a": -23.45492, "o": -51.85714, "id": "sar-067", "s": "valida"}, {"n": "Almeida & Coleta Transportes Ltda", "a": -23.42914, "o": -51.8749, "id": "sar-045", "s": "nao_localizada"}, {"n": "Auto Fossa Cancao", "a": -23.42261, "o": -51.87923, "id": "sar-049", "s": "nao_localizada"}, {"n": "Cooperativa Futuro Metais", "a": -23.49132, "o": -51.90144, "id": "sar-053", "s": "nao_localizada"}, {"n": "Jks Gerenciamentos de Residuos (J.A. Costa Gerenciamento de Residuos Ltda)", "a": -23.4205, "o": -51.86589, "id": "sar-055", "s": "nao_localizada"}, {"n": "Locamar Disk Entulho", "a": -23.44766, "o": -51.88338, "id": "sar-041", "s": "nao_localizada"}];
   var cores = {valida: '#2A7A2A', vencendo: '#C77700', publico: '#1A3A8F', entrega: '#2B7A8C', vencida: '#C77700', nao_localizada: '#7A7F8C'};
   var mapa = L.map('mapa', {scrollWheelZoom: false});
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 18, attribution: '&copy; OpenStreetMap'}).addTo(mapa);
@@ -47,7 +47,19 @@ window.addEventListener('load', function () {
 });
 </script>
 <section class="lista">
-<article class="ponto" id="sar-043">
+<article class="ponto" id="sar-052">
+<h3>C. G. Containers Ltda</h3>
+<p class="tipo">Coleta e transporte · Transporte</p>
+<p class="residuos">Resíduos não perigosos (Classe II); Transporte de resíduos</p>
+<p class="local">Avenida Henrique Augusto Da Silva, 1483, Jardim Novo Bertioga, Sarandi</p>
+<p class="tel-linha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><a href="tel:+554432248677">(44) 3224-8677</a><button type="button" class="tel-bt" data-copiar="(44) 3224-8677" aria-label="Copiar o telefone (44) 3224-8677" title="Copiar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11z"/></svg></button><a class="tel-bt" href="tel:+554432248677" aria-label="Ligar para (44) 3224-8677" title="Ligar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></a></p>
+<p class="selos-ponto"><span class="selo ok" title="Licença ambiental válida nas bases consultadas">Licença válida</span><span class="selo ok" title="Situação cadastral ativa na Receita Federal">CNPJ ativo</span></p>
+<p class="doc">CNPJ 05.034.711/0001-09</p>
+<p class="licenca ok">Licença ambiental RLAS 345030 (IAT) válida até 03/04/2031.</p>
+<p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
+<p class="fonte">Fonte: IAT e Receita Federal · consulta em 18/11/2026</p>
+<p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=C.%20G.%20Containers%20Ltda&amp;entry.1658842514=SAR-052" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=SAR-052#sua-empresa">pedir para ocultar</a></p>
+</article><article class="ponto" id="sar-043">
 <h3>Caçambas A-Amarelinha (C. O. Francisco)</h3>
 <p class="tipo">Coleta e transporte · Coleta</p>
 <p class="residuos">Entulho e resíduos da construção civil (caçambas)</p>
@@ -137,18 +149,6 @@ window.addEventListener('load', function () {
 <p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
 <p class="fonte">Fonte: IAT e Receita Federal · consulta em 18/11/2026</p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Vf%20Residuos%20%28V%20F%20Residuos%20Ltda%29&amp;entry.1658842514=SAR-067" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=SAR-067#sua-empresa">pedir para ocultar</a></p>
-</article><article class="ponto" id="sar-052">
-<h3>C. G. Containers Ltda</h3>
-<p class="tipo">Coleta e transporte · Transporte</p>
-<p class="residuos">Resíduos não perigosos (Classe II); Transporte de resíduos</p>
-<p class="local">Avenida Henrique Augusto Da Silva, 1483, Jardim Novo Bertioga, Sarandi</p>
-<p class="tel-linha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><a href="tel:+554432248677">(44) 3224-8677</a><button type="button" class="tel-bt" data-copiar="(44) 3224-8677" aria-label="Copiar o telefone (44) 3224-8677" title="Copiar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11z"/></svg></button><a class="tel-bt" href="tel:+554432248677" aria-label="Ligar para (44) 3224-8677" title="Ligar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></a></p>
-<p class="selos-ponto"><span class="selo ok" title="Situação cadastral ativa na Receita Federal">CNPJ ativo</span></p>
-<p class="doc">CNPJ 05.034.711/0001-09</p>
-<p class="licenca alerta">Licença ambiental LAS 260784 (IAT) venceu em 16/12/2024. Renovação não localizada nas bases consultadas em 18/11/2026.</p>
-<p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
-<p class="fonte">Fonte: IAT e Receita Federal · consulta em 18/11/2026</p>
-<p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=C.%20G.%20Containers%20Ltda&amp;entry.1658842514=SAR-052" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=SAR-052#sua-empresa">pedir para ocultar</a></p>
 </article><article class="ponto" id="sar-045">
 <h3>Almeida &amp; Coleta Transportes Ltda</h3>
 <p class="tipo">Coleta e transporte · Transporte</p>

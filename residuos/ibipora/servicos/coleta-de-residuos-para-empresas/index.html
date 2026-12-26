@@ -26,14 +26,14 @@
 <main>
 <nav class="trilha" aria-label="Você está em"><a href="../../../">Cidades</a> › <a href="../../">Ibiporã</a> › Coleta de resíduos para empresas</nav>
 <h1>Coleta de resíduos para empresas em Ibiporã</h1>
-<p class="resposta"><strong>20 opções</strong> em Ibiporã, 11 com licença ambiental válida.</p>
+<p class="resposta"><strong>20 opções</strong> em Ibiporã, 15 com licença ambiental válida.</p>
 <p class="regra">Empresa que contrata coleta continua responsável pelo resíduo até a destinação final. Confira a licença, emita o MTR e guarde o CDF.</p>
 
 <p class="atualizado">Dados atualizados em 26/12/2026. Licença válida aparece primeiro.</p>
 <div id="mapa" role="region" aria-label="Mapa dos pontos"></div>
 <script>
 window.addEventListener('load', function () {
-  var pts = [{"n": "ITA Resíduos Ltda (unidade Ibiporã)", "a": -23.28691172, "o": -51.08289359, "id": "lda-126", "s": "valida"}, {"n": "J B de Farias Neto Transportes", "a": -23.260556, "o": -51.056667, "id": "ibi-014", "s": "valida"}, {"n": "Kapersul Ind. e Com. de Papéis S/A (unidade Ibiporã)", "a": -23.21967118, "o": -51.05076239, "id": "lda-130", "s": "valida"}, {"n": "LABS Secagem Orgânica Ltda", "a": -23.16178358, "o": -50.98085451, "id": "lda-121", "s": "valida"}, {"n": "Matheus Henrique Barroso ME (Ibientulhos)", "a": -23.26365, "o": -51.04246, "id": "ibi-048", "s": "valida"}, {"n": "Metálicos – Transporte, Comércio e Locação de Equipamentos Ltda", "a": -23.29269, "o": -51.08987, "id": "lda-098", "s": "valida"}, {"n": "Recithinner Reciclagem de Thinner e Solventes", "a": -23.28259896, "o": -51.0132242, "id": "lda-056", "s": "valida"}, {"n": "S M Saraiva da Silva (Transcardoso Ambiental)", "a": -23.24776151, "o": -51.01553567, "id": "lda-120", "s": "valida"}, {"n": "S. J. da Rocha", "a": -23.26075, "o": -51.049806, "id": "ibi-011", "s": "valida"}, {"n": "Transportes Toniato Ltda", "a": -23.21958, "o": -51.05525, "id": "ibi-035", "s": "valida"}, {"n": "Bravo Serviços Logísticos Ltda", "a": -23.22196, "o": -51.05508, "id": "ibi-031", "s": "vencida"}, {"n": "Cheiro Verde Ambiental (matriz)", "a": -23.27391, "o": -51.0565, "id": "ibi-034", "s": "vencida"}, {"n": "GT Soluções Logísticas S/A (Ebamag Logística)", "a": -23.21868, "o": -51.05545, "id": "ibi-032", "s": "vencida"}, {"n": "Lapaza Empreendimentos Ltda", "a": -23.26732, "o": -51.04897, "id": "ibi-047", "s": "vencida"}, {"n": "Oiti Reciclagem e Serviços Ambientais Ltda", "a": -23.27, "o": -51.0414, "id": "ibi-021", "s": "vencida"}, {"n": "Paulistano Transportes e Logística Ltda - EPP", "a": -23.2931745, "o": -51.0795808, "id": "ibi-033", "s": "vencida"}, {"n": "Sinatraf Engenharia EIRELI", "a": -23.251167, "o": -51.049139, "id": "ibi-010", "s": "vencida"}, {"n": "Fabiano Batista Transportes ME", "a": -23.262825, "o": -51.056306, "id": "ibi-013", "s": "nao_localizada"}];
+  var pts = [{"n": "Bravo Serviços Logísticos Ltda", "a": -23.22196, "o": -51.05508, "id": "ibi-031", "s": "valida"}, {"n": "Cheiro Verde Ambiental (matriz)", "a": -23.27391, "o": -51.0565, "id": "ibi-034", "s": "valida"}, {"n": "ITA Resíduos Ltda (unidade Ibiporã)", "a": -23.28691172, "o": -51.08289359, "id": "lda-126", "s": "valida"}, {"n": "J B de Farias Neto Transportes", "a": -23.260556, "o": -51.056667, "id": "ibi-014", "s": "valida"}, {"n": "Kapersul Ind. e Com. de Papéis S/A (unidade Ibiporã)", "a": -23.21967118, "o": -51.05076239, "id": "lda-130", "s": "valida"}, {"n": "LABS Secagem Orgânica Ltda", "a": -23.16178358, "o": -50.98085451, "id": "lda-121", "s": "valida"}, {"n": "Matheus Henrique Barroso ME (Ibientulhos)", "a": -23.26365, "o": -51.04246, "id": "ibi-048", "s": "valida"}, {"n": "Metálicos – Transporte, Comércio e Locação de Equipamentos Ltda", "a": -23.29269, "o": -51.08987, "id": "lda-098", "s": "valida"}, {"n": "Paulistano Transportes e Logística Ltda - EPP", "a": -23.2931745, "o": -51.0795808, "id": "ibi-033", "s": "valida"}, {"n": "Recithinner Reciclagem de Thinner e Solventes", "a": -23.28259896, "o": -51.0132242, "id": "lda-056", "s": "valida"}, {"n": "S M Saraiva da Silva (Transcardoso Ambiental)", "a": -23.24776151, "o": -51.01553567, "id": "lda-120", "s": "valida"}, {"n": "S. J. da Rocha", "a": -23.26075, "o": -51.049806, "id": "ibi-011", "s": "valida"}, {"n": "Transportes Toniato Ltda", "a": -23.21958, "o": -51.05525, "id": "ibi-035", "s": "valida"}, {"n": "GT Soluções Logísticas S/A (Ebamag Logística)", "a": -23.21868, "o": -51.05545, "id": "ibi-032", "s": "vencida"}, {"n": "Lapaza Empreendimentos Ltda", "a": -23.26732, "o": -51.04897, "id": "ibi-047", "s": "vencida"}, {"n": "Oiti Reciclagem e Serviços Ambientais Ltda", "a": -23.27, "o": -51.0414, "id": "ibi-021", "s": "vencida"}, {"n": "Sinatraf Engenharia EIRELI", "a": -23.251167, "o": -51.049139, "id": "ibi-010", "s": "vencida"}, {"n": "Fabiano Batista Transportes ME", "a": -23.262825, "o": -51.056306, "id": "ibi-013", "s": "nao_localizada"}];
   var cores = {valida: '#2A7A2A', vencendo: '#C77700', publico: '#1A3A8F', entrega: '#2B7A8C', vencida: '#C77700', nao_localizada: '#7A7F8C'};
   var mapa = L.map('mapa', {scrollWheelZoom: false});
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 18, attribution: '&copy; OpenStreetMap'}).addTo(mapa);
@@ -47,7 +47,33 @@ window.addEventListener('load', function () {
 });
 </script>
 <section class="lista">
-<article class="ponto" id="ibi-015">
+<article class="ponto" id="ibi-031">
+<h3>Bravo Serviços Logísticos Ltda</h3>
+<p class="tipo">Coleta e transporte · Transporte</p>
+<p class="residuos">Transporte de resíduos perigosos (Classe I)</p>
+<p class="local">Rod. Eng. Angelo Lopes (PR-090), 5695, Gleba Guarani, Ibiporã</p>
+<p class="tel-linha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><a href="tel:+553499021250">(34) 9902-1250</a><button type="button" class="tel-bt" data-copiar="(34) 9902-1250" aria-label="Copiar o telefone (34) 9902-1250" title="Copiar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11z"/></svg></button><a class="tel-bt" href="tel:+553499021250" aria-label="Ligar para (34) 9902-1250" title="Ligar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></a></p>
+<p class="selos-ponto"><span class="selo ok" title="Licença ambiental válida nas bases consultadas">Licença válida</span><span class="selo ok" title="Situação cadastral ativa na Receita Federal">CNPJ ativo</span></p>
+<p class="doc">CNPJ 00.950.001/0021-40</p>
+<p class="licenca ok">Licença ambiental RLO 367004 (IAT) válida até 03/02/2031.</p>
+<p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
+<p class="fonte">Fonte: CTF/Ibama e Receita Federal · consulta em 27/11/2026</p>
+<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.22196,-51.05508" target="_blank" rel="noopener">Como chegar</a></p>
+<p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Bravo%20Servi%C3%A7os%20Log%C3%ADsticos%20Ltda&amp;entry.1658842514=IBI-031" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=IBI-031#sua-empresa">pedir para ocultar</a></p>
+</article><article class="ponto" id="ibi-034">
+<h3>Cheiro Verde Ambiental (matriz)</h3>
+<p class="tipo">Coleta e transporte · Transporte</p>
+<p class="residuos">Transporte de resíduos</p>
+<p class="local">Chácara São Lourenço I, 2419, Fazenda Douradinho, Ibiporã</p>
+<p class="tel-linha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><a href="tel:+551433469090">(14) 3346-9090</a><button type="button" class="tel-bt" data-copiar="(14) 3346-9090" aria-label="Copiar o telefone (14) 3346-9090" title="Copiar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11z"/></svg></button><a class="tel-bt" href="tel:+551433469090" aria-label="Ligar para (14) 3346-9090" title="Ligar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></a></p>
+<p class="selos-ponto"><span class="selo ok" title="Licença ambiental válida nas bases consultadas">Licença válida</span><span class="selo ok" title="Situação cadastral ativa na Receita Federal">CNPJ ativo</span></p>
+<p class="doc">CNPJ 06.003.515/0001-21</p>
+<p class="licenca ok">Licença ambiental RLAS 371616 (IAT) válida até 26/03/2031.</p>
+<p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
+<p class="fonte">Fonte: IAT e Receita Federal · consulta em 27/11/2026</p>
+<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.27391,-51.05650" target="_blank" rel="noopener">Como chegar</a></p>
+<p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Cheiro%20Verde%20Ambiental%20%28matriz%29&amp;entry.1658842514=IBI-034" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=IBI-034#sua-empresa">pedir para ocultar</a></p>
+</article><article class="ponto" id="ibi-015">
 <h3>ESG Serviços Ambientais Ltda</h3>
 <p class="tipo">Coleta e transporte · Coleta</p>
 <p class="residuos">Esgoto de fossas e resíduos sólidos urbanos</p>
@@ -136,6 +162,19 @@ window.addEventListener('load', function () {
 <p class="fonte">Fonte: IAT, CTF/Ibama e Receita Federal · consulta em 27/11/2026</p>
 <p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.29269,-51.08987" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Met%C3%A1licos%20%E2%80%93%20Transporte%2C%20Com%C3%A9rcio%20e%20Loca%C3%A7%C3%A3o%20de%20Equipamentos%20Ltda&amp;entry.1658842514=LDA-098" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=LDA-098#sua-empresa">pedir para ocultar</a></p>
+</article><article class="ponto" id="ibi-033">
+<h3>Paulistano Transportes e Logística Ltda - EPP</h3>
+<p class="tipo">Coleta e transporte · Transporte</p>
+<p class="residuos">Transporte de resíduos perigosos (Classe I) e de óleo lubrificante usado</p>
+<p class="local">Rua Alberto Negro, 348, Gleba Engenho de Ferro, Ibiporã</p>
+<p class="tel-linha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><a href="tel:+554333375617">(43) 3337-5617</a><button type="button" class="tel-bt" data-copiar="(43) 3337-5617" aria-label="Copiar o telefone (43) 3337-5617" title="Copiar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11z"/></svg></button><a class="tel-bt" href="tel:+554333375617" aria-label="Ligar para (43) 3337-5617" title="Ligar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></a></p>
+<p class="selos-ponto"><span class="selo ok" title="Licença ambiental válida nas bases consultadas">Licença válida</span><span class="selo ok" title="Situação cadastral ativa na Receita Federal">CNPJ ativo</span></p>
+<p class="doc">CNPJ 03.171.902/0001-89</p>
+<p class="licenca ok">Licença ambiental RLAS 348597 (IAT) válida até 05/06/2030.</p>
+<p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
+<p class="fonte">Fonte: CTF/Ibama e Receita Federal · consulta em 27/11/2026</p>
+<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.2931745,-51.0795808" target="_blank" rel="noopener">Como chegar</a></p>
+<p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Paulistano%20Transportes%20e%20Log%C3%ADstica%20Ltda%20-%20EPP&amp;entry.1658842514=IBI-033" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=IBI-033#sua-empresa">pedir para ocultar</a></p>
 </article><article class="ponto" id="lda-056">
 <h3>Recithinner Reciclagem de Thinner e Solventes</h3>
 <p class="tipo">Tratamento/destinação final · Coleta + destinação</p>
@@ -176,6 +215,18 @@ window.addEventListener('load', function () {
 <p class="fonte">Fonte: CTF/Ibama · consulta em 27/11/2026</p>
 <p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.26075,-51.049806" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=S.%20J.%20da%20Rocha&amp;entry.1658842514=IBI-011" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=IBI-011#sua-empresa">pedir para ocultar</a></p>
+</article><article class="ponto" id="ibi-053">
+<h3>Shelley Candido dos Santos</h3>
+<p class="tipo">Coleta e transporte · Transporte</p>
+<p class="residuos">Transporte de resíduos</p>
+<p class="local">Ibiporã</p>
+<p class="tel-linha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><a href="tel:+554384766608">(43) 8476-6608</a><button type="button" class="tel-bt" data-copiar="(43) 8476-6608" aria-label="Copiar o telefone (43) 8476-6608" title="Copiar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11z"/></svg></button><a class="tel-bt" href="tel:+554384766608" aria-label="Ligar para (43) 8476-6608" title="Ligar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></a></p>
+<p class="selos-ponto"><span class="selo ok" title="Licença ambiental válida nas bases consultadas">Licença válida</span><span class="selo ok" title="Situação cadastral ativa na Receita Federal">CNPJ ativo</span></p>
+<p class="doc">CNPJ 06.322.641/0001-49</p>
+<p class="licenca ok">Licença ambiental LAS 358597 (IAT) válida até 10/10/2030.</p>
+<p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
+<p class="fonte">Fonte: IAT e Receita Federal · consulta em 18/11/2026</p>
+<p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Shelley%20Candido%20dos%20Santos&amp;entry.1658842514=IBI-053" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=IBI-053#sua-empresa">pedir para ocultar</a></p>
 </article><article class="ponto" id="ibi-035">
 <h3>Transportes Toniato Ltda</h3>
 <p class="tipo">Coleta e transporte · Transporte</p>
@@ -189,32 +240,6 @@ window.addEventListener('load', function () {
 <p class="fonte">Fonte: CTF/Ibama e Receita Federal · consulta em 27/11/2026</p>
 <p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.21958,-51.05525" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Transportes%20Toniato%20Ltda&amp;entry.1658842514=IBI-035" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=IBI-035#sua-empresa">pedir para ocultar</a></p>
-</article><article class="ponto" id="ibi-031">
-<h3>Bravo Serviços Logísticos Ltda</h3>
-<p class="tipo">Coleta e transporte · Transporte</p>
-<p class="residuos">Transporte de resíduos perigosos (Classe I)</p>
-<p class="local">Rod. Eng. Angelo Lopes (PR-090), 5695, Gleba Guarani, Ibiporã</p>
-<p class="tel-linha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><a href="tel:+553499021250">(34) 9902-1250</a><button type="button" class="tel-bt" data-copiar="(34) 9902-1250" aria-label="Copiar o telefone (34) 9902-1250" title="Copiar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11z"/></svg></button><a class="tel-bt" href="tel:+553499021250" aria-label="Ligar para (34) 9902-1250" title="Ligar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></a></p>
-<p class="selos-ponto"><span class="selo ok" title="Situação cadastral ativa na Receita Federal">CNPJ ativo</span></p>
-<p class="doc">CNPJ 00.950.001/0021-40</p>
-<p class="licenca alerta">Licença ambiental LO 255194 (IAT) venceu em 13/10/2025. Renovação não localizada nas bases consultadas em 27/11/2026.</p>
-<p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
-<p class="fonte">Fonte: CTF/Ibama e Receita Federal · consulta em 27/11/2026</p>
-<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.22196,-51.05508" target="_blank" rel="noopener">Como chegar</a></p>
-<p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Bravo%20Servi%C3%A7os%20Log%C3%ADsticos%20Ltda&amp;entry.1658842514=IBI-031" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=IBI-031#sua-empresa">pedir para ocultar</a></p>
-</article><article class="ponto" id="ibi-034">
-<h3>Cheiro Verde Ambiental (matriz)</h3>
-<p class="tipo">Coleta e transporte · Transporte</p>
-<p class="residuos">Transporte de resíduos</p>
-<p class="local">Chácara São Lourenço I, 2419, Fazenda Douradinho, Ibiporã</p>
-<p class="tel-linha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><a href="tel:+551433469090">(14) 3346-9090</a><button type="button" class="tel-bt" data-copiar="(14) 3346-9090" aria-label="Copiar o telefone (14) 3346-9090" title="Copiar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11z"/></svg></button><a class="tel-bt" href="tel:+551433469090" aria-label="Ligar para (14) 3346-9090" title="Ligar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></a></p>
-<p class="selos-ponto"><span class="selo ok" title="Situação cadastral ativa na Receita Federal">CNPJ ativo</span></p>
-<p class="doc">CNPJ 06.003.515/0001-21</p>
-<p class="licenca alerta">Licença ambiental RLAS 257333 (IAT) venceu em 27/10/2025. Renovação não localizada nas bases consultadas em 27/11/2026.</p>
-<p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
-<p class="fonte">Fonte: IAT e Receita Federal · consulta em 27/11/2026</p>
-<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.27391,-51.05650" target="_blank" rel="noopener">Como chegar</a></p>
-<p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Cheiro%20Verde%20Ambiental%20%28matriz%29&amp;entry.1658842514=IBI-034" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=IBI-034#sua-empresa">pedir para ocultar</a></p>
 </article><article class="ponto" id="ibi-032">
 <h3>GT Soluções Logísticas S/A (Ebamag Logística)</h3>
 <p class="tipo">Coleta e transporte · Transporte</p>
@@ -252,31 +277,6 @@ window.addEventListener('load', function () {
 <p class="fonte">Fonte: IAT · consulta em 27/11/2026</p>
 <p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.27,-51.0414" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Oiti%20Reciclagem%20e%20Servi%C3%A7os%20Ambientais%20Ltda&amp;entry.1658842514=IBI-021" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=IBI-021#sua-empresa">pedir para ocultar</a></p>
-</article><article class="ponto" id="ibi-033">
-<h3>Paulistano Transportes e Logística Ltda - EPP</h3>
-<p class="tipo">Coleta e transporte · Transporte</p>
-<p class="residuos">Transporte de resíduos perigosos (Classe I) e de óleo lubrificante usado</p>
-<p class="local">Rua Alberto Negro, 348, Gleba Engenho de Ferro, Ibiporã</p>
-<p class="tel-linha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><a href="tel:+554333375617">(43) 3337-5617</a><button type="button" class="tel-bt" data-copiar="(43) 3337-5617" aria-label="Copiar o telefone (43) 3337-5617" title="Copiar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11z"/></svg></button><a class="tel-bt" href="tel:+554333375617" aria-label="Ligar para (43) 3337-5617" title="Ligar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></a></p>
-<p class="selos-ponto"><span class="selo ok" title="Situação cadastral ativa na Receita Federal">CNPJ ativo</span></p>
-<p class="doc">CNPJ 03.171.902/0001-89</p>
-<p class="licenca alerta">Licença ambiental RLAS 176476 (IAT) venceu em 21/02/2024. Renovação não localizada nas bases consultadas em 27/11/2026.</p>
-<p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
-<p class="fonte">Fonte: CTF/Ibama e Receita Federal · consulta em 27/11/2026</p>
-<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.2931745,-51.0795808" target="_blank" rel="noopener">Como chegar</a></p>
-<p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Paulistano%20Transportes%20e%20Log%C3%ADstica%20Ltda%20-%20EPP&amp;entry.1658842514=IBI-033" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=IBI-033#sua-empresa">pedir para ocultar</a></p>
-</article><article class="ponto" id="ibi-053">
-<h3>Shelley Candido dos Santos</h3>
-<p class="tipo">Coleta e transporte · Transporte</p>
-<p class="residuos">Transporte de resíduos</p>
-<p class="local">Ibiporã</p>
-<p class="tel-linha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><a href="tel:+554384766608">(43) 8476-6608</a><button type="button" class="tel-bt" data-copiar="(43) 8476-6608" aria-label="Copiar o telefone (43) 8476-6608" title="Copiar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11z"/></svg></button><a class="tel-bt" href="tel:+554384766608" aria-label="Ligar para (43) 8476-6608" title="Ligar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></a></p>
-<p class="selos-ponto"><span class="selo ok" title="Situação cadastral ativa na Receita Federal">CNPJ ativo</span></p>
-<p class="doc">CNPJ 06.322.641/0001-49</p>
-<p class="licenca alerta">Licença ambiental LAS 166270 (IAT) venceu em 06/09/2022. Renovação não localizada nas bases consultadas em 18/11/2026.</p>
-<p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
-<p class="fonte">Fonte: IAT e Receita Federal · consulta em 18/11/2026</p>
-<p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Shelley%20Candido%20dos%20Santos&amp;entry.1658842514=IBI-053" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=IBI-053#sua-empresa">pedir para ocultar</a></p>
 </article><article class="ponto" id="ibi-010">
 <h3>Sinatraf Engenharia EIRELI</h3>
 <p class="tipo">Coleta e transporte · Coleta</p>

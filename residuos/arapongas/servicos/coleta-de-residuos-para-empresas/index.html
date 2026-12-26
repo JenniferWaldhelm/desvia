@@ -26,14 +26,14 @@
 <main>
 <nav class="trilha" aria-label="Você está em"><a href="../../../">Cidades</a> › <a href="../../">Arapongas</a> › Coleta de resíduos para empresas</nav>
 <h1>Coleta de resíduos para empresas em Arapongas</h1>
-<p class="resposta"><strong>17 opções</strong> em Arapongas, 10 com licença ambiental válida.</p>
+<p class="resposta"><strong>17 opções</strong> em Arapongas, 12 com licença ambiental válida.</p>
 <p class="regra">Empresa que contrata coleta continua responsável pelo resíduo até a destinação final. Confira a licença, emita o MTR e guarde o CDF.</p>
 
 <p class="atualizado">Dados atualizados em 26/12/2026. Licença válida aparece primeiro.</p>
 <div id="mapa" role="region" aria-label="Mapa dos pontos"></div>
 <script>
 window.addEventListener('load', function () {
-  var pts = [{"n": "Agaponi Hidro Ambiental", "a": -23.39408, "o": -51.45538, "id": "ara-006", "s": "valida"}, {"n": "Arapongas Kcamba (Arapongas Locacao de Cacambas Ltda)", "a": -23.43074, "o": -51.42665, "id": "ara-009", "s": "valida"}, {"n": "Batalha Pneus Comercio de Pneus Usados Ltda", "a": -23.41641, "o": -51.42417, "id": "ara-012", "s": "valida"}, {"n": "Bio Residuos de Arapongas Ltda", "a": -23.39418, "o": -51.40818, "id": "ara-013", "s": "valida"}, {"n": "Cacambao (Msl Transportes e Servicos de Cacamba Ltda)", "a": -23.4154, "o": -51.43255, "id": "ara-017", "s": "valida"}, {"n": "Elias Pelegrini e Cia Ltda Disk Caçamba (Arapongas Prestadora de Servicos)", "a": -23.40785, "o": -51.4248, "id": "ara-022", "s": "valida"}, {"n": "Figueiredo Disk Terra (Figueiredo Servicos de Terraplanagem Ltda)", "a": -23.40018, "o": -51.44578, "id": "ara-027", "s": "valida"}, {"n": "L. a Coletas e Transportes (L . a Coletas e Transportes Ltda)", "a": -23.41136, "o": -51.44791, "id": "ara-035", "s": "valida"}, {"n": "So Cacamba Jumbo", "a": -23.4172, "o": -51.44032, "id": "ara-051", "s": "valida"}, {"n": "Galuch Servicos Ltda", "a": -23.38784, "o": -51.42139, "id": "ara-030", "s": "vencida"}, {"n": "Hidrogel Ambiental Ltda", "a": -23.39948, "o": -51.45173, "id": "ara-031", "s": "vencida"}, {"n": "Biore9 Sucatas Ltda", "a": -23.40388, "o": -51.43644, "id": "ara-014", "s": "nao_localizada"}, {"n": "C&c Cacambas e Cia", "a": -23.43629, "o": -51.42508, "id": "ara-016", "s": "nao_localizada"}, {"n": "Fasolli Ambiental Ltda", "a": -23.39374, "o": -51.45834, "id": "ara-023", "s": "nao_localizada"}, {"n": "Fenix Transporte e Comercio de Sucata Ltda", "a": -23.39209, "o": -51.42952, "id": "ara-024", "s": "nao_localizada"}, {"n": "Multicoletas", "a": -23.40851, "o": -51.42276, "id": "ara-040", "s": "nao_localizada"}];
+  var pts = [{"n": "Agaponi Hidro Ambiental", "a": -23.39408, "o": -51.45538, "id": "ara-006", "s": "valida"}, {"n": "Arapongas Kcamba (Arapongas Locacao de Cacambas Ltda)", "a": -23.43074, "o": -51.42665, "id": "ara-009", "s": "valida"}, {"n": "Batalha Pneus Comercio de Pneus Usados Ltda", "a": -23.41641, "o": -51.42417, "id": "ara-012", "s": "valida"}, {"n": "Bio Residuos de Arapongas Ltda", "a": -23.39418, "o": -51.40818, "id": "ara-013", "s": "valida"}, {"n": "C&c Cacambas e Cia", "a": -23.43629, "o": -51.42508, "id": "ara-016", "s": "valida"}, {"n": "Cacambao (Msl Transportes e Servicos de Cacamba Ltda)", "a": -23.4154, "o": -51.43255, "id": "ara-017", "s": "valida"}, {"n": "Elias Pelegrini e Cia Ltda Disk Caçamba (Arapongas Prestadora de Servicos)", "a": -23.40785, "o": -51.4248, "id": "ara-022", "s": "valida"}, {"n": "Fasolli Ambiental Ltda", "a": -23.39374, "o": -51.45834, "id": "ara-023", "s": "valida"}, {"n": "Figueiredo Disk Terra (Figueiredo Servicos de Terraplanagem Ltda)", "a": -23.40018, "o": -51.44578, "id": "ara-027", "s": "valida"}, {"n": "L. a Coletas e Transportes (L . a Coletas e Transportes Ltda)", "a": -23.41136, "o": -51.44791, "id": "ara-035", "s": "valida"}, {"n": "So Cacamba Jumbo", "a": -23.4172, "o": -51.44032, "id": "ara-051", "s": "valida"}, {"n": "Galuch Servicos Ltda", "a": -23.38784, "o": -51.42139, "id": "ara-030", "s": "vencida"}, {"n": "Hidrogel Ambiental Ltda", "a": -23.39948, "o": -51.45173, "id": "ara-031", "s": "vencida"}, {"n": "Biore9 Sucatas Ltda", "a": -23.40388, "o": -51.43644, "id": "ara-014", "s": "nao_localizada"}, {"n": "Fenix Transporte e Comercio de Sucata Ltda", "a": -23.39209, "o": -51.42952, "id": "ara-024", "s": "nao_localizada"}, {"n": "Multicoletas", "a": -23.40851, "o": -51.42276, "id": "ara-040", "s": "nao_localizada"}];
   var cores = {valida: '#2A7A2A', vencendo: '#C77700', publico: '#1A3A8F', entrega: '#2B7A8C', vencida: '#C77700', nao_localizada: '#7A7F8C'};
   var mapa = L.map('mapa', {scrollWheelZoom: false});
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 18, attribution: '&copy; OpenStreetMap'}).addTo(mapa);
@@ -99,6 +99,19 @@ window.addEventListener('load', function () {
 <p class="fonte">Fonte: IAT e Receita Federal · consulta em 18/11/2026</p>
 <p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.39418,-51.40818" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Bio%20Residuos%20de%20Arapongas%20Ltda&amp;entry.1658842514=ARA-013" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=ARA-013#sua-empresa">pedir para ocultar</a></p>
+</article><article class="ponto" id="ara-016">
+<h3>C&amp;c Cacambas e Cia</h3>
+<p class="tipo">Coleta e transporte · Coleta</p>
+<p class="residuos">Resíduos não perigosos (Classe II); Papel e papelão; Sucata metálica</p>
+<p class="local">Rua Rouxinol, 2882-A, Vila Aparecida, Arapongas</p>
+<p class="tel-linha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><a href="tel:+554330553660">(43) 3055-3660</a><button type="button" class="tel-bt" data-copiar="(43) 3055-3660" aria-label="Copiar o telefone (43) 3055-3660" title="Copiar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11z"/></svg></button><a class="tel-bt" href="tel:+554330553660" aria-label="Ligar para (43) 3055-3660" title="Ligar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></a></p>
+<p class="selos-ponto"><span class="selo ok" title="Licença ambiental válida nas bases consultadas">Licença válida</span><span class="selo ok" title="Situação cadastral ativa na Receita Federal">CNPJ ativo</span></p>
+<p class="doc">CNPJ 54.901.147/0001-81</p>
+<p class="licenca ok">Licença ambiental LASR 373911 (IAT) válida até 27/04/2032.</p>
+<p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
+<p class="fonte">Fonte: Receita Federal · consulta em 18/11/2026</p>
+<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.43629,-51.42508" target="_blank" rel="noopener">Como chegar</a></p>
+<p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=C%26c%20Cacambas%20e%20Cia&amp;entry.1658842514=ARA-016" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=ARA-016#sua-empresa">pedir para ocultar</a></p>
 </article><article class="ponto" id="ara-017">
 <h3>Cacambao (Msl Transportes e Servicos de Cacamba Ltda)</h3>
 <p class="tipo">Coleta e transporte · Coleta</p>
@@ -123,6 +136,20 @@ window.addEventListener('load', function () {
 <p class="fonte">Fonte: IAT e Receita Federal · consulta em 18/11/2026</p>
 <p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.40785,-51.42480" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Elias%20Pelegrini%20e%20Cia%20Ltda%20Disk%20Ca%C3%A7amba%20%28Arapongas%20Prestadora%20de%20Servicos%29&amp;entry.1658842514=ARA-022" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=ARA-022#sua-empresa">pedir para ocultar</a></p>
+</article><article class="ponto" id="ara-023">
+<h3>Fasolli Ambiental Ltda</h3>
+<p class="tipo">Coleta e transporte · Transporte</p>
+<p class="residuos">Limpa-fossa (esgoto de fossa); Resíduos não perigosos (Classe II)</p>
+<p class="local">Rua Tico Tico Do Bico Amarelo, 967, Jardim Universitário, Arapongas</p>
+<p class="tel-linha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><a href="tel:+554330563780">(43) 3056-3780</a><button type="button" class="tel-bt" data-copiar="(43) 3056-3780" aria-label="Copiar o telefone (43) 3056-3780" title="Copiar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11z"/></svg></button><a class="tel-bt" href="tel:+554330563780" aria-label="Ligar para (43) 3056-3780" title="Ligar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></a></p>
+<p class="contato"><a href="https://damiaoefilhos.com.br" rel="nofollow noopener" target="_blank">https://damiaoefilhos.com.br</a></p>
+<p class="selos-ponto"><span class="selo ok" title="Licença ambiental válida nas bases consultadas">Licença válida</span><span class="selo ok" title="Situação cadastral ativa na Receita Federal">CNPJ ativo</span></p>
+<p class="doc">CNPJ 58.478.846/0001-11</p>
+<p class="licenca ok">Licença ambiental LAS 364197 (IAT) válida até 12/12/2030.</p>
+<p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
+<p class="fonte">Fonte: Receita Federal · consulta em 18/11/2026</p>
+<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.39374,-51.45834" target="_blank" rel="noopener">Como chegar</a></p>
+<p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Fasolli%20Ambiental%20Ltda&amp;entry.1658842514=ARA-023" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=ARA-023#sua-empresa">pedir para ocultar</a></p>
 </article><article class="ponto" id="ara-027">
 <h3>Figueiredo Disk Terra (Figueiredo Servicos de Terraplanagem Ltda)</h3>
 <p class="tipo">Coleta e transporte · Coleta</p>
@@ -211,33 +238,6 @@ window.addEventListener('load', function () {
 <p class="fonte">Fonte: Receita Federal · consulta em 18/11/2026</p>
 <p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.40388,-51.43644" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Biore9%20Sucatas%20Ltda&amp;entry.1658842514=ARA-014" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=ARA-014#sua-empresa">pedir para ocultar</a></p>
-</article><article class="ponto" id="ara-016">
-<h3>C&amp;c Cacambas e Cia</h3>
-<p class="tipo">Coleta e transporte · Coleta</p>
-<p class="residuos">Resíduos não perigosos (Classe II); Papel e papelão; Sucata metálica</p>
-<p class="local">Rua Rouxinol, 2882-A, Vila Aparecida, Arapongas</p>
-<p class="tel-linha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><a href="tel:+554330553660">(43) 3055-3660</a><button type="button" class="tel-bt" data-copiar="(43) 3055-3660" aria-label="Copiar o telefone (43) 3055-3660" title="Copiar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11z"/></svg></button><a class="tel-bt" href="tel:+554330553660" aria-label="Ligar para (43) 3055-3660" title="Ligar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></a></p>
-<p class="selos-ponto"><span class="selo ok" title="Situação cadastral ativa na Receita Federal">CNPJ ativo</span></p>
-<p class="doc">CNPJ 54.901.147/0001-81</p>
-<p class="licenca aviso">Licença ambiental não localizada nas bases consultadas em 18/11/2026.</p>
-<p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
-<p class="fonte">Fonte: Receita Federal · consulta em 18/11/2026</p>
-<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.43629,-51.42508" target="_blank" rel="noopener">Como chegar</a></p>
-<p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=C%26c%20Cacambas%20e%20Cia&amp;entry.1658842514=ARA-016" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=ARA-016#sua-empresa">pedir para ocultar</a></p>
-</article><article class="ponto" id="ara-023">
-<h3>Fasolli Ambiental Ltda</h3>
-<p class="tipo">Coleta e transporte · Transporte</p>
-<p class="residuos">Limpa-fossa (esgoto de fossa); Resíduos não perigosos (Classe II)</p>
-<p class="local">Rua Tico Tico Do Bico Amarelo, 967, Jardim Universitário, Arapongas</p>
-<p class="tel-linha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><a href="tel:+554330563780">(43) 3056-3780</a><button type="button" class="tel-bt" data-copiar="(43) 3056-3780" aria-label="Copiar o telefone (43) 3056-3780" title="Copiar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11z"/></svg></button><a class="tel-bt" href="tel:+554330563780" aria-label="Ligar para (43) 3056-3780" title="Ligar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></a></p>
-<p class="contato"><a href="https://damiaoefilhos.com.br" rel="nofollow noopener" target="_blank">https://damiaoefilhos.com.br</a></p>
-<p class="selos-ponto"><span class="selo ok" title="Situação cadastral ativa na Receita Federal">CNPJ ativo</span></p>
-<p class="doc">CNPJ 58.478.846/0001-11</p>
-<p class="licenca aviso">Licença ambiental não localizada nas bases consultadas em 18/11/2026.</p>
-<p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
-<p class="fonte">Fonte: Receita Federal · consulta em 18/11/2026</p>
-<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.39374,-51.45834" target="_blank" rel="noopener">Como chegar</a></p>
-<p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Fasolli%20Ambiental%20Ltda&amp;entry.1658842514=ARA-023" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=ARA-023#sua-empresa">pedir para ocultar</a></p>
 </article><article class="ponto" id="ara-024">
 <h3>Fenix Transporte e Comercio de Sucata Ltda</h3>
 <p class="tipo">Coleta e transporte · Transporte</p>

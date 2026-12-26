@@ -26,14 +26,14 @@
 <main>
 <nav class="trilha" aria-label="Você está em"><a href="../../../">Cidades</a> › <a href="../../">Apucarana</a> › Coleta de resíduos para empresas</nav>
 <h1>Coleta de resíduos para empresas em Apucarana</h1>
-<p class="resposta"><strong>14 opções</strong> em Apucarana, 7 com licença ambiental válida.</p>
+<p class="resposta"><strong>14 opções</strong> em Apucarana, 8 com licença ambiental válida.</p>
 <p class="regra">Empresa que contrata coleta continua responsável pelo resíduo até a destinação final. Confira a licença, emita o MTR e guarde o CDF.</p>
 
 <p class="atualizado">Dados atualizados em 26/12/2026. Licença válida aparece primeiro.</p>
 <div id="mapa" role="region" aria-label="Mapa dos pontos"></div>
 <script>
 window.addEventListener('load', function () {
-  var pts = [{"n": "Auto Fossa Jandaia Ltda", "a": -23.57878, "o": -51.46459, "id": "apu-031", "s": "valida"}, {"n": "Ferro Velho Formigao (Formigao Ferragens Ltda)", "a": -23.56017, "o": -51.43429, "id": "apu-037", "s": "valida"}, {"n": "Iron Comercio de Sucatas e Ferragens (Iron Comercio de Sucatas e Ferragens Ltda)", "a": -23.52813, "o": -51.454, "id": "apu-039", "s": "valida"}, {"n": "Lsk Coletas e Transportes", "a": -23.5627, "o": -51.46259, "id": "apu-045", "s": "valida"}, {"n": "Priscila Brito de Souza (Cacambas Wilson Brito)", "a": -23.56646, "o": -51.45549, "id": "apu-053", "s": "valida"}, {"n": "S K Coleta de Entulhos Ltda (Coletudo Cacambas)", "a": -23.58039, "o": -51.45002, "id": "apu-056", "s": "valida"}, {"n": "Terra Norte Engenharia Ambiental", "a": -23.5954995, "o": -51.4636218, "id": "lda-061", "s": "valida"}, {"n": "Cargomodal Transportes Serviços e Locação Ltda", "a": -23.56379, "o": -51.49525, "id": "apu-033", "s": "vencida"}, {"n": "P.F. Francisco Limpeza de Fossas ME", "a": -23.57892, "o": -51.46384, "id": "apu-050", "s": "vencida"}, {"n": "Transcaben Transporte de Cacambas e Entulhos Ltda", "a": -23.52457, "o": -51.43636, "id": "apu-061", "s": "vencida"}, {"n": "Celso Cacambas (Cacambas Cidade Alta Ltda)", "a": -23.52548, "o": -51.45806, "id": "apu-034", "s": "nao_localizada"}, {"n": "Coletudo Cacambas (Wlk Ltda)", "a": -23.58073, "o": -51.45, "id": "apu-035", "s": "nao_localizada"}, {"n": "Sul Brazil Sucatas e Baterias Ltda.", "a": -23.51661, "o": -51.4314, "id": "apu-058", "s": "nao_localizada"}, {"n": "Trans Apostolo Cacambas Ltda", "a": -23.55466, "o": -51.45801, "id": "apu-060", "s": "nao_localizada"}];
+  var pts = [{"n": "Auto Fossa Jandaia Ltda", "a": -23.57878, "o": -51.46459, "id": "apu-031", "s": "valida"}, {"n": "Cargomodal Transportes Serviços e Locação Ltda", "a": -23.56379, "o": -51.49525, "id": "apu-033", "s": "valida"}, {"n": "Ferro Velho Formigao (Formigao Ferragens Ltda)", "a": -23.56017, "o": -51.43429, "id": "apu-037", "s": "valida"}, {"n": "Iron Comercio de Sucatas e Ferragens (Iron Comercio de Sucatas e Ferragens Ltda)", "a": -23.52813, "o": -51.454, "id": "apu-039", "s": "valida"}, {"n": "Lsk Coletas e Transportes", "a": -23.5627, "o": -51.46259, "id": "apu-045", "s": "valida"}, {"n": "Priscila Brito de Souza (Cacambas Wilson Brito)", "a": -23.56646, "o": -51.45549, "id": "apu-053", "s": "valida"}, {"n": "S K Coleta de Entulhos Ltda (Coletudo Cacambas)", "a": -23.58039, "o": -51.45002, "id": "apu-056", "s": "valida"}, {"n": "Terra Norte Engenharia Ambiental", "a": -23.5954995, "o": -51.4636218, "id": "lda-061", "s": "valida"}, {"n": "P.F. Francisco Limpeza de Fossas ME", "a": -23.57892, "o": -51.46384, "id": "apu-050", "s": "vencida"}, {"n": "Transcaben Transporte de Cacambas e Entulhos Ltda", "a": -23.52457, "o": -51.43636, "id": "apu-061", "s": "vencida"}, {"n": "Celso Cacambas (Cacambas Cidade Alta Ltda)", "a": -23.52548, "o": -51.45806, "id": "apu-034", "s": "nao_localizada"}, {"n": "Coletudo Cacambas (Wlk Ltda)", "a": -23.58073, "o": -51.45, "id": "apu-035", "s": "nao_localizada"}, {"n": "Sul Brazil Sucatas e Baterias Ltda.", "a": -23.51661, "o": -51.4314, "id": "apu-058", "s": "nao_localizada"}, {"n": "Trans Apostolo Cacambas Ltda", "a": -23.55466, "o": -51.45801, "id": "apu-060", "s": "nao_localizada"}];
   var cores = {valida: '#2A7A2A', vencendo: '#C77700', publico: '#1A3A8F', entrega: '#2B7A8C', vencida: '#C77700', nao_localizada: '#7A7F8C'};
   var mapa = L.map('mapa', {scrollWheelZoom: false});
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 18, attribution: '&copy; OpenStreetMap'}).addTo(mapa);
@@ -60,6 +60,20 @@ window.addEventListener('load', function () {
 <p class="fonte">Fonte: IAT e Receita Federal · consulta em 18/11/2026</p>
 <p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.57878,-51.46459" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Auto%20Fossa%20Jandaia%20Ltda&amp;entry.1658842514=APU-031" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=APU-031#sua-empresa">pedir para ocultar</a></p>
+</article><article class="ponto" id="apu-033">
+<h3>Cargomodal Transportes Serviços e Locação Ltda</h3>
+<p class="tipo">Coleta e transporte · Transporte</p>
+<p class="residuos">Transporte de resíduos; Resíduos perigosos (Classe I); Óleo lubrificante usado</p>
+<p class="local">Avenida Governador Roberto Da Silveira, 2250, Barra Funda, Apucarana</p>
+<p class="tel-linha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><a href="tel:+554432250869">(44) 3225-0869</a><button type="button" class="tel-bt" data-copiar="(44) 3225-0869" aria-label="Copiar o telefone (44) 3225-0869" title="Copiar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11z"/></svg></button><a class="tel-bt" href="tel:+554432250869" aria-label="Ligar para (44) 3225-0869" title="Ligar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></a></p>
+<p class="contato"><a href="https://megasult.com.br" rel="nofollow noopener" target="_blank">https://megasult.com.br</a></p>
+<p class="selos-ponto"><span class="selo ok" title="Licença ambiental válida nas bases consultadas">Licença válida</span><span class="selo ok" title="Situação cadastral ativa na Receita Federal">CNPJ ativo</span></p>
+<p class="doc">CNPJ 08.792.716/0001-80</p>
+<p class="licenca ok">Licença ambiental RLO 363819 (IAT) válida até 09/12/2030.</p>
+<p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
+<p class="fonte">Fonte: IAT, CTF/Ibama e Receita Federal · consulta em 18/11/2026</p>
+<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.56379,-51.49525" target="_blank" rel="noopener">Como chegar</a></p>
+<p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Cargomodal%20Transportes%20Servi%C3%A7os%20e%20Loca%C3%A7%C3%A3o%20Ltda&amp;entry.1658842514=APU-033" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=APU-033#sua-empresa">pedir para ocultar</a></p>
 </article><article class="ponto" id="apu-037">
 <h3>Ferro Velho Formigao (Formigao Ferragens Ltda)</h3>
 <p class="tipo">Coleta e transporte · Transporte</p>
@@ -139,20 +153,6 @@ window.addEventListener('load', function () {
 <p class="fonte">Fonte: IAT, Receita Federal e SEMA · consulta em 29/10/2026</p>
 <p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.5954995,-51.4636218" target="_blank" rel="noopener">Como chegar</a></p>
 <p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Terra%20Norte%20Engenharia%20Ambiental&amp;entry.1658842514=LDA-061" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=LDA-061#sua-empresa">pedir para ocultar</a></p>
-</article><article class="ponto" id="apu-033">
-<h3>Cargomodal Transportes Serviços e Locação Ltda</h3>
-<p class="tipo">Coleta e transporte · Transporte</p>
-<p class="residuos">Transporte de resíduos; Resíduos perigosos (Classe I); Óleo lubrificante usado</p>
-<p class="local">Avenida Governador Roberto Da Silveira, 2250, Barra Funda, Apucarana</p>
-<p class="tel-linha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><a href="tel:+554432250869">(44) 3225-0869</a><button type="button" class="tel-bt" data-copiar="(44) 3225-0869" aria-label="Copiar o telefone (44) 3225-0869" title="Copiar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 1H4a2 2 0 0 0-2 2v14h2V3h12zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11z"/></svg></button><a class="tel-bt" href="tel:+554432250869" aria-label="Ligar para (44) 3225-0869" title="Ligar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></a></p>
-<p class="contato"><a href="https://megasult.com.br" rel="nofollow noopener" target="_blank">https://megasult.com.br</a></p>
-<p class="selos-ponto"><span class="selo ok" title="Situação cadastral ativa na Receita Federal">CNPJ ativo</span></p>
-<p class="doc">CNPJ 08.792.716/0001-80</p>
-<p class="licenca alerta">Licença ambiental RLO 248776 (IAT) venceu em 30/07/2025. Renovação não localizada nas bases consultadas em 18/11/2026.</p>
-<p class="conferido conf-nao">A empresa ainda não confirmou estes dados. Ligue antes de levar.</p>
-<p class="fonte">Fonte: IAT, CTF/Ibama e Receita Federal · consulta em 18/11/2026</p>
-<p class="acoes"><a class="principal" href="https://www.google.com/maps/dir/?api=1&amp;destination=-23.56379,-51.49525" target="_blank" rel="noopener">Como chegar</a></p>
-<p class="sou-empresa"><a href="https://docs.google.com/forms/d/e/1FAIpQLScwb1620oIh00a6M1IuVfj6LyKuDf-_8MAaNulNlHGW8ho1Bg/viewform?usp=pp_url&amp;entry.538366619=Cargomodal%20Transportes%20Servi%C3%A7os%20e%20Loca%C3%A7%C3%A3o%20Ltda&amp;entry.1658842514=APU-033" target="_blank" rel="noopener">É desta empresa? Confirme ou corrija os dados</a> · <a href="/privacidade/?id=APU-033#sua-empresa">pedir para ocultar</a></p>
 </article><article class="ponto" id="apu-050">
 <h3>P.F. Francisco Limpeza de Fossas ME</h3>
 <p class="tipo">Coleta e transporte · Transporte</p>
