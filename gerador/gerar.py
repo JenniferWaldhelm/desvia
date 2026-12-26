@@ -543,6 +543,11 @@ LOCAL_SERVICO = {
 }
 
 # Regras locais por cidade e categoria.
+DICAS_LOCAIS = {
+    # Fonte: publicação do Instituto Ambiental de Maringá com a Secretaria de Limpeza Urbana (18/08/2026); aprovado pela Jen em 26/12/2026
+    ("maringa", "entulho"): "Em Maringá, a prefeitura não coleta entulho de obra (tijolo, piso, cimento, gesso, vaso sanitário). Contrate uma empresa de caçamba ou transporte, ou pergunte antes à empresa se recebe pequena quantidade. Dúvidas: Instituto Ambiental de Maringá, (44) 3293-8777.",
+}
+
 REGRAS_LOCAIS = {
     ("rolandia", "entulho"): "Em Rolândia, é grande gerador de entulho quem gera mais de 1 metro cúbico (m³) a cada 30 dias, ou faz construção a partir de 300 m², reforma a partir de 100 m² ou demolição a partir de 50 m². O recolhimento de galhadas e volumosos da prefeitura não leva entulho.",
     ("rolandia", "moveis-e-volumosos"): "Em Rolândia, a prefeitura recolhe sofás, móveis e eletrodomésticos da linha branca (geladeira, fogão) por bairro, em calendário mensal. Dúvidas: (43) 3255-4742 ou (43) 3156-0333.",
@@ -1197,7 +1202,7 @@ def gerar():
                         + "</ul></section>") if viz else ""
             corpo = f"""<nav class="trilha" aria-label="Você está em"><a href="../../">Cidades</a> › <a href="../">{esc(cidade)}</a> › {esc(curto)}</nav>
 <h1>Onde descartar {esc(frase)} em {esc(cidade)}</h1>
-<p class="resposta"><strong>{len(pts)} {'opção' if len(pts) == 1 else 'opções'}</strong> em {esc(cidade)} e região, {n_val} com licença ambiental válida. {esc(DICAS.get(cat, ''))}</p>
+<p class="resposta"><strong>{len(pts)} {'opção' if len(pts) == 1 else 'opções'}</strong> em {esc(cidade)} e região, {n_val} com licença ambiental válida. {esc(DICAS_LOCAIS.get((cid_slug, cat)) or DICAS.get(cat, ''))}</p>
 {f'<p class="regra">{esc(regra)}</p>' if regra else ''}
 {f'<p class="localizador"><a href="{LOCALIZADOR[cat][1]}" target="_blank" rel="noopener">{esc(LOCALIZADOR[cat][0])} ↗</a></p>' if cat in LOCALIZADOR else ''}
 <p class="atualizado">Dados atualizados em {HOJE:%d/%m/%Y}. Licença válida aparece primeiro. <a href="../?r={cat}#mapa">Abrir no mapa com filtros</a></p>
