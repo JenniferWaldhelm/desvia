@@ -1,1 +1,7 @@
+None | DLAM | 269991 | 18/05/2032 | Comércio e Serviço | Comércio varejista de produtos farmacêuticos, perfumaria e cosméticos e artigos médicos, ópticos e ortopédicos | Ibiporã
+None | DLAM | 125159 | 24/05/2023 | Comércio e Serviço | Comércio varejista de produtos farmacêuticos, perfumaria e cosméticos e artigos médicos, ópticos e ortopédicos | Ibiporã
+None | DLAM | 172356 | 04/11/2025 | Comércio e Serviço | Comércio varejista de produtos farmacêuticos, perfumaria e cosméticos e artigos médicos, ópticos e ortopédicos | Ibiporã
+None | DLAM | 369537 | 04/03/2036 | Comércio e Serviço | Serviço de saúde | Ibiporã
+None | DLAM | 369536 | 04/03/2036 | Comércio e Serviço | Comércio varejista de produtos farmacêuticos, perfumaria e cosméticos e artigos médicos, ópticos e ortopédicos | Ibiporã
+None | DLAM | 302030 | 03/08/2033 | Comércio e Serviço | Comércio varejista de produtos farmacêuticos, perfumaria e cosméticos e artigos médicos, ópticos e ortopédicos | Ibiporã
 IAT por CNPJ: 26 CNPJs consultados, 6 licenças achadas
