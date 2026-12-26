@@ -13,15 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import buscar_cidade as bc  # noqa: E402
 
 cnpjs = [bc.so_digitos(l) for l in Path(sys.argv[1]).read_text(encoding="utf-8").splitlines() if bc.so_digitos(l)]
-# Um CNPJ por consulta: o IAT às vezes devolve o campo do CNPJ vazio, e num lote não daria
-# para saber de quem é cada licença.
-iat, vistas = {}, []
-for c in cnpjs:
-    _, grupos = bc.buscar_iat_por_cnpj([c])
-    lics = [e["lic"] for e in grupos.values() if e["lic"]]
-    vistas += [(c, l) for l in lics]
-    if lics:
-        iat[c] = {"lic": max(lics, key=lambda l: l.get("dt_validade") or 0)}
+_, iat = bc.buscar_iat_por_cnpj(cnpjs)
 with open(Path(__file__).resolve().parent / "conferir-cnpjs.csv", "w", encoding="utf-8", newline="") as f:
     w = csv.writer(f)
     w.writerow(["CNPJ", "Situação", "Nome fantasia", "Endereço na Receita", "Telefone", "Empresário individual",
@@ -32,6 +24,4 @@ with open(Path(__file__).resolve().parent / "conferir-cnpjs.csv", "w", encoding=
         w.writerow([bc.fmt_cnpj(c), r["situacao"], r["fantasia"], r["endereco"], r["telefone"], "sim" if r["pf"] else "",
                     lic.get("sigla_modalidade") or "", lic.get("num_documento") or "", bc.data_iat(lic.get("dt_validade"))])
         time.sleep(1)
-for c, a in vistas:
-    print(bc.fmt_cnpj(c), {k: v for k, v in a.items() if v not in (None, "")}, sep=" | ")
-print(f"CNPJ com erro no IAT: {sum('com erro' in d for d in bc.IAT_DIAG)} de {len(cnpjs)}")
+print("\n".join(bc.IAT_DIAG))  # diz quantos CNPJs deram erro no IAT

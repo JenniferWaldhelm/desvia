@@ -124,7 +124,7 @@ LOCAL = {
     "ibipora": {
         "extra": [
             ("💊", "Medicamentos", "Remédios vencidos",
-             "Ibiporã não tem ponto público de entrega de medicamentos. Nas unidades de saúde públicas, eles seguem com os resíduos de saúde, recolhidos pela empresa contratada. Para descartar em casa, procure uma farmácia participante da logística reversa de medicamentos (há várias em Londrina) e nunca jogue no lixo comum ou no vaso sanitário.",
+             "Três farmácias em Ibiporã recebem remédios vencidos: Nissei (Av. Santos Dumont, 200, e Rua Getúlio Vargas, 277) e Droga Raia (Av. Santos Dumont, 515). Nunca jogue remédio no lixo comum ou no vaso sanitário.",
              ["Base legal: Decreto federal 10.388/2020 (logística reversa de medicamentos)"], None),
             ("🧱", "Entulho e construção", "Entulho de pequenos geradores",
              "A Central de RCC da Prefeitura (estrada antiga para Jataizinho, lote 66) ainda não está em funcionamento. Quando abrir, vai receber entulho, volumosos, poda e limpeza de quintal de pequenos geradores, até 3 m³. Por enquanto, contrate caçamba ou transportadora licenciada e confirme com a prefeitura.",
