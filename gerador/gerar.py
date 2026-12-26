@@ -549,7 +549,7 @@ DICAS_LOCAIS = {
 }
 
 FONTES_LOCAIS = {
-    ("maringa", "entulho"): "Fonte: publicação do Instituto Ambiental de Maringá e da Secretaria de Limpeza Urbana, de 18/08/2026.",
+    ("maringa", "entulho"): ("publicação do Instituto Ambiental de Maringá e da Secretaria de Limpeza Urbana, de 18/08/2026", "https://www.instagram.com/p/DcMJkJ5SQT2/"),
 }
 
 REGRAS_LOCAIS = {
@@ -1212,7 +1212,7 @@ def gerar():
             corpo = f"""<nav class="trilha" aria-label="Você está em"><a href="../../">Cidades</a> › <a href="../">{esc(cidade)}</a> › {esc(curto)}</nav>
 <h1>Onde descartar {esc(frase)} em {esc(cidade)}</h1>
 <p class="resposta"><strong>{len(pts)} {'opção' if len(pts) == 1 else 'opções'}</strong> em {esc(cidade)} e região, {n_val} com licença ambiental válida. {esc(dica)}</p>
-{f'<p class="fonte-local">{esc(FONTES_LOCAIS[(cid_slug, cat)])}</p>' if (cid_slug, cat) in FONTES_LOCAIS else ''}
+{f'<p class="fonte-local">Fonte: <a href="{FONTES_LOCAIS[(cid_slug, cat)][1]}" target="_blank" rel="noopener">{esc(FONTES_LOCAIS[(cid_slug, cat)][0])}</a>.</p>' if (cid_slug, cat) in FONTES_LOCAIS else ''}
 {f'<p class="regra">{esc(regra)}</p>' if regra else ''}
 {f'<p class="localizador"><a href="{LOCALIZADOR[cat][1]}" target="_blank" rel="noopener">{esc(LOCALIZADOR[cat][0])} ↗</a></p>' if cat in LOCALIZADOR else ''}
 <p class="atualizado">Dados atualizados em {HOJE:%d/%m/%Y}. Licença válida aparece primeiro. <a href="../?r={cat}#mapa">Abrir no mapa com filtros</a></p>
