@@ -51,8 +51,8 @@ for p in alvo:
         continue
     val = data_iat(lic["dt_validade"])
     if (dt(val) or date(1900, 1, 1)) > (dt(p["Validade licença"]) or date(1900, 1, 1)):
-        novas.append(f"- {p['ID']} {p['Nome']} ({p['Município sede']}): planilha {p['Tipo licença']} {p['Nº licença']} até {p['Validade licença'] or '—'} → IAT {lic.get('sigla_modalidade') or ''} {lic.get('num_documento') or ''} até {val}")
-linhas += [f"## Licença mais nova no IAT: {len(novas)} (de {len(alvo)} vencidas ou a vencer em 60 dias)", "",
+        novas.append(f"- {p['ID']} {p['Nome']} ({p['Município sede']}): planilha {p['Tipo licença']} {p['Nº licença']} até {p['Validade licença'] or '—'} → IAT {lic.get('sigla_modalidade') or ''} {lic.get('num_documento') or ''} até {val} · {lic.get('desc_atividade') or 'atividade não informada'}")
+linhas += [f"## Licença mais nova no IAT: {len(novas)} (de {len(alvo)} empresas sem licença na base, com licença vencida ou a vencer em 60 dias)", "",
            "Sugestão: atualizar Tipo, Nº e Validade da licença na aba Pontos.", ""] + novas + [""]
 (RAIZ / "coleta" / "conferencia-mensal.md").write_text("\n".join(linhas) + "\n", encoding="utf-8")
 print("\n".join(l for l in linhas if l.startswith("#")))

@@ -20,6 +20,7 @@ import time
 import unicodedata
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 import zipfile
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -99,6 +100,10 @@ def buscar_iat(cidade):
     except Exception as e:  # noqa: BLE001
         IAT_DIAG.append(f"IAT: consulta pelo município falhou ({str(e)[:80]}); usando os CNPJs conhecidos")
         raise RuntimeError("; ".join(IAT_DIAG))
+    if todos and not any(a.get("cpf_cnpj") for a in todos):
+        # sem o CNPJ, todas as licenças do município virariam uma empresa só
+        IAT_DIAG.append("IAT: respondeu sem o CNPJ das empresas; usando os CNPJs conhecidos")
+        raise RuntimeError("; ".join(IAT_DIAG))
     return len(todos), agrupar(todos)
 
 
@@ -108,7 +113,7 @@ def agrupar(todos, so_residuos=True):
         chave = f"{a.get('desc_grupo_atividade')} | {a.get('desc_atividade')}"
         if so_residuos and not IAT_INCLUI.search(chave) or IAT_EXCLUI.search(chave) or NOME_EXCLUI.search(a.get("nome_razao_social") or ""):
             continue
-        cnpj = so_digitos(a.get("cpf_cnpj"))
+        cnpj = so_digitos(a.get("cpf_cnpj")).zfill(14)  # como número, o CNPJ perde os zeros do começo
         e = empresas.setdefault(cnpj, {"nome": a["nome_razao_social"], "atividades": set(), "lic": None,
                                        "lat": a.get("y"), "lng": a.get("x")})
         e["atividades"].add(a.get("desc_atividade") or "")
@@ -119,7 +124,9 @@ def agrupar(todos, so_residuos=True):
 
 def buscar_iat_por_cnpj(cnpjs):
     """Plano B (cidades em que a consulta pelo município dá erro): busca as licenças pelos CNPJs já conhecidos.
-    Lotes de 40; se um lote dá erro, divide ao meio até isolar o registro problemático."""
+    Lotes de 40; se um lote dá erro, divide ao meio até isolar o registro problemático.
+    O IAT pode devolver o campo cpf_cnpj vazio: nesse caso o lote também é dividido, até sobrar
+    um CNPJ por consulta, porque só assim dá para saber de quem é cada licença."""
     todos, ruins = [], []
 
     def lote(lst):
@@ -130,7 +137,14 @@ def buscar_iat_por_cnpj(cnpjs):
             r = json.loads(get(f"{IAT}?" + urllib.parse.urlencode({"f": "json", "where": w, "outFields": "*", "returnGeometry": "false"}), tentativas=2))
             if "error" in r:
                 raise RuntimeError(r["error"])
-            todos.extend(f["attributes"] for f in r.get("features", []))
+            achadas = [f["attributes"] for f in r.get("features", [])]
+            if len(lst) == 1:
+                for a in achadas:
+                    a["cpf_cnpj"] = a.get("cpf_cnpj") or lst[0]
+            elif any(not a.get("cpf_cnpj") for a in achadas):
+                lote(lst[:len(lst) // 2]); lote(lst[len(lst) // 2:])
+                return
+            todos.extend(achadas)
         except Exception:  # noqa: BLE001
             if len(lst) == 1:
                 ruins.append(lst[0])
@@ -138,8 +152,8 @@ def buscar_iat_por_cnpj(cnpjs):
                 lote(lst[:len(lst) // 2]); lote(lst[len(lst) // 2:])
 
     lst = sorted({c for c in cnpjs if c and c.isdigit()})
-    for k in range(0, len(lst), 40):
-        lote(lst[k:k + 40])
+    with ThreadPoolExecutor(6) as ex:
+        list(ex.map(lote, [lst[k:k + 40] for k in range(0, len(lst), 40)]))
     IAT_DIAG.append(f"IAT por CNPJ: {len(lst)} CNPJs consultados, {len(todos)} licenças achadas" + (f", {len(ruins)} com erro" if ruins else ""))
     # aqui não filtra pela atividade: a empresa já foi selecionada como prestadora de serviço de resíduo
     return len(todos), agrupar(todos, so_residuos=False)
