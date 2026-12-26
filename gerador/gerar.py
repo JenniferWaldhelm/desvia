@@ -548,6 +548,10 @@ DICAS_LOCAIS = {
     ("maringa", "entulho"): "Em Maringá, a prefeitura não coleta entulho de obra (tijolo, piso, cimento, gesso, vaso sanitário). Contrate uma empresa de caçamba ou transporte, ou pergunte antes à empresa se recebe pequena quantidade. Dúvidas: Instituto Ambiental de Maringá, (44) 3293-8777.",
 }
 
+FONTES_LOCAIS = {
+    ("maringa", "entulho"): "Fonte: publicação do Instituto Ambiental de Maringá e da Secretaria de Limpeza Urbana, de 18/08/2026.",
+}
+
 REGRAS_LOCAIS = {
     ("rolandia", "entulho"): "Em Rolândia, é grande gerador de entulho quem gera mais de 1 metro cúbico (m³) a cada 30 dias, ou faz construção a partir de 300 m², reforma a partir de 100 m² ou demolição a partir de 50 m². O recolhimento de galhadas e volumosos da prefeitura não leva entulho.",
     ("rolandia", "moveis-e-volumosos"): "Em Rolândia, a prefeitura recolhe sofás, móveis e eletrodomésticos da linha branca (geladeira, fogão) por bairro, em calendário mensal. Dúvidas: (43) 3255-4742 ou (43) 3156-0333.",
@@ -1187,6 +1191,11 @@ def gerar():
                 # descrição nova aprovada pela Jen em 25/12/2026 (SEO quinzenal de 24/12: "lixo eletrônico" no começo, até 155 caracteres)
                 descricao = (f"Onde descartar lixo eletrônico em Londrina: {len(pts)} lugares para celular, computador, TV e "
                              f"eletrodomésticos, como a ONG e-Letro, com endereço e licença.")
+            dica = DICAS_LOCAIS.get((cid_slug, cat)) or DICAS.get(cat, '')
+            if cat == "entulho" and (cid_slug, cat) not in DICAS_LOCAIS and not any(p["Tipo de ponto"] == "PEV público" for p in pts):
+                # só fala em ponto de entrega da prefeitura quando há ponto cadastrado (Jen, 26/12/2026)
+                dica = ("Obras e reformas precisam contratar caçamba ou transportadora licenciada." if (cid_slug, cat) in REGRAS_LOCAIS else
+                        "Obras e reformas precisam contratar caçamba ou transportadora licenciada. Pergunte à prefeitura se há ponto de entrega para pequenas quantidades.")
             regra = REGRAS_LOCAIS.get((cid_slug, cat)) or REGRAS_LOCAIS.get((cid_slug, "*"), "")
             faq = faq_categoria(cat, frase, cidade, pts)
             if (cid_slug, cat) == ("londrina", "entulho"):  # aprovado pela Jen em 25/12/2026 (buscas "retirada/recolhe/disk entulho")
@@ -1202,7 +1211,8 @@ def gerar():
                         + "</ul></section>") if viz else ""
             corpo = f"""<nav class="trilha" aria-label="Você está em"><a href="../../">Cidades</a> › <a href="../">{esc(cidade)}</a> › {esc(curto)}</nav>
 <h1>Onde descartar {esc(frase)} em {esc(cidade)}</h1>
-<p class="resposta"><strong>{len(pts)} {'opção' if len(pts) == 1 else 'opções'}</strong> em {esc(cidade)} e região, {n_val} com licença ambiental válida. {esc(DICAS_LOCAIS.get((cid_slug, cat)) or DICAS.get(cat, ''))}</p>
+<p class="resposta"><strong>{len(pts)} {'opção' if len(pts) == 1 else 'opções'}</strong> em {esc(cidade)} e região, {n_val} com licença ambiental válida. {esc(dica)}</p>
+{f'<p class="fonte-local">{esc(FONTES_LOCAIS[(cid_slug, cat)])}</p>' if (cid_slug, cat) in FONTES_LOCAIS else ''}
 {f'<p class="regra">{esc(regra)}</p>' if regra else ''}
 {f'<p class="localizador"><a href="{LOCALIZADOR[cat][1]}" target="_blank" rel="noopener">{esc(LOCALIZADOR[cat][0])} ↗</a></p>' if cat in LOCALIZADOR else ''}
 <p class="atualizado">Dados atualizados em {HOJE:%d/%m/%Y}. Licença válida aparece primeiro. <a href="../?r={cat}#mapa">Abrir no mapa com filtros</a></p>
