@@ -351,7 +351,7 @@ DIA_COLETA = {
                 "Prefeitura de Sarandi (mapa da coleta convencional e itinerário da coleta seletiva ReciclaSarandi, 2022), consulta em 17/12/2026"),
     # comum e seletiva: mapas do termo de referência da coleta (PDF enviado pela Jen), vetorizados sobre as ruas do OpenStreetMap (30/12/2026)
     "marialva": ("setores-marialva.geojson", -23.4843, -51.7920,
-                 "Prefeitura de Marialva, termo de referência da coleta (Processo Administrativo 1269/2026), assinado em 23 e 24/07/2026. Os setores foram redesenhados pelo Desvia a partir dos mapas do documento, e os limites são aproximados"),
+                 "Prefeitura de Marialva, termo de referência do Pregão Eletrônico 24/2026, publicado em 29/07/2026 (licitação suspensa em 14/10/2026), consulta em 30/12/2026. Os setores foram redesenhados pelo Desvia a partir dos mapas do documento, e os limites são aproximados"),
     "cambe": ("setores-cambe.geojson", -23.2766, -51.2779,
               "Prefeitura de Cambé (mapas da coleta domiciliar 2025 e da coleta seletiva por cooperativa), vetorizados pelo Desvia e conferidos em 10/12/2026"),
 }
@@ -359,8 +359,8 @@ DIA_COLETA = {
 
 # Cidade em que os dias vêm do documento de contratação, sem confirmação de que já valem na rua: aviso acima da caixa
 AVISO_COLETA = {
-    "marialva": ('<p class="regra"><b>Confirme antes de colocar o lixo para fora.</b> Estes dias estão no documento que a prefeitura fez em julho de 2026 '
-                 'para contratar a coleta. Não encontramos a confirmação de que eles já valem. Telefone da prefeitura: '
+    "marialva": ('<p class="regra"><b>Confirme antes de colocar o lixo para fora.</b> Estes dias são da licitação da coleta que a prefeitura abriu em julho de 2026 '
+                 'e que está suspensa desde outubro. O caminhão pode passar em outros dias. Telefone da prefeitura: '
                  '<a href="tel:+554432328383">(44) 3232-8383</a>.</p>\n'),
 }
 
@@ -474,7 +474,7 @@ EXTRA_COLETA = {
 <tr><td>Estradas rurais</td><td>Terça e quinta</td><td>O documento não informa</td></tr>
 </tbody></table>
 <p>O documento da prefeitura avisa que os dias dos distritos e das estradas rurais podem mudar. Confirme pelo telefone <a href="tel:+554432328383">(44) 3232-8383</a>.</p>
-<p class="fonte">Fonte: Prefeitura de Marialva, termo de referência da coleta (Processo Administrativo 1269/2026), julho de 2026.</p>
+<p class="fonte">Fonte: Prefeitura de Marialva, termo de referência do Pregão Eletrônico 24/2026, publicado em 29/07/2026 (licitação suspensa em 14/10/2026).</p>
 """,
     "mandaguari": """<h2 id="bairros">Quem faz a coleta seletiva em Mandaguari</h2>
 <p>A coleta seletiva de recicláveis em Mandaguari é feita pela ACAMAN (Associação dos Catadores de Mandaguari). Para saber o dia na sua rua, use a busca "Em que dia passa a coleta na sua rua?" no começo desta página.</p>
