@@ -354,9 +354,10 @@ DIA_COLETA = {
 }
 
 
-def aviso_feriado(cid_slug):
+def aviso_feriado(cid_slug, pagina="coleta-de-lixo"):
     """Aviso de mudança na coleta por feriado (dados/avisos-feriado.csv).
-    Só fonte oficial. Some sozinho depois da data 'fim' (no build e no navegador)."""
+    A coluna 'pagina' diz onde ele aparece (ex.: "entulho"); vazia = página de coleta.
+    Some sozinho depois da data 'fim' (no build e no navegador)."""
     import csv as _csv, datetime as _dt
     arq = RAIZ / "dados" / "avisos-feriado.csv"
     if not arq.exists():
@@ -365,6 +366,8 @@ def aviso_feriado(cid_slug):
     out = []
     for r in _csv.DictReader(open(arq, encoding="utf-8")):
         if r.get("cidade", "").strip() != cid_slug or not r.get("fim") or r["fim"] < hoje:
+            continue
+        if (r.get("pagina") or "coleta-de-lixo").strip() != pagina:
             continue
         fonte = (f' <a href="{esc(r["fonte_url"])}" target="_blank" rel="noopener">Fonte: {esc(r.get("fonte_nome") or "prefeitura")} ↗</a>'
                  if r.get("fonte_url") else "")
@@ -1211,7 +1214,7 @@ def gerar():
                         + "</ul></section>") if viz else ""
             corpo = f"""<nav class="trilha" aria-label="Você está em"><a href="../../">Cidades</a> › <a href="../">{esc(cidade)}</a> › {esc(curto)}</nav>
 <h1>Onde descartar {esc(frase)} em {esc(cidade)}</h1>
-<p class="resposta"><strong>{len(pts)} {'opção' if len(pts) == 1 else 'opções'}</strong> em {esc(cidade)} e região, {n_val} com licença ambiental válida. {esc(dica)}</p>
+{aviso_feriado(cid_slug, cat)}<p class="resposta"><strong>{len(pts)} {'opção' if len(pts) == 1 else 'opções'}</strong> em {esc(cidade)} e região, {n_val} com licença ambiental válida. {esc(dica)}</p>
 {f'<p class="fonte-local">Fonte: <a href="{FONTES_LOCAIS[(cid_slug, cat)][1]}" target="_blank" rel="noopener">{esc(FONTES_LOCAIS[(cid_slug, cat)][0])}</a>.</p>' if (cid_slug, cat) in FONTES_LOCAIS else ''}
 {f'<p class="regra">{esc(regra)}</p>' if regra else ''}
 {f'<p class="localizador"><a href="{LOCALIZADOR[cat][1]}" target="_blank" rel="noopener">{esc(LOCALIZADOR[cat][0])} ↗</a></p>' if cat in LOCALIZADOR else ''}
