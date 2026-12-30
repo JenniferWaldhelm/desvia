@@ -349,14 +349,25 @@ DIA_COLETA = {
     # comum: mapa da prefeitura em PDF; seletiva: itinerário ReciclaSarandi (2022) sobre o shape de bairros (17/12/2026)
     "sarandi": ("setores-sarandi.geojson", -23.4441, -51.8740,
                 "Prefeitura de Sarandi (mapa da coleta convencional e itinerário da coleta seletiva ReciclaSarandi, 2022), consulta em 17/12/2026"),
+    # comum e seletiva: mapas do termo de referência da coleta (PDF enviado pela Jen), vetorizados sobre as ruas do OpenStreetMap (30/12/2026)
+    "marialva": ("setores-marialva.geojson", -23.4843, -51.7920,
+                 "Prefeitura de Marialva, mapa da coleta seletiva e orgânicos (19/12/2022), lista de dias por bairro (04/10/2023) e termo de referência do Pregão Eletrônico 24/2026 (29/07/2026), consulta em 30/12/2026. Os setores foram redesenhados pelo Desvia a partir dos mapas da prefeitura, e os limites são aproximados"),
     "cambe": ("setores-cambe.geojson", -23.2766, -51.2779,
               "Prefeitura de Cambé (mapas da coleta domiciliar 2025 e da coleta seletiva por cooperativa), vetorizados pelo Desvia e conferidos em 10/12/2026"),
 }
 
 
-def aviso_feriado(cid_slug):
+# Aviso acima da caixa, para cidade em que a prefeitura não publicou um calendário recente
+AVISO_COLETA = {
+    "marialva": ('<p class="regra"><b>Na dúvida, confirme com a prefeitura:</b> <a href="tel:+554432328383">(44) 3232-8383</a>. '
+                 'O mapa oficial é de 2022. Os mesmos dias aparecem na licitação da coleta que a prefeitura abriu em 2026.</p>\n'),
+}
+
+
+def aviso_feriado(cid_slug, pagina="coleta-de-lixo"):
     """Aviso de mudança na coleta por feriado (dados/avisos-feriado.csv).
-    Só fonte oficial. Some sozinho depois da data 'fim' (no build e no navegador)."""
+    A coluna 'pagina' diz onde ele aparece (ex.: "entulho"); vazia = página de coleta.
+    Some sozinho depois da data 'fim' (no build e no navegador)."""
     import csv as _csv, datetime as _dt
     arq = RAIZ / "dados" / "avisos-feriado.csv"
     if not arq.exists():
@@ -365,6 +376,8 @@ def aviso_feriado(cid_slug):
     out = []
     for r in _csv.DictReader(open(arq, encoding="utf-8")):
         if r.get("cidade", "").strip() != cid_slug or not r.get("fim") or r["fim"] < hoje:
+            continue
+        if (r.get("pagina") or "coleta-de-lixo").strip() != pagina:
             continue
         fonte = (f' <a href="{esc(r["fonte_url"])}" target="_blank" rel="noopener">Fonte: {esc(r.get("fonte_nome") or "prefeitura")} ↗</a>'
                  if r.get("fonte_url") else "")
@@ -454,6 +467,14 @@ SEPARACAO = {
 }
 
 EXTRA_COLETA = {
+    "marialva": """<h2 id="distritos">Dias da coleta nos distritos e na área rural de Marialva</h2>
+<table class="tabela"><thead><tr><th>Lugar</th><th>Lixo comum</th><th>Recicláveis</th></tr></thead><tbody>
+<tr><td>Distritos de São Luiz, Santa Fé do Pirapó, Aquidaban e São Miguel do Cambuí</td><td>Segunda, quarta e sexta</td><td>Terça, quinta e sábado</td></tr>
+<tr><td>Estradas rurais</td><td>Terça e quinta</td><td>A prefeitura não informa</td></tr>
+</tbody></table>
+<p>A prefeitura avisa que os dias dos distritos e das estradas rurais podem mudar. Confirme pelo telefone <a href="tel:+554432328383">(44) 3232-8383</a>.</p>
+<p class="fonte">Fonte: Prefeitura de Marialva, termo de referência do Pregão Eletrônico 24/2026, publicado em 29/07/2026 (licitação suspensa em 14/10/2026).</p>
+""",
     "mandaguari": """<h2 id="bairros">Quem faz a coleta seletiva em Mandaguari</h2>
 <p>A coleta seletiva de recicláveis em Mandaguari é feita pela ACAMAN (Associação dos Catadores de Mandaguari). Para saber o dia na sua rua, use a busca "Em que dia passa a coleta na sua rua?" no começo desta página.</p>
 <p>Às quartas-feiras, a ACAMAN faz coleta só em locais específicos, quando alguém pede. Se tiver dúvida sobre o dia, fale com a ACAMAN.</p>
@@ -1211,7 +1232,7 @@ def gerar():
                         + "</ul></section>") if viz else ""
             corpo = f"""<nav class="trilha" aria-label="Você está em"><a href="../../">Cidades</a> › <a href="../">{esc(cidade)}</a> › {esc(curto)}</nav>
 <h1>Onde descartar {esc(frase)} em {esc(cidade)}</h1>
-<p class="resposta"><strong>{len(pts)} {'opção' if len(pts) == 1 else 'opções'}</strong> em {esc(cidade)} e região, {n_val} com licença ambiental válida. {esc(dica)}</p>
+{aviso_feriado(cid_slug, cat)}<p class="resposta"><strong>{len(pts)} {'opção' if len(pts) == 1 else 'opções'}</strong> em {esc(cidade)} e região, {n_val} com licença ambiental válida. {esc(dica)}</p>
 {f'<p class="fonte-local">Fonte: <a href="{FONTES_LOCAIS[(cid_slug, cat)][1]}" target="_blank" rel="noopener">{esc(FONTES_LOCAIS[(cid_slug, cat)][0])}</a>.</p>' if (cid_slug, cat) in FONTES_LOCAIS else ''}
 {f'<p class="regra">{esc(regra)}</p>' if regra else ''}
 {f'<p class="localizador"><a href="{LOCALIZADOR[cat][1]}" target="_blank" rel="noopener">{esc(LOCALIZADOR[cat][0])} ↗</a></p>' if cat in LOCALIZADOR else ''}
@@ -1383,7 +1404,7 @@ def gerar():
         corpo = f"""<nav class="trilha" aria-label="Você está em"><a href="../../">Cidades</a> › <a href="../">{esc(cidade)}</a> › Coleta de lixo</nav>
 <h1>Que dia passa o lixo na sua rua em {esc(cidade)}?</h1>
 {aviso_feriado(cid_slug)}<p class="resposta">Os dias e horários da coleta comum e da coleta seletiva em {esc(cidade)} são definidos pelo responsável pelo serviço: <b>{esc(titular)}</b>. Consulte o seu bairro {em_link}:</p>
-{caixa_topo}{botoes_oficiais}
+{AVISO_COLETA.get(cid_slug, "")}{caixa_topo}{botoes_oficiais}
 {seletiva_bairros(cid_slug, cidade)}<p class="regra">Os setores e dias de coleta podem mudar quando há novo contrato do serviço (licitação). Confira sempre a fonte oficial antes de colocar o lixo para fora.</p>
 {perfis}
 {caixa_resto}{SEPARACAO.get(cid_slug, '')}<h2>Como descobrir o dia da coleta na sua rua</h2>
@@ -1455,7 +1476,9 @@ def gerar():
         destino.parent.mkdir(parents=True, exist_ok=True)
         # buscas: "coleta de lixo <cidade>", "<cidade> hoje", "que dia passa o lixeiro na minha rua"
         desc_cl = (f"Digite seu endereço e veja o dia e o turno da coleta comum e da seletiva em {cidade}. Também: telefone e onde levar o que o caminhão não recolhe."
-                   if cid_slug in DIA_COLETA else
+                   if cid_slug in DIA_COLETA and cid_slug not in AVISO_COLETA else
+                   f"Veja no mapa os dias da coleta comum e da coleta seletiva na sua rua em {cidade}, os dias dos distritos e onde levar o que o caminhão não recolhe."
+                   if cid_slug in AVISO_COLETA else
                    f"Dia e horário da coleta comum e da seletiva na sua rua em {cidade}, telefone do serviço e onde levar o que o caminhão não recolhe.")
         destino.write_text(artigo(pagina(f"Coleta de lixo em {cidade}: dia e horário na sua rua | Desvia", desc_cl,
                                   url, "../../../", corpo, jsonld), "../../../", ("pilhas-e-baterias", "eletronicos", "oleo-de-cozinha")), encoding="utf-8")

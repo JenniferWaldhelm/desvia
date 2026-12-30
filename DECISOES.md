@@ -167,3 +167,9 @@ Registro das decisões que valem para o projeto inteiro e das decisões sobre po
 - Os guias de resíduos perigosos, de saúde e Classe II ficam sem o formulário até depois de 19/01/2027 (EMAIL_NOS_GUIAS, em gerador/paginas.py).
 - Página de privacidade: trecho "E-mail mensal para empresas" aprovado. Os e-mails são usados só para o e-mail mensal.
 - Falta conferir, com uma inscrição de teste da Jen, se o Mailchimp grava os campos Fonte e Origem.
+
+## 30/12/2026 — Marialva: página de coleta e Ecoponto
+- **Página de coleta de Marialva:** publicada com o sim da Jen, com a caixa "Em que dia passa a coleta na sua rua?". Fontes: mapa da prefeitura de 19/12/2022, lista por bairro de 04/10/2023 e termo de referência do Pregão 24/2026 (suspenso pelo TCE-PR em 14/10/2026). A página avisa que o mapa é de 2022 e dá o telefone da prefeitura.
+- **Dúvidas que a página mostra:** no setor amarelo dos recicláveis, os mapas dizem terça e sexta e a lista de 2023 diz quarta e sexta. Três trechos pequenos também pedem confirmação com a prefeitura.
+- **Link do mapa:** está na coluna "Link coleta" da planilha, aba Fila de cidades. Sem ele, a página some na atualização semanal.
+- **Ecoponto (MRV-001):** passa a listar também móveis velhos, galhos e troncos, geladeira, fogão e outras sucatas, com o limite de 1 m³ de entulho por residência por mês e o horário completo. Fonte: site da prefeitura, consulta em 30/12/2026.
