@@ -762,7 +762,7 @@ def privacidade(hoje):
 </ul>
 <h2>Formulários e contato</h2>
 <p>Os formulários de cadastro de empresa e de pedido de cidade são do Google Forms: o que você preencher vai para o Google e para a planilha do Desvia, e é usado só para incluir ou corrigir pontos no site. O contato por WhatsApp segue as regras do próprio WhatsApp.</p>
-<h3 id="boletim">E-mail mensal para empresas</h3>
+<h2 id="boletim">E-mail mensal para empresas</h2>
 <p>Se você se inscrever, guardamos o seu e-mail e a página do Desvia em que você fez a inscrição. Usamos esses dados só para enviar o e-mail mensal. Eles ficam no Mailchimp, serviço de envio de e-mails que guarda dados nos Estados Unidos e registra se a mensagem foi aberta. Para sair, use o link no fim de cada e-mail. Para apagar os seus dados, fale com a gente pelo WhatsApp.</p>
 <h2 id="sua-empresa">Sua empresa aparece no Desvia?</h2>
 <p>O Desvia mostra empresas que trabalham com resíduos, para que as pessoas saibam onde descartar do jeito certo. Os dados vêm de bases públicas: Receita Federal, Instituto Água e Terra (IAT), Cadastro Técnico Federal do Ibama e prefeituras. Nenhuma empresa paga para aparecer.</p>
