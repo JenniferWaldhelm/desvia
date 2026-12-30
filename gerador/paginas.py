@@ -393,7 +393,10 @@ var DESVIA_CIDADES = {json.dumps(cidades, ensure_ascii=False)};
 # do público "Desvia empresas". Vazio = o bloco não aparece.
 
 
-MAILCHIMP_EMPRESAS = ""
+MAILCHIMP_EMPRESAS = "https://projetomawe.us13.list-manage.com/subscribe/post?u=41376a1190b5d4c5fcb210b51&id=aa45047ff7&f_id=001592eaf0"
+# O visual dos guias só muda depois de 19/01/2027 (decisão da Jen, 26/12/2026). True = o formulário
+# aparece também nos guias para empresas (perigosos, saúde e Classe II).
+EMAIL_NOS_GUIAS = False
 
 
 
@@ -420,12 +423,12 @@ def form_email(origem):
     from urllib.parse import urlparse, parse_qs
     q = parse_qs(urlparse(MAILCHIMP_EMPRESAS).query)
     isca = f"b_{q.get('u', [''])[0]}_{q.get('id', [''])[0]}"
-    return f"""<form class="news" action="{esc(MAILCHIMP_EMPRESAS)}" method="post" target="_blank" data-goatcounter-click="email-empresas-{esc(origem)}">
+    return f"""<form class="news" action="{esc(MAILCHIMP_EMPRESAS)}" method="post" target="_blank">
 <p><b>Receba por e-mail o que muda para empresas</b> em resíduos e licenciamento no Paraná: prazos, normas novas e licenças vencendo. Um e-mail por mês.</p>
 <div class="news-campos"><label for="news-email" class="visivel-leitor">Seu e-mail</label><input type="email" name="EMAIL" id="news-email" required placeholder="seu e-mail profissional" autocomplete="email">
 <input type="hidden" name="FONTE" value="Desvia"><input type="hidden" name="ORIGEM" value="desvia.eco.br/{esc(origem)}"><div aria-hidden="true" style="position:absolute;left:-5000px"><input type="text" name="{esc(isca)}" tabindex="-1" value=""></div>
-<button type="submit">Quero receber</button></div>
-<p class="news-lgpd">Ao se inscrever, você concorda em receber e-mails do Projeto Desvia. Dá para sair a qualquer momento pelo link no fim de cada e-mail. <a href="{'../' * origem.count('/')}../privacidade/">Privacidade</a>.</p>
+<button type="submit" data-goatcounter-click="email-empresas-{esc(origem)}">Quero receber</button></div>
+<p class="news-lgpd">Ao se inscrever, você concorda em receber e-mails do Desvia. Dá para sair a qualquer momento pelo link no fim de cada e-mail. <a href="{'../' * origem.count('/')}../privacidade/">Privacidade</a>.</p>
 </form>"""
 
 
@@ -480,7 +483,7 @@ def guia(slug, nomes, contagens, cidades, validas=None, acoes_cat=None):
 <h2 id="lei">O que diz a lei</h2><ul>{lei}</ul>
 {(f'<h3>Empresas com licença válida, por cidade</h3><ul class="grade">{_validas_html(slug, cidades, validas)}</ul>') if x and validas and _validas_html(slug, cidades, validas) else ""}
 <div class="cta-inline"><p><b>Precisa de ajuda com o PGRS ou com a destinação da sua empresa?</b> Fale com uma engenheira ambiental.</p><a href="{WHATSAPP}" target="_blank" rel="noopener" data-goatcounter-click="mawe-guia-{slug}">Falar no WhatsApp</a></div>
-{form_email("guias/" + slug) if x else ""}
+{form_email("guias/" + slug) if x and EMAIL_NOS_GUIAS else ""}
 <h2 id="duvidas">Perguntas frequentes</h2>
 <section class="faq">{faq_html}</section>
 </article>"""
@@ -759,6 +762,8 @@ def privacidade(hoje):
 </ul>
 <h2>Formulários e contato</h2>
 <p>Os formulários de cadastro de empresa e de pedido de cidade são do Google Forms: o que você preencher vai para o Google e para a planilha do Desvia, e é usado só para incluir ou corrigir pontos no site. O contato por WhatsApp segue as regras do próprio WhatsApp.</p>
+<h3 id="boletim">E-mail mensal para empresas</h3>
+<p>Se você se inscrever, guardamos o seu e-mail e a página do Desvia em que você fez a inscrição. Usamos esses dados só para enviar o e-mail mensal. Eles ficam no Mailchimp, serviço de envio de e-mails que guarda dados nos Estados Unidos e registra se a mensagem foi aberta. Para sair, use o link no fim de cada e-mail. Para apagar os seus dados, fale com a gente pelo WhatsApp.</p>
 <h2 id="sua-empresa">Sua empresa aparece no Desvia?</h2>
 <p>O Desvia mostra empresas que trabalham com resíduos, para que as pessoas saibam onde descartar do jeito certo. Os dados vêm de bases públicas: Receita Federal, Instituto Água e Terra (IAT), Cadastro Técnico Federal do Ibama e prefeituras. Nenhuma empresa paga para aparecer.</p>
 <ul>
