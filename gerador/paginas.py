@@ -394,6 +394,8 @@ var DESVIA_CIDADES = {json.dumps(cidades, ensure_ascii=False)};
 
 
 MAILCHIMP_EMPRESAS = "https://projetomawe.us13.list-manage.com/subscribe/post?u=41376a1190b5d4c5fcb210b51&id=aa45047ff7&f_id=001592eaf0"
+# Etiqueta que o Mailchimp põe em cada contato deste formulário (campo "tags" do código incorporado, 31/12/2026).
+MAILCHIMP_ETIQUETA = "7237360"
 # O visual dos guias só muda depois de 19/01/2027 (decisão da Jen, 26/12/2026). True = o formulário
 # aparece também nos guias para empresas (perigosos, saúde e Classe II).
 EMAIL_NOS_GUIAS = False
@@ -426,7 +428,7 @@ def form_email(origem):
     return f"""<form class="news" action="{esc(MAILCHIMP_EMPRESAS)}" method="post" target="_blank">
 <p><b>Receba por e-mail o que muda para empresas</b> em resíduos e licenciamento no Paraná: prazos, normas novas e licenças vencendo. Um e-mail por mês.</p>
 <div class="news-campos"><label for="news-email" class="visivel-leitor">Seu e-mail</label><input type="email" name="EMAIL" id="news-email" required placeholder="seu e-mail profissional" autocomplete="email">
-<input type="hidden" name="FONTE" value="Desvia"><input type="hidden" name="ORIGEM" value="desvia.eco.br/{esc(origem)}"><div aria-hidden="true" style="position:absolute;left:-5000px"><input type="text" name="{esc(isca)}" tabindex="-1" value=""></div>
+<input type="hidden" name="tags" value="{esc(MAILCHIMP_ETIQUETA)}"><input type="hidden" name="FONTE" value="Desvia"><input type="hidden" name="ORIGEM" value="desvia.eco.br/{esc(origem)}"><div aria-hidden="true" style="position:absolute;left:-5000px"><input type="text" name="{esc(isca)}" tabindex="-1" value=""></div>
 <button type="submit" data-goatcounter-click="email-empresas-{esc(origem)}">Quero receber</button></div>
 <p class="news-lgpd">Ao se inscrever, você concorda em receber e-mails do Desvia. Dá para sair a qualquer momento pelo link no fim de cada e-mail. <a href="{'../' * origem.count('/')}../privacidade/">Privacidade</a>.</p>
 </form>"""

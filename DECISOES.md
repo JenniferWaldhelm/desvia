@@ -128,7 +128,7 @@ Registro das decisões que valem para o projeto inteiro e das decisões sobre po
 ## 07/12/2026 — Páginas para empresas
 - Guias de resíduos perigosos, de saúde e Classe II aprofundados (exemplos, transporte licenciado, responsabilidade do gerador, grupos A a E, empresas com licença válida por cidade), com título e descrição voltados às buscas de empresa que já aparecem no Search Console.
 - Novas páginas /empresas/pgrs/ (quem precisa, conteúdo, limite de grande gerador por cidade com a lei, empresas de coleta por cidade) e /empresas/mtr-e-cdf/. Conteúdo em gerador/guias_empresa.py.
-- Regra da Jen: toda página nova para empresas leva o formulário de e-mail (função form_email em gerador/paginas.py). Ele só aparece quando MAILCHIMP_EMPRESAS tiver o endereço do formulário do Mailchimp.
+- Regra da Jen: toda página nova para empresas leva o formulário de e-mail (função form_email em gerador/paginas.py). Ele só aparece quando MAILCHIMP_EMPRESAS tiver o endereço do formulário do Mailchimp. Ligado em 30/12/2026 (ver o fim deste arquivo).
 
 ## 11/12/2026 — CNPJ dos pontos e selo de licença em loja
 - Busca de CNPJ na Receita (nome + endereço) para os pontos sem CNPJ: 237 casos claros gravados direto na aba Pontos (67 com licença do IAT achada pelo CNPJ); 255 casos duvidosos foram para a aba Revisão. Empresário individual sempre vai para a Revisão.
@@ -161,6 +161,12 @@ Registro das decisões que valem para o projeto inteiro e das decisões sobre po
 - **Empresa nova de confiança Alta:** pode entrar sem o sim da Jen, com o aviso "A empresa ainda não confirmou estes dados. Ligue antes de levar." e o link para corrigir. Continuam de fora: recusadas (coleta/recusados.csv), já publicadas, só Autorização Ambiental, só LP ou LI, sede em outra cidade, e MEI ou empresário individual (só entram pelo formulário de cadastro).
 - **Confiança Média ou dado com dúvida:** vai para a aba Revisão da planilha.
 - **Visual das cidades e dos guias:** só muda depois de 19/01/2027, com a comparação de 4 semanas da página inicial.
+
+## 30/12/2026 — Formulário de e-mail para empresas
+- A Jen criou o formulário no Mailchimp e aprovou publicar em 4 páginas: /empresas/, /empresas/pgrs/, /empresas/pgrs-cambe/ e /empresas/mtr-e-cdf/.
+- Os guias de resíduos perigosos, de saúde e Classe II ficam sem o formulário até depois de 19/01/2027 (EMAIL_NOS_GUIAS, em gerador/paginas.py).
+- Página de privacidade: trecho "E-mail mensal para empresas" aprovado. Os e-mails são usados só para o e-mail mensal.
+- Teste da Jen em 31/12/2026: o contato foi salvo, mas Fonte e Origem ficaram vazios (os campos estão desligados no formulário do Mailchimp). A Jen criou uma etiqueta no formulário, e o site passa a enviá-la (MAILCHIMP_ETIQUETA, em gerador/paginas.py). Falta um novo teste para conferir a etiqueta.
 
 ## 30/12/2026 — Marialva: página de coleta e Ecoponto
 - **Página de coleta de Marialva:** publicada com o sim da Jen, com a caixa "Em que dia passa a coleta na sua rua?". Fontes: mapa da prefeitura de 19/12/2022, lista por bairro de 04/10/2023 e termo de referência do Pregão 24/2026 (suspenso pelo TCE-PR em 14/10/2026). A página avisa que o mapa é de 2022 e dá o telefone da prefeitura.
