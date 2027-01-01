@@ -1,15 +1,17 @@
-# Mandaguari: coleta automática em 02/12/2026
+# Mandaguari: coleta automática em 01/01/2027
 
-- Licenças do IAT no município: 1294
-- Empresas de resíduos no IAT: 16
+- Licenças do IAT no município: 117
+- Empresas de resíduos no IAT: 26
 - Empresas de resíduos no CTF/IBAMA: 18
-- Total (sem repetição): 31
-- Já na base: 4
-- Novas: 27
-- CNPJ não ativo na Receita: 8
+- Total (sem repetição): 29
+- Já na base: 16
+- Novas: 13
+- CNPJ não ativo na Receita: 6
 
-- IAT: consulta direta, 1294 registros
+- IAT: consulta direta, 1434 registros
+- IAT: respondeu sem o CNPJ das empresas; usando os CNPJs conhecidos
+- IAT por CNPJ: 37 CNPJs consultados, 117 licenças achadas
 
 ## Diagnóstico CTF
 
-- CTF pessoas-juridicas-inscritas-no-ctf-app1_PR.csv: 383 atividades no município, 36 de resíduos
+- CTF pessoas-juridicas-inscritas-no-ctf-app1_PR.csv: 403 atividades no município, 45 de resíduos

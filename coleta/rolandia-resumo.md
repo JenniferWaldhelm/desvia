@@ -1,15 +1,17 @@
-# Rolândia: coleta automática em 02/12/2026
+# Rolândia: coleta automática em 01/01/2027
 
-- Licenças do IAT no município: 2403
-- Empresas de resíduos no IAT: 46
-- Empresas de resíduos no CTF/IBAMA: 24
-- Total (sem repetição): 66
-- Já na base: 20
-- Novas: 46
-- CNPJ não ativo na Receita: 18
+- Licenças do IAT no município: 313
+- Empresas de resíduos no IAT: 47
+- Empresas de resíduos no CTF/IBAMA: 25
+- Total (sem repetição): 52
+- Já na base: 39
+- Novas: 13
+- CNPJ não ativo na Receita: 5
 
-- IAT: consulta direta, 2403 registros
+- IAT: consulta direta, 2706 registros
+- IAT: respondeu sem o CNPJ das empresas; usando os CNPJs conhecidos
+- IAT por CNPJ: 68 CNPJs consultados, 313 licenças achadas
 
 ## Diagnóstico CTF
 
-- CTF pessoas-juridicas-inscritas-no-ctf-app1_PR.csv: 587 atividades no município, 27 de resíduos
+- CTF pessoas-juridicas-inscritas-no-ctf-app1_PR.csv: 606 atividades no município, 38 de resíduos

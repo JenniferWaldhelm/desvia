@@ -1,19 +1,173 @@
 ID,Campo,Valor,Motivo
 LDA-091,ocultar,sim,CNPJ baixado na Receita (desde 02/12/2026)
-LDA-077,aviso_cnpj,CNPJ inapta na Receita (consulta em 02/12/2026),Receita
-LDA-079,aviso_cnpj,CNPJ inapta na Receita (consulta em 02/12/2026),Receita
-LDA-095,aviso_cnpj,CNPJ inapta na Receita (consulta em 02/12/2026),Receita
+LDA-052,Órgão licença,IAT,Renovação localizada no IAT
+LDA-052,Tipo licença,LAC,Renovação localizada no IAT
+LDA-052,Nº licença,341292,Renovação localizada no IAT
+LDA-052,Validade licença,10/02/2035,Renovação localizada no IAT
+LDA-007,Órgão licença,IAT,Renovação localizada no IAT
+LDA-007,Tipo licença,DLAM,Renovação localizada no IAT
+LDA-007,Nº licença,389746,Renovação localizada no IAT
+LDA-007,Validade licença,30/10/2036,Renovação localizada no IAT
+LDA-135,Órgão licença,IAT,Renovação localizada no IAT
+LDA-135,Tipo licença,LP,Renovação localizada no IAT
+LDA-135,Nº licença,19416,Renovação localizada no IAT
+LDA-135,Validade licença,29/01/2011,Renovação localizada no IAT
+LDA-078,Órgão licença,IAT,Renovação localizada no IAT
+LDA-078,Tipo licença,RLAS,Renovação localizada no IAT
+LDA-078,Nº licença,357206,Renovação localizada no IAT
+LDA-078,Validade licença,25/09/2030,Renovação localizada no IAT
+LDA-077,aviso_cnpj,CNPJ inapta na Receita (consulta em 01/01/2027),Receita
+LDA-025,aviso_cnpj,CNPJ inapta na Receita (consulta em 01/01/2027),Receita
+LDA-063,Órgão licença,IAT,Renovação localizada no IAT
+LDA-063,Tipo licença,DLAM,Renovação localizada no IAT
+LDA-063,Nº licença,262390,Renovação localizada no IAT
+LDA-063,Validade licença,21/01/2032,Renovação localizada no IAT
+LDA-079,aviso_cnpj,CNPJ inapta na Receita (consulta em 01/01/2027),Receita
+LDA-125,Órgão licença,IAT,Renovação localizada no IAT
+LDA-125,Tipo licença,DLAM,Renovação localizada no IAT
+LDA-125,Nº licença,312331,Renovação localizada no IAT
+LDA-125,Validade licença,20/12/2033,Renovação localizada no IAT
+LDA-049,Órgão licença,IAT,Renovação localizada no IAT
+LDA-049,Tipo licença,DLAM,Renovação localizada no IAT
+LDA-049,Nº licença,221692,Renovação localizada no IAT
+LDA-049,Validade licença,23/02/2031,Renovação localizada no IAT
+LDA-107,Órgão licença,IAT,Renovação localizada no IAT
+LDA-107,Tipo licença,RLAS,Renovação localizada no IAT
+LDA-107,Nº licença,371472,Renovação localizada no IAT
+LDA-107,Validade licença,25/03/2031,Renovação localizada no IAT
+LDA-095,aviso_cnpj,CNPJ inapta na Receita (consulta em 01/01/2027),Receita
+LDA-113,Órgão licença,IAT,Renovação localizada no IAT
+LDA-113,Tipo licença,DLAM,Renovação localizada no IAT
+LDA-113,Nº licença,293591,Renovação localizada no IAT
+LDA-113,Validade licença,12/04/2033,Renovação localizada no IAT
+LDA-057,Órgão licença,IAT,Renovação localizada no IAT
+LDA-057,Tipo licença,DLAM,Renovação localizada no IAT
+LDA-057,Nº licença,214202,Renovação localizada no IAT
+LDA-057,Validade licença,18/12/2030,Renovação localizada no IAT
+LDA-064,Órgão licença,IAT,Renovação localizada no IAT
+LDA-064,Tipo licença,DLAM,Renovação localizada no IAT
+LDA-064,Nº licença,294366,Renovação localizada no IAT
+LDA-064,Validade licença,25/04/2033,Renovação localizada no IAT
+LDA-472,Órgão licença,IAT,Renovação localizada no IAT
+LDA-472,Tipo licença,DLAM,Renovação localizada no IAT
+LDA-472,Nº licença,389164,Renovação localizada no IAT
+LDA-472,Validade licença,26/10/2036,Renovação localizada no IAT
+LDA-390,Órgão licença,IAT,Renovação localizada no IAT
+LDA-390,Tipo licença,DLAM,Renovação localizada no IAT
+LDA-390,Nº licença,347122,Renovação localizada no IAT
+LDA-390,Validade licença,15/05/2035,Renovação localizada no IAT
 LDA-047,ocultar,sim,CNPJ baixado na Receita (desde 02/12/2026)
-IBI-026,aviso_cnpj,CNPJ inapta na Receita (consulta em 02/12/2026),Receita
-IBI-024,aviso_cnpj,CNPJ inapta na Receita (consulta em 02/12/2026),Receita
-IBI-025,aviso_cnpj,CNPJ inapta na Receita (consulta em 02/12/2026),Receita
-IBI-029,aviso_cnpj,CNPJ inapta na Receita (consulta em 02/12/2026),Receita
-IBI-023,aviso_cnpj,CNPJ inapta na Receita (consulta em 02/12/2026),Receita
-IBI-021,aviso_cnpj,CNPJ inapta na Receita (consulta em 02/12/2026),Receita
-IBI-013,aviso_cnpj,CNPJ inapta na Receita (consulta em 02/12/2026),Receita
+LDA-314,Órgão licença,IAT,Renovação localizada no IAT
+LDA-314,Tipo licença,DLAM,Renovação localizada no IAT
+LDA-314,Nº licença,394141,Renovação localizada no IAT
+LDA-314,Validade licença,30/12/2036,Renovação localizada no IAT
+LDA-055,Órgão licença,IAT,Renovação localizada no IAT
+LDA-055,Tipo licença,LO,Renovação localizada no IAT
+LDA-055,Nº licença,354861,Renovação localizada no IAT
+LDA-055,Validade licença,28/08/2031,Renovação localizada no IAT
+IBI-028,Órgão licença,IAT,Renovação localizada no IAT
+IBI-028,Tipo licença,LOR,Renovação localizada no IAT
+IBI-028,Nº licença,365632,Renovação localizada no IAT
+IBI-028,Validade licença,13/01/2032,Renovação localizada no IAT
+IBI-026,aviso_cnpj,CNPJ inapta na Receita (consulta em 01/01/2027),Receita
+IBI-032,Órgão licença,IAT,Renovação localizada no IAT
+IBI-032,Tipo licença,RLO,Renovação localizada no IAT
+IBI-032,Nº licença,391081,Renovação localizada no IAT
+IBI-032,Validade licença,18/11/2030,Renovação localizada no IAT
+IBI-024,aviso_cnpj,CNPJ inapta na Receita (consulta em 01/01/2027),Receita
+IBI-025,aviso_cnpj,CNPJ inapta na Receita (consulta em 01/01/2027),Receita
+IBI-029,aviso_cnpj,CNPJ inapta na Receita (consulta em 01/01/2027),Receita
+IBI-023,aviso_cnpj,CNPJ inapta na Receita (consulta em 01/01/2027),Receita
+IBI-021,aviso_cnpj,CNPJ inapta na Receita (consulta em 01/01/2027),Receita
+IBI-013,aviso_cnpj,CNPJ inapta na Receita (consulta em 01/01/2027),Receita
+LDA-085,Órgão licença,IAT,Renovação localizada no IAT
+LDA-085,Tipo licença,DLAM,Renovação localizada no IAT
+LDA-085,Nº licença,335395,Renovação localizada no IAT
+LDA-085,Validade licença,06/11/2034,Renovação localizada no IAT
+LDA-121,Órgão licença,IAT,Renovação localizada no IAT
+LDA-121,Tipo licença,LAS,Renovação localizada no IAT
+LDA-121,Nº licença,366795,Renovação localizada no IAT
+LDA-121,Validade licença,02/02/2031,Renovação localizada no IAT
 LDA-117,ocultar,sim,CNPJ baixado na Receita (desde 02/11/2026)
-IBI-037,Órgão licença,IAT,Renovação localizada no IAT
-IBI-037,Tipo licença,LAS,Renovação localizada no IAT
-IBI-037,Nº licença,317070,Renovação localizada no IAT
-IBI-037,Validade licença,15/03/2029,Renovação localizada no IAT
 IBI-022,ocultar,sim,CNPJ baixado na Receita (desde 02/12/2026)
+MGA-373,Órgão licença,IAT,Renovação localizada no IAT
+MGA-373,Tipo licença,RLO,Renovação localizada no IAT
+MGA-373,Nº licença,317800,Renovação localizada no IAT
+MGA-373,Validade licença,27/03/2030,Renovação localizada no IAT
+MGA-442,Órgão licença,IAT,Renovação localizada no IAT
+MGA-442,Tipo licença,DLAM,Renovação localizada no IAT
+MGA-442,Nº licença,289523,Renovação localizada no IAT
+MGA-442,Validade licença,07/02/2033,Renovação localizada no IAT
+MGA-276,Órgão licença,IAT,Renovação localizada no IAT
+MGA-276,Tipo licença,RLAS,Renovação localizada no IAT
+MGA-276,Nº licença,374288,Renovação localizada no IAT
+MGA-276,Validade licença,04/05/2031,Renovação localizada no IAT
+MGA-394,Órgão licença,IAT,Renovação localizada no IAT
+MGA-394,Tipo licença,DLAM,Renovação localizada no IAT
+MGA-394,Nº licença,382811,Renovação localizada no IAT
+MGA-394,Validade licença,11/08/2036,Renovação localizada no IAT
+MGA-290,Órgão licença,IAT,Renovação localizada no IAT
+MGA-290,Tipo licença,DLAM,Renovação localizada no IAT
+MGA-290,Nº licença,380101,Renovação localizada no IAT
+MGA-290,Validade licença,08/07/2036,Renovação localizada no IAT
+MGA-368,Órgão licença,IAT,Renovação localizada no IAT
+MGA-368,Tipo licença,LAS,Renovação localizada no IAT
+MGA-368,Nº licença,341217,Renovação localizada no IAT
+MGA-368,Validade licença,07/02/2030,Renovação localizada no IAT
+MGA-360,Órgão licença,IAT,Renovação localizada no IAT
+MGA-360,Tipo licença,RLAS,Renovação localizada no IAT
+MGA-360,Nº licença,358132,Renovação localizada no IAT
+MGA-360,Validade licença,07/10/2030,Renovação localizada no IAT
+MGA-455,Órgão licença,IAT,Renovação localizada no IAT
+MGA-455,Tipo licença,LOR,Renovação localizada no IAT
+MGA-455,Nº licença,346914,Renovação localizada no IAT
+MGA-455,Validade licença,14/05/2029,Renovação localizada no IAT
+ROL-046,Órgão licença,IAT,Renovação localizada no IAT
+ROL-046,Tipo licença,LP,Renovação localizada no IAT
+ROL-046,Nº licença,348950,Renovação localizada no IAT
+ROL-046,Validade licença,10/06/2026,Renovação localizada no IAT
+ROL-019,Órgão licença,IAT,Renovação localizada no IAT
+ROL-019,Tipo licença,DLAM,Renovação localizada no IAT
+ROL-019,Nº licença,370124,Renovação localizada no IAT
+ROL-019,Validade licença,11/03/2036,Renovação localizada no IAT
+LDA-127,Órgão licença,IAT,Renovação localizada no IAT
+LDA-127,Tipo licença,DLAM,Renovação localizada no IAT
+LDA-127,Nº licença,280511,Renovação localizada no IAT
+LDA-127,Validade licença,19/09/2032,Renovação localizada no IAT
+ROL-026,aviso_cnpj,CNPJ inapta na Receita (consulta em 01/01/2027),Receita
+ROL-029,Órgão licença,IAT,Renovação localizada no IAT
+ROL-029,Tipo licença,DLAM,Renovação localizada no IAT
+ROL-029,Nº licença,394001,Renovação localizada no IAT
+ROL-029,Validade licença,18/12/2036,Renovação localizada no IAT
+CAM-037,Órgão licença,IAT,Renovação localizada no IAT
+CAM-037,Tipo licença,DLAM,Renovação localizada no IAT
+CAM-037,Nº licença,364819,Renovação localizada no IAT
+CAM-037,Validade licença,17/12/2035,Renovação localizada no IAT
+CAM-045,Órgão licença,IAT,Renovação localizada no IAT
+CAM-045,Tipo licença,LAS,Renovação localizada no IAT
+CAM-045,Nº licença,384885,Renovação localizada no IAT
+CAM-045,Validade licença,02/09/2031,Renovação localizada no IAT
+CAM-007,Órgão licença,IAT,Renovação localizada no IAT
+CAM-007,Tipo licença,DLAM,Renovação localizada no IAT
+CAM-007,Nº licença,392918,Renovação localizada no IAT
+CAM-007,Validade licença,08/12/2036,Renovação localizada no IAT
+APU-056,Órgão licença,IAT,Renovação localizada no IAT
+APU-056,Tipo licença,DLAM,Renovação localizada no IAT
+APU-056,Nº licença,275566,Renovação localizada no IAT
+APU-056,Validade licença,26/07/2032,Renovação localizada no IAT
+APU-004,Órgão licença,IAT,Renovação localizada no IAT
+APU-004,Tipo licença,RLO,Renovação localizada no IAT
+APU-004,Nº licença,392008,Renovação localizada no IAT
+APU-004,Validade licença,27/11/2027,Renovação localizada no IAT
+SAR-022,Órgão licença,IAT,Renovação localizada no IAT
+SAR-022,Tipo licença,LP,Renovação localizada no IAT
+SAR-022,Nº licença,264566,Renovação localizada no IAT
+SAR-022,Validade licença,03/03/2024,Renovação localizada no IAT
+SAR-067,Órgão licença,IAT,Renovação localizada no IAT
+SAR-067,Tipo licença,LO,Renovação localizada no IAT
+SAR-067,Nº licença,368976,Renovação localizada no IAT
+SAR-067,Validade licença,02/03/2030,Renovação localizada no IAT
+ARA-031,Órgão licença,IAT,Renovação localizada no IAT
+ARA-031,Tipo licença,LO-A,Renovação localizada no IAT
+ARA-031,Nº licença,297875,Renovação localizada no IAT
+ARA-031,Validade licença,25/05/2030,Renovação localizada no IAT

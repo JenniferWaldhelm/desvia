@@ -1,15 +1,17 @@
-# Sarandi: coleta automática em 02/12/2026
+# Sarandi: coleta automática em 01/01/2027
 
-- Licenças do IAT no município: 1014
-- Empresas de resíduos no IAT: 25
+- Licenças do IAT no município: 223
+- Empresas de resíduos no IAT: 27
 - Empresas de resíduos no CTF/IBAMA: 17
-- Total (sem repetição): 37
-- Já na base: 10
-- Novas: 27
-- CNPJ não ativo na Receita: 8
+- Total (sem repetição): 31
+- Já na base: 18
+- Novas: 13
+- CNPJ não ativo na Receita: 4
 
-- IAT: consulta direta, 1014 registros
+- IAT: consulta direta, 1141 registros
+- IAT: respondeu sem o CNPJ das empresas; usando os CNPJs conhecidos
+- IAT por CNPJ: 57 CNPJs consultados, 223 licenças achadas
 
 ## Diagnóstico CTF
 
-- CTF pessoas-juridicas-inscritas-no-ctf-app1_PR.csv: 378 atividades no município, 22 de resíduos
+- CTF pessoas-juridicas-inscritas-no-ctf-app1_PR.csv: 391 atividades no município, 27 de resíduos

@@ -1,15 +1,17 @@
-# Maringá: coleta automática em 02/12/2026
+# Maringá: coleta automática em 01/01/2027
 
-- Licenças do IAT no município: 7331
-- Empresas de resíduos no IAT: 186
-- Empresas de resíduos no CTF/IBAMA: 114
-- Total (sem repetição): 258
-- Já na base: 73
-- Novas: 185
-- CNPJ não ativo na Receita: 42
+- Licenças do IAT no município: 933
+- Empresas de resíduos no IAT: 160
+- Empresas de resíduos no CTF/IBAMA: 115
+- Total (sem repetição): 183
+- Já na base: 124
+- Novas: 59
+- CNPJ não ativo na Receita: 19
 
-- IAT: consulta direta, 7331 registros
+- IAT: consulta direta, 8142 registros
+- IAT: respondeu sem o CNPJ das empresas; usando os CNPJs conhecidos
+- IAT por CNPJ: 298 CNPJs consultados, 933 licenças achadas
 
 ## Diagnóstico CTF
 
-- CTF pessoas-juridicas-inscritas-no-ctf-app1_PR.csv: 3473 atividades no município, 163 de resíduos
+- CTF pessoas-juridicas-inscritas-no-ctf-app1_PR.csv: 3604 atividades no município, 201 de resíduos
