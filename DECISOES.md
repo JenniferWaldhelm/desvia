@@ -173,3 +173,8 @@ Registro das decisões que valem para o projeto inteiro e das decisões sobre po
 - **Dúvidas que a página mostra:** no setor amarelo dos recicláveis, os mapas dizem terça e sexta e a lista de 2023 diz quarta e sexta. Três trechos pequenos também pedem confirmação com a prefeitura.
 - **Link do mapa:** está na coluna "Link coleta" da planilha, aba Fila de cidades. Sem ele, a página some na atualização semanal.
 - **Ecoponto (MRV-001):** passa a listar também móveis velhos, galhos e troncos, geladeira, fogão e outras sucatas, com o limite de 1 m³ de entulho por residência por mês e o horário completo. Fonte: site da prefeitura, consulta em 30/12/2026.
+
+## 02/01/2027 — Avisos de coleta aprovados pela Jen
+- **Maringá, página de coleta:** aviso de falhas na coleta seletiva de sábado, até normalizar. Sai sozinho em 31/01/2027. Se a falha continuar, mudar a data `fim` em `dados/avisos-feriado.csv`. Se normalizar antes, apagar a linha. Fonte: Maringá Post, 30/12/2026.
+- **Cambé, páginas de móveis e de poda:** aviso de que a prefeitura suspendeu o recolhimento por um tempo em 28/12/2026, com o telefone para confirmar. Sai sozinho em 15/01/2027. Fonte: Prefeitura de Cambé.
+- **Londrina, página de coleta:** nota sobre a lei que muda o cálculo da taxa de lixo (Lei 14.338, sancionada em 30/12/2026) aprovada, mas só entra depois de conferida a publicação no Jornal Oficial.
