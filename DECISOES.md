@@ -166,7 +166,7 @@ Registro das decisões que valem para o projeto inteiro e das decisões sobre po
 - A Jen criou o formulário no Mailchimp e aprovou publicar em 4 páginas: /empresas/, /empresas/pgrs/, /empresas/pgrs-cambe/ e /empresas/mtr-e-cdf/.
 - Os guias de resíduos perigosos, de saúde e Classe II ficam sem o formulário até depois de 19/01/2027 (EMAIL_NOS_GUIAS, em gerador/paginas.py).
 - Página de privacidade: trecho "E-mail mensal para empresas" aprovado. Os e-mails são usados só para o e-mail mensal.
-- Teste da Jen em 31/12/2026: o contato foi salvo, mas Fonte e Origem ficaram vazios (os campos estão desligados no formulário do Mailchimp). A Jen criou uma etiqueta no formulário, e o site passa a enviá-la (MAILCHIMP_ETIQUETA, em gerador/paginas.py). Falta um novo teste para conferir a etiqueta.
+- Teste da Jen em 31/12/2026: o contato foi salvo, mas Fonte e Origem ficaram vazios (os campos estão desligados no formulário do Mailchimp). A Jen criou uma etiqueta no formulário, e o site passa a enviá-la (MAILCHIMP_ETIQUETA, em gerador/paginas.py). Novo teste da Jen em 02/01/2027: funcionou.
 
 ## 30/12/2026 — Marialva: página de coleta e Ecoponto
 - **Página de coleta de Marialva:** publicada com o sim da Jen, com a caixa "Em que dia passa a coleta na sua rua?". Fontes: mapa da prefeitura de 19/12/2022, lista por bairro de 04/10/2023 e termo de referência do Pregão 24/2026 (suspenso pelo TCE-PR em 14/10/2026). A página avisa que o mapa é de 2022 e dá o telefone da prefeitura.
