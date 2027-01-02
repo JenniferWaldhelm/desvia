@@ -530,6 +530,11 @@ EXTRA_COLETA = {
 </ol>
 <p class="regra"><b>Não pode deixar no PEV:</b> lixo orgânico, resíduo industrial, resíduo de saúde, telha de amianto (Eternit), gesso, pilhas e baterias, lâmpadas e pneus. Veja abaixo onde levar cada um.</p>
 
+<h2 id="taxa-de-lixo">Taxa de coleta de lixo em Londrina: o cálculo mudou</h2>
+<p>Uma lei publicada em 30/12/2026 mudou a conta da taxa. A prefeitura divide o custo previsto do serviço no ano pelo total de coletas possíveis na cidade. Cada imóvel paga esse valor multiplicado pelo número de coletas previstas para ele no ano.</p>
+<p>A regra nova só vale 90 dias depois da publicação. O Desvia ainda não encontrou o valor oficial de 2027.</p>
+<p class="fonte">Fonte: <a href="https://portal.londrina.pr.gov.br/images/stories/jornalOficial/Jornal-5952-Assinado.pdf" target="_blank" rel="noopener">Lei Municipal nº 14.338/2026, Jornal Oficial de Londrina nº 5952, de 30/12/2026</a>. Consulta em 02/01/2027.</p>
+
 <h2>Viu alguém jogando lixo ou entulho na rua? Denuncie</h2>
 <p>Jogar lixo, entulho ou qualquer resíduo na rua, em terreno vazio, em boca de lobo ou em fundo de vale é proibido pelo Código de Posturas de Londrina (Lei 13.903/2024, art. 181) e dá multa.</p>
 <p>Denuncie ao Serviço de Atendimento (SAC) da CMTU: <a href="tel:+554333797946">(43) 3379-7946</a>, de segunda a sexta, das 8h às 17h, ou pelo e-mail <a href="mailto:sac.cmtu@gmail.com">sac.cmtu@gmail.com</a>. Se puder, mande fotos do descarte e da placa do veículo.</p>

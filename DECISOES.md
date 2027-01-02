@@ -177,4 +177,4 @@ Registro das decisões que valem para o projeto inteiro e das decisões sobre po
 ## 02/01/2027 — Avisos de coleta aprovados pela Jen
 - **Maringá, página de coleta:** aviso de falhas na coleta seletiva de sábado, até normalizar. Sai sozinho em 31/01/2027. Se a falha continuar, mudar a data `fim` em `dados/avisos-feriado.csv`. Se normalizar antes, apagar a linha. Fonte: Maringá Post, 30/12/2026.
 - **Cambé, páginas de móveis e de poda:** aviso de que a prefeitura suspendeu o recolhimento por um tempo em 28/12/2026, com o telefone para confirmar. Sai sozinho em 15/01/2027. Fonte: Prefeitura de Cambé.
-- **Londrina, página de coleta:** nota sobre a lei que muda o cálculo da taxa de lixo (Lei 14.338, sancionada em 30/12/2026) aprovada, mas só entra depois de conferida a publicação no Jornal Oficial.
+- **Londrina, página de coleta:** nota sobre o novo cálculo da taxa de lixo (Lei 14.338/2026, Jornal Oficial nº 5952, de 30/12/2026). Falta incluir o valor de 2027 quando a prefeitura publicar.
